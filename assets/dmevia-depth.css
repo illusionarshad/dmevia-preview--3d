@@ -993,3 +993,12 @@ body.dme-supplier-directory .info-strip{
 body.dme-supplier-directory .info-strip strong{
  color:#0F172A!important;-webkit-text-fill-color:#0F172A!important;
 }
+
+/* Brand lockup: exact landing-page mark, scale and alignment across every shared page. */
+.dme-unified-header{min-height:82px!important;height:82px!important;padding:0 clamp(22px,5vw,76px)!important;display:flex!important;align-items:center!important}
+.dme-unified-nav-inner{width:100%!important;max-width:none!important;min-height:82px!important;height:82px!important;margin:0!important;gap:26px!important}
+.dme-unified-brand{display:inline-flex!important;align-items:center!important;gap:11px!important;color:#171311!important;font-family:Manrope,Arial,sans-serif!important;font-size:26px!important;font-weight:800!important;letter-spacing:-1.25px!important;line-height:1!important;white-space:nowrap!important}
+.dme-unified-brand svg{display:block!important;width:42px!important;height:46px!important;flex:0 0 42px!important;filter:drop-shadow(0 5px 8px rgba(111,43,20,.18))!important}
+.dme-unified-brand>span{color:#171311!important;font-size:26px!important;font-weight:800!important;letter-spacing:-1.25px!important}
+.dme-unified-brand .dme-brand-via{color:#9D351F!important;font-weight:800!important}
+@media(max-width:800px){.dme-unified-header{height:70px!important;min-height:70px!important;padding:0 20px!important}.dme-unified-nav-inner{height:70px!important;min-height:70px!important}.dme-unified-brand,.dme-unified-brand>span{font-size:24px!important}.dme-unified-brand svg{width:39px!important;height:43px!important;flex-basis:39px!important}}
