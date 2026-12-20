@@ -135,6 +135,46 @@ h1 em{color:#D94B35!important}
  .choice{transition:none!important}
 }
 
+
+/* DMEvia landing v3 — dark orange destination panels, contrasting 3D objects */
+:root{--ink:#F7F2EB;--white:#171311;--muted:#51443D;--blue:#9D351F;--cyan:#D66A28;--coral:#8D2028;--gold:#F3B64A}
+html,body{background:#F7F2EB!important;color:#171311!important}
+.stage{background:radial-gradient(ellipse at 50% 0%,#FFFCF7 0%,#F7F2EB 62%,#EDE1D5 100%)!important}
+.top{border-bottom:1px solid rgba(67,39,27,.14)!important}
+.brand{color:#171311!important;gap:11px!important;letter-spacing:-1.25px!important}
+.brand svg{width:42px!important;height:46px!important;filter:drop-shadow(0 5px 8px rgba(111,43,20,.18))!important}
+.brand>span{font-size:26px!important;color:#171311!important}
+.brand>span>span{color:#9D351F!important}
+.top-note{color:#66544A!important}
+.kicker{color:#9D351F!important}
+.kicker:before,.kicker:after{background:linear-gradient(90deg,transparent,#D66A28)!important}
+h1{color:#171311!important}
+h1 em{color:#9D351F!important}
+.intro p{color:#51443D!important}
+.choice{background:#A74719!important;border:1px solid rgba(83,30,12,.35)!important;border-radius:5px!important}
+.choice:before{background:radial-gradient(ellipse at 78% 24%,rgba(255,198,117,.28),transparent 42%),linear-gradient(145deg,#B9531F 0%,#963711 55%,#762A12 100%)!important}
+.choice.compliance:before{background:radial-gradient(ellipse at 78% 22%,rgba(255,188,117,.24),transparent 42%),linear-gradient(145deg,#A73B25 0%,#84251F 56%,#5D171B 100%)!important}
+.choice:after{background:linear-gradient(0deg,rgba(47,17,10,.96) 0%,rgba(61,23,13,.80) 34%,rgba(68,27,15,.06) 78%)!important}
+.choice:hover{transform:translateY(-7px)!important;border-color:#F5B64B!important;box-shadow:0 28px 80px rgba(87,36,13,.25),0 0 48px rgba(214,106,40,.2)!important}
+.choice.compliance:hover{border-color:#FF9A78!important;box-shadow:0 28px 80px rgba(87,25,20,.25),0 0 48px rgba(141,32,40,.2)!important}
+.art:after{background:rgba(255,191,113,.23)!important;filter:blur(55px)!important}
+.compliance .art:after{background:rgba(255,151,121,.20)!important}
+.equipment{width:min(67%,430px)!important;filter:drop-shadow(0 25px 26px rgba(38,13,5,.36))!important}
+.compliance .equipment{width:min(69%,440px)!important}
+.content{padding:32px clamp(25px,3vw,48px) 36px!important}
+.index{color:#FFE0BD!important}
+.index:after{background:rgba(255,231,207,.58)!important}
+.content h2{color:#FFF8EF!important}
+.content p{color:#F5E6D9!important}
+.enter{color:#FFE6C7!important}
+.arrow{border-color:rgba(255,239,220,.78)!important;color:#FFF7EC!important}
+.choice:hover .arrow{background:#F3B64A!important;border-color:#F3B64A!important;color:#402012!important}
+.compliance:hover .arrow{background:#FF9A78!important;border-color:#FF9A78!important;color:#42171A!important}
+.footer{color:#75665C!important}
+.footer b{color:#211915!important}
+@keyframes floatDevice{0%,100%{transform:translate3d(0,7px,0) rotateY(-13deg) rotateZ(-3deg) scale(.98)}50%{transform:translate3d(0,-19px,22px) rotateY(13deg) rotateZ(2deg) scale(1.025)}}
+@keyframes floatCompliance{0%,100%{transform:translate3d(0,-6px,0) rotateY(11deg) rotateX(-4deg) scale(.98)}50%{transform:translate3d(0,-22px,24px) rotateY(-12deg) rotateX(4deg) scale(1.03)}}
+@media(max-width:800px){.choice{min-height:430px!important}}
 </style>
 
 <style id="dme-warm-cinematic-palette">
@@ -176,7 +216,7 @@ h1 em{color:#982B27!important}
 <main class="stage">
 <header class="top">
 <a class="brand" href="index.html" aria-label="DMEvia home">
-<svg viewBox="0 0 48 54" aria-hidden="true"><defs><linearGradient id="pinGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D65A1F"/><stop offset="1" stop-color="#0077B6"/></linearGradient></defs><path d="M24 2C11.8 2 3 11.2 3 23.1 3 37.4 24 52 24 52s21-14.6 21-28.9C45 11.2 36.2 2 24 2Z" fill="url(#pinGrad)"/><path d="M20 12h8v8h8v8h-8v8h-8v-8h-8v-8h8z" fill="#071321"/></svg>
+<svg viewBox="0 0 48 54" aria-hidden="true"><defs><linearGradient id="pinGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F3B64A"/><stop offset=".52" stop-color="#D66A28"/><stop offset="1" stop-color="#9D351F"/></linearGradient></defs><path d="M24 2.5C12 2.5 3.5 11.2 3.5 23c0 13.4 20.5 28.6 20.5 28.6S44.5 36.4 44.5 23C44.5 11.2 36 2.5 24 2.5Z" fill="url(#pinGrad)" stroke="#8F321B" stroke-width="1.2"/><path d="M20.2 12.5h7.6v7.6h7.6v7.6h-7.6v7.6h-7.6v-7.6h-7.6v-7.6h7.6z" fill="#FFF8EF"/></svg>
 <span>DME<span>via</span></span>
 </a>
 <div class="top-note">Connected intelligence for DMEPOS</div>
@@ -190,20 +230,20 @@ h1 em{color:#982B27!important}
 <a class="choice suppliers" href="dme-suppliers.html" aria-label="Explore DME supplier search">
 <div class="art" aria-hidden="true">
 <svg class="equipment" viewBox="0 0 520 390" fill="none">
-<defs><linearGradient id="metal" x1="80" y1="40" x2="410" y2="350"><stop stop-color="#F7FBFF"/><stop offset=".28" stop-color="#9BAFC2"/><stop offset=".55" stop-color="#40566D"/><stop offset=".8" stop-color="#D9E8F3"/><stop offset="1" stop-color="#5D7288"/></linearGradient><linearGradient id="blueMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5B84B"/><stop offset="1" stop-color="#B74425"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<defs><linearGradient id="metal" x1="80" y1="40" x2="410" y2="350"><stop stop-color="#FFF8EE"/><stop offset=".28" stop-color="#D7DCE1"/><stop offset=".55" stop-color="#687582"/><stop offset=".8" stop-color="#FFF1DC"/><stop offset="1" stop-color="#8D9AA5"/></linearGradient><linearGradient id="blueMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF0C7"/><stop offset="1" stop-color="#D66A28"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="9"/></filter></defs>
 <ellipse cx="260" cy="333" rx="160" ry="24" fill="#D65A1F" opacity=".15" filter="url(#glow)"/>
 <g class="orbit"><circle cx="260" cy="190" r="166" stroke="#D65A1F" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="3 11"/><circle cx="260" cy="24" r="5" fill="#D65A1F"/><circle cx="426" cy="190" r="3" fill="#C6531B"/></g>
 <g transform="translate(72 55)">
-<path d="M95 185 145 95Q155 78 176 78h94q23 0 33 21l45 86q8 16-4 29l-31 33H119q-32-8-24-37Z" fill="url(#metal)" stroke="#F8E7D5" stroke-width="3"/>
-<path d="M151 98h114l36 70H116z" fill="#3A2924" stroke="#A75A39" stroke-width="4"/>
-<path d="M171 112h75l21 39h-116z" fill="#211815"/>
-<path d="M190 119h40v7h-40zM190 134h58v4h-58z" fill="#D65A1F" opacity=".85"/>
+<path d="M95 185 145 95Q155 78 176 78h94q23 0 33 21l45 86q8 16-4 29l-31 33H119q-32-8-24-37Z" fill="url(#metal)" stroke="#FFF8EF" stroke-width="3"/>
+<path d="M151 98h114l36 70H116z" fill="#4C3026" stroke="#D68A4B" stroke-width="4"/>
+<path d="M171 112h75l21 39h-116z" fill="#241B18"/>
+<path d="M190 119h40v7h-40zM190 134h58v4h-58z" fill="#F3B64A" opacity=".95"/>
 <circle cx="130" cy="239" r="37" fill="#2B211D" stroke="url(#metal)" stroke-width="12"/><circle cx="130" cy="239" r="13" fill="url(#blueMetal)"/>
 <circle cx="302" cy="239" r="37" fill="#2B211D" stroke="url(#metal)" stroke-width="12"/><circle cx="302" cy="239" r="13" fill="url(#blueMetal)"/>
 <path d="M116 181h210" stroke="#F7FBFF" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
 <path d="M175 77V50h95v28" stroke="url(#metal)" stroke-width="12" stroke-linecap="round"/>
 </g>
-<g class="pulse"><circle cx="425" cy="85" r="12" fill="#D65A1F" opacity=".18"/><circle cx="425" cy="85" r="4" fill="#5DEBFA"/></g>
+<g class="pulse"><circle cx="425" cy="85" r="12" fill="#D65A1F" opacity=".18"/><circle cx="425" cy="85" r="4" fill="#FFE0A3"/></g>
 </svg>
 </div>
 <div class="content"><div class="index">01 / Discover</div><h2>DME Supplier Search</h2><p>Find durable medical equipment suppliers by equipment category and location. Explore the directory and connect with suppliers serving your needs.</p><span class="enter">Explore suppliers <span class="arrow">↗</span></span></div>
