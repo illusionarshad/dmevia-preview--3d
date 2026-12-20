@@ -15,6 +15,7 @@ if(existingHeader){existingHeader.replaceWith(chromeHeader)}else{const heroHeade
 // Remove only legacy horizontal navigation; replace old rails with one consistent glass quick-navigation rail.
 document.querySelectorAll('body > nav, body > header nav').forEach(el=>el.remove());
 document.querySelectorAll('.glass-sidebar').forEach(el=>el.remove());
+document.querySelectorAll('.supplier-access').forEach(el=>el.remove());
 const rail=document.createElement('aside');rail.className='dme-glass-rail';rail.setAttribute('aria-label','Quick navigation');
 rail.innerHTML='<a href="index.html" '+(active==='home'?'aria-current="page"':'')+'><span class="dme-rail-icon">⌂</span><span>Home</span></a><a href="rule-radar.html" '+(active==='suite'?'aria-current="page"':'')+'><span class="dme-rail-icon">◎</span><span>Compliance<br>Suite</span></a><a href="learning-hub.html" '+(active==='learning'?'aria-current="page"':'')+'><span class="dme-rail-icon">▤</span><span>Learning<br>Hub</span></a><a href="dme-suppliers.html" '+(active==='suppliers'?'aria-current="page"':'')+'><span class="dme-rail-icon">✚</span><span>Suppliers</span></a><a href="contact.html"><span class="dme-rail-icon">✉</span><span>Support</span></a>';
 document.body.append(rail);
