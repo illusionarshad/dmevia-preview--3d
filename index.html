@@ -209,6 +209,35 @@ h1 em{color:#982B27!important}
 .footer b{color:#211915!important}
 .equipment{filter:drop-shadow(0 25px 30px rgba(74,38,20,.25))!important}
 @media(prefers-reduced-motion:reduce){.equipment,.orbit,.pulse{animation:none!important}}
+
+/* FINAL card surface override: dark warm surfaces, rounded corners, no pale washout. */
+#dme-destination-card-final{display:block}
+.stage .choices>a.choice{
+ border-radius:28px!important;
+ overflow:hidden!important;
+ background:#A74417!important;
+ border:1px solid rgba(92,39,16,.42)!important;
+ box-shadow:0 22px 60px rgba(77,36,17,.18)!important;
+}
+.stage .choices>a.choice:before{
+ background:radial-gradient(ellipse at 76% 22%,rgba(255,196,122,.24),transparent 43%),linear-gradient(145deg,#B9521D 0%,#A13D15 52%,#76290F 100%)!important;
+ opacity:1!important;
+}
+.stage .choices>a.choice.compliance:before{
+ background:radial-gradient(ellipse at 76% 22%,rgba(255,174,126,.22),transparent 43%),linear-gradient(145deg,#A53A27 0%,#85251F 55%,#5C171B 100%)!important;
+ opacity:1!important;
+}
+.stage .choices>a.choice:after{
+ background:linear-gradient(0deg,rgba(39,15,9,.97) 0%,rgba(48,18,11,.83) 35%,rgba(61,23,12,.12) 78%,rgba(61,23,12,.02) 100%)!important;
+}
+.stage .choices>a.choice:hover{transform:translateY(-8px)!important;border-color:#F5B64B!important;box-shadow:0 32px 85px rgba(77,36,17,.28),0 0 42px rgba(214,106,40,.2)!important}
+.stage .choices>a.choice.compliance:hover{border-color:#FF9A78!important}
+.stage .choices>a.choice .content h2{color:#FFF8EF!important}
+.stage .choices>a.choice .content p{color:#F5E6D9!important}
+.stage .choices>a.choice .index{color:#FFE0BD!important}
+.stage .choices>a.choice .enter{color:#FFE6C7!important}
+.stage .choices>a.choice .arrow{border-color:rgba(255,239,220,.78)!important;color:#FFF7EC!important}
+@media(max-width:800px){.stage .choices>a.choice{border-radius:23px!important}}
 </style>
 
 </head>
