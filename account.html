@@ -381,6 +381,91 @@ footer {
 }
 </style>
 <link rel="stylesheet" href="assets/dmevia-depth.css?v=2.2">
+
+<style id="dme-account-contrast-final">
+/* Final, page-local contrast contract for the customer portal.
+   Kept in account.html so it cannot be defeated by shared theme cache/order. */
+html body .account-layout > .intro{
+  background:linear-gradient(145deg,#0F172A 0%,#173653 100%) !important;
+  color:#F8FAFC !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  isolation:isolate !important;
+}
+html body .account-layout > .intro h1,
+html body .account-layout > .intro p,
+html body .account-layout > .intro .benefit{
+  color:#F8FAFC !important;
+  -webkit-text-fill-color:#F8FAFC !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  text-shadow:none !important;
+}
+html body .account-layout > .intro h1{
+  font-family:'Manrope','DM Sans',sans-serif !important;
+  font-weight:800 !important;
+  line-height:1.18 !important;
+}
+html body .account-layout > .intro h1 .gradient{
+  color:#00B4D8 !important;
+  -webkit-text-fill-color:#00B4D8 !important;
+  background:none !important;
+  opacity:1 !important;
+}
+html body .account-layout > .intro .badge{
+  display:inline-flex !important;
+  align-items:center !important;
+  width:max-content !important;
+  max-width:100% !important;
+  padding:8px 14px !important;
+  background:#DDF7FC !important;
+  border:1px solid #8EDDED !important;
+  color:#075985 !important;
+  -webkit-text-fill-color:#075985 !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+html body .account-layout > .intro .benefits{
+  opacity:1 !important;
+  visibility:visible !important;
+}
+html body .account-layout > .intro .benefit{
+  display:flex !important;
+  align-items:center !important;
+  gap:12px !important;
+  font-weight:600 !important;
+}
+html body .account-layout > .intro .check{
+  flex:0 0 30px !important;
+  width:30px !important;
+  height:30px !important;
+  display:grid !important;
+  place-items:center !important;
+  border-radius:50% !important;
+  background:rgba(0,180,216,.2) !important;
+  color:#67E8F9 !important;
+  -webkit-text-fill-color:#67E8F9 !important;
+}
+html body .account-layout > .form-panel{
+  background:#FFFFFF !important;
+  color:#0F172A !important;
+}
+html body .account-layout > .form-panel h2,
+html body .account-layout > .form-panel label,
+html body .account-layout > .form-panel .subtitle{
+  color:#0F172A !important;
+  -webkit-text-fill-color:#0F172A !important;
+  opacity:1 !important;
+}
+html body .dme-unified-links .dme-nav-cta{
+  color:#FFFFFF !important;
+  -webkit-text-fill-color:#FFFFFF !important;
+}
+@media(max-width:760px){
+ html body .account-layout > .intro{padding:30px 24px !important}
+}
+</style>
+
 </head>
 
 <body>
