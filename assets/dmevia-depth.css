@@ -1,5 +1,5 @@
 /* DMEvia Compliance Suite — perspective-led scroll experience */
-:root{--dme-teal:#087f78;--dme-orange:#f47721;--dme-red:#e12632}
+:root{--dme-teal:#087f78;--dme-turquoise:#14d6c0;--dme-orange:#f47721;--dme-orange-deep:#e85a32;--dme-orange-soft:#fff0e6;--dme-red:#e12632}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 .dme-scroll-progress{position:fixed;z-index:9999;top:0;left:0;height:4px;width:100%;transform-origin:left center;transform:scaleX(var(--dme-scroll,0));background:linear-gradient(90deg,var(--dme-teal),var(--dme-orange),var(--dme-red));pointer-events:none}
 .dme-depth{position:relative;transform-style:preserve-3d;backface-visibility:hidden;will-change:transform;--dme-y:0px;--dme-rot:0deg;--dme-roty:0deg;--dme-scale:1;transform:perspective(1250px) translate3d(0,var(--dme-y),0) rotateX(var(--dme-rot)) rotateY(var(--dme-roty)) scale(var(--dme-scale))}
@@ -203,8 +203,8 @@ html{scroll-behavior:smooth;scroll-padding-top:96px}
 .dme-unified-links{display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,1.7vw,25px)}
 .dme-unified-links a{display:inline-flex;align-items:center;min-height:42px;padding:8px 2px;color:#29434b!important;text-decoration:none!important;font-size:.88rem;font-weight:700;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s,transform .2s}
 .dme-unified-links a:hover,.dme-unified-links a[aria-current=page]{color:#087f78!important;border-bottom-color:#14b8a6;transform:translateY(-1px)}
-.dme-unified-links .dme-nav-cta{padding:10px 17px;border:0;border-radius:12px;color:#fff!important;background:linear-gradient(110deg,#e85a32,#cf263d)!important;box-shadow:0 8px 20px rgba(190,55,48,.18)}
-.dme-unified-links .dme-nav-cta:hover{color:#fff!important;border:0;transform:translateY(-2px);box-shadow:0 12px 25px rgba(190,55,48,.25)}
+.dme-unified-links .dme-nav-cta{padding:10px 17px;border:0;border-radius:12px;color:#fff!important;background:linear-gradient(110deg,var(--dme-orange),var(--dme-orange-deep))!important;box-shadow:0 8px 20px rgba(244,119,33,.24)}
+.dme-unified-links .dme-nav-cta:hover{color:#fff!important;border:0;transform:translateY(-2px);box-shadow:0 12px 25px rgba(244,119,33,.32)}
 .dme-nav-toggle{display:none;border:1px solid rgba(8,52,62,.2);border-radius:10px;background:#fff;padding:10px;cursor:pointer}
 .dme-nav-toggle i{display:block;width:20px;height:2px;margin:4px 0;background:#123640;border-radius:2px}
 .dme-unified-footer{position:relative!important;display:block!important;margin-top:64px!important;padding:54px 0 22px!important;color:#e6f1f2!important;background:radial-gradient(ellipse at 8% 0%,rgba(20,184,166,.18),transparent 35%),linear-gradient(135deg,#082b35,#0b1d2c 62%,#171d36)!important;border-top:1px solid rgba(120,220,208,.28)!important}
@@ -458,3 +458,10 @@ html.dme-dark-theme .plan-label,html.dme-dark-theme .texas-badge{
 /* Preserve component geometry for status containers and indicator dots. */
 .status-card{display:block!important;min-height:0!important;padding:20px!important;border-radius:16px!important;background:rgba(22,198,178,.08)!important;color:inherit!important}
 .account-status-indicator{display:inline-block!important;min-height:0!important;width:9px;height:9px;padding:0!important;border-radius:50%!important}
+
+
+/* DMEvia brand accent: orange is a deliberate, visible part of the core palette. */
+.dme-unified-kicker{color:var(--dme-orange)!important}
+.dme-unified-footer-col h3{ text-decoration-color:var(--dme-orange)!important }
+.dme-unified-links .dme-nav-cta,
+.dme-unified-links .dme-nav-cta:hover{background:linear-gradient(110deg,#f47721,#e85a32)!important}
