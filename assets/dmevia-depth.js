@@ -8,9 +8,12 @@ const nav='<div class="dme-unified-nav-inner"><a class="dme-unified-brand" href=
 const chromeHeader=document.createElement('div');chromeHeader.className='dme-unified-header';chromeHeader.innerHTML=nav;
 const existingHeader=document.querySelector('header:not(.hero)');
 if(existingHeader){existingHeader.replaceWith(chromeHeader)}else{const heroHeader=document.querySelector('header.hero');if(heroHeader)heroHeader.before(chromeHeader);else document.body.prepend(chromeHeader)}
-// Remove legacy page-level navigation and the old floating rail: the shared header is the sole site navigation.
+// Remove only legacy horizontal navigation; replace old rails with one consistent glass quick-navigation rail.
 document.querySelectorAll('body > nav, body > header nav').forEach(el=>el.remove());
 document.querySelectorAll('.glass-sidebar').forEach(el=>el.remove());
+const rail=document.createElement('aside');rail.className='dme-glass-rail';rail.setAttribute('aria-label','Quick navigation');
+rail.innerHTML='<a href="index.html" '+(active==='home'?'aria-current="page"':'')+'><span class="dme-rail-icon">⌂</span><span>Home</span></a><a href="rule-radar.html" '+(active==='suite'?'aria-current="page"':'')+'><span class="dme-rail-icon">◎</span><span>Compliance<br>Suite</span></a><a href="learning-hub.html" '+(active==='learning'?'aria-current="page"':'')+'><span class="dme-rail-icon">▤</span><span>Learning<br>Hub</span></a><a href="dme-suppliers.html" '+(active==='suppliers'?'aria-current="page"':'')+'><span class="dme-rail-icon">✚</span><span>Suppliers</span></a><a href="contact.html"><span class="dme-rail-icon">✉</span><span>Support</span></a>';
+document.body.append(rail);
 const current=document.querySelector('.dme-unified-links [data-key="'+active+'"]');if(current)current.setAttribute('aria-current','page');
 const toggle=document.querySelector('.dme-nav-toggle'),links=document.querySelector('.dme-unified-links');
 toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));links.classList.toggle('is-open',open)});
