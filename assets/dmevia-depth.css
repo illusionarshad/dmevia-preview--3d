@@ -304,3 +304,70 @@ html.dme-light-theme body .hero-copy h1 .grad,
 html.dme-light-theme body .hero h1 .grad{background:none!important;color:#075e59!important;-webkit-text-fill-color:#075e59!important;text-shadow:0 2px 0 rgba(255,255,255,.34);font-weight:850!important}
 html.dme-light-theme body .hero-copy h1{color:#102d35!important;font-weight:850!important}
 html.dme-light-theme body .hero-copy .hero-subheading{color:#087f78!important;font-weight:850!important}
+
+
+/* Rail layout fix: keep every shortcut vertically stacked inside the glass capsule. */
+.dme-glass-rail{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:center!important;width:82px!important;min-width:82px!important;height:auto!important;max-height:calc(100vh - 150px);overflow:visible;gap:2px}
+.dme-glass-rail a{width:100%!important;min-width:0!important;flex:0 0 auto!important}
+@media(max-width:1399px){.dme-glass-rail{display:none!important}}
+
+/* Account access: bright, calm surfaces with dark, readable form copy. */
+html.dme-account-page body{background:radial-gradient(ellipse at 8% 12%,rgba(104,220,202,.25),transparent 34%),radial-gradient(ellipse at 92% 30%,rgba(255,174,142,.23),transparent 35%),linear-gradient(135deg,#f3faf7,#f7f8f3 52%,#fff2ed)!important;color:#102d35!important}
+html.dme-account-page .dme-unified-header{width:100%!important;background:rgba(249,253,251,.97)!important}
+html.dme-account-page .dme-unified-nav-inner{width:min(1440px,94%)!important;margin:0 auto!important;background:transparent!important}
+html.dme-account-page .account-layout{background:rgba(255,255,255,.92)!important;border:1px solid rgba(8,127,120,.18)!important;box-shadow:0 28px 75px rgba(20,62,57,.13)!important}
+html.dme-account-page .intro{background:radial-gradient(ellipse at 8% 5%,rgba(20,184,166,.13),transparent 50%),linear-gradient(145deg,#fff,#f1faf7)!important;color:#102d35!important}
+html.dme-account-page .intro h1,html.dme-account-page .form-panel h2{color:#102d35!important}
+html.dme-account-page .intro .gradient{background:none!important;color:#087f78!important;-webkit-text-fill-color:#087f78!important}
+html.dme-account-page .intro p,html.dme-account-page .form-footer{color:#40545a!important}
+html.dme-account-page .benefit{color:#40545a!important}
+html.dme-account-page .form-panel{background:rgba(255,255,255,.97)!important;color:#102d35!important;border-left:1px solid rgba(8,127,120,.12)}
+html.dme-account-page .form-panel :is(label,.subtitle){color:#40545a!important}
+html.dme-account-page .form-panel input{background:#f7fbfa!important;color:#102d35!important;border:1px solid rgba(16,72,73,.2)!important}
+html.dme-account-page .form-panel input::placeholder{color:#748582!important}
+html.dme-account-page .form-panel .tab{color:#526966!important}
+html.dme-account-page .form-panel .tab.active{color:#075e59!important;background:rgba(8,127,120,.12)!important}
+html.dme-account-page .form-panel .forgot,html.dme-account-page .form-footer a{color:#087f78!important}
+html.dme-account-page .form-panel .message.success{color:#075e59!important}
+html.dme-account-page .form-panel .message.error{color:#a52a32!important}
+
+/* Learning Hub: warm white course workspace; preserve course/assessment functionality. */
+html.dme-learning-page body{background:radial-gradient(ellipse at 10% 5%,rgba(104,220,202,.2),transparent 36%),linear-gradient(135deg,#f3faf7,#f7f8f3 58%,#fff2ed)!important;color:#102d35!important}
+html.dme-learning-page .wrap{width:min(1120px,90%)!important;margin:42px auto!important}
+html.dme-learning-page .wrap>h1,html.dme-learning-page .wrap>h2{color:#102d35!important}
+html.dme-learning-page .wrap>.muted{color:#40545a!important}
+html.dme-learning-page .panel,html.dme-learning-page .admin-review{background:rgba(255,255,255,.92)!important;border:1px solid rgba(8,127,120,.16)!important;color:#102d35!important;box-shadow:0 18px 50px rgba(20,62,57,.09)!important}
+html.dme-learning-page .panel :is(h2,h3,h4,strong){color:#102d35!important}
+html.dme-learning-page .panel :is(p,small,.muted,li){color:#40545a!important}
+html.dme-learning-page .course{background:#f5faf8!important;color:#102d35!important;border:1px solid rgba(8,127,120,.18)!important}
+html.dme-learning-page .course:hover,html.dme-learning-page .course.selected{background:#e5f5f1!important;border-color:#087f78!important}
+html.dme-learning-page .course small,html.dme-learning-page .lesson-link small{color:#526966!important}
+html.dme-learning-page .lesson-link{background:#f7fbfa!important;color:#173c3b!important;border:1px solid rgba(8,127,120,.18)!important}
+html.dme-learning-page .lesson-link:hover,html.dme-learning-page .lesson-link.selected{background:#e8f7f3!important;border-color:#087f78!important}
+html.dme-learning-page .lesson-view{color:#183a3a!important}
+html.dme-learning-page .lesson-view :is(h1,h2,h3,h4){color:#102d35!important}
+html.dme-learning-page .lesson-view :is(p,li,blockquote){color:#40545a!important}
+html.dme-learning-page .lesson-view pre,html.dme-learning-page .lesson-view code{background:#edf4f2!important;color:#173c3b!important}
+html.dme-learning-page .notice{background:#eaf8f4!important;color:#174b45!important;border-color:rgba(8,127,120,.22)!important}
+html.dme-learning-page .notice .muted{color:#405f59!important}
+html.dme-learning-page .action-btn{background:linear-gradient(120deg,#087f78,#0d9488)!important;color:#fff!important;border-color:#087f78!important}
+html.dme-learning-page .admin-tag,html.dme-learning-page .admin-pill{color:#075e59!important;background:#e2f5ef!important}
+html.dme-learning-page input,html.dme-learning-page select,html.dme-learning-page textarea{background:#fff!important;color:#102d35!important;border:1px solid rgba(8,127,120,.25)!important}
+
+/* Contact: clear white form surface, high-contrast labels and controls. */
+html.dme-contact-page body{background:radial-gradient(ellipse at 8% 12%,rgba(104,220,202,.23),transparent 34%),radial-gradient(ellipse at 92% 30%,rgba(255,174,142,.2),transparent 35%),linear-gradient(135deg,#f3faf7,#f7f8f3 52%,#fff2ed)!important;color:#102d35!important}
+html.dme-contact-page .form-card{background:rgba(255,255,255,.94)!important;border:1px solid rgba(8,127,120,.18)!important;box-shadow:0 24px 65px rgba(20,62,57,.12)!important;color:#102d35!important}
+html.dme-contact-page .form-card :is(h2,h3,strong){color:#102d35!important}
+html.dme-contact-page .form-card :is(p,.note,.topic-head p){color:#40545a!important}
+html.dme-contact-page .form-card .field label{color:#294a48!important}
+html.dme-contact-page .form-card .field input,html.dme-contact-page .form-card .field select,html.dme-contact-page .form-card .field textarea{background:#f7fbfa!important;color:#102d35!important;border:1px solid rgba(16,72,73,.22)!important}
+html.dme-contact-page .form-card .field input::placeholder,html.dme-contact-page .form-card .field textarea::placeholder{color:#71817e!important}
+html.dme-contact-page .form-card .note a{color:#087f78!important}
+html.dme-contact-page .form-card .warn{background:#fff7e9!important;color:#76501c!important;border-color:rgba(190,125,35,.28)!important}
+html.dme-contact-page .form-card .warn strong{color:#67410e!important}
+html.dme-contact-page .form-card .err{color:#b42336!important}
+html.dme-contact-page .page-hero h1{color:#102d35!important}
+html.dme-contact-page .page-hero p{color:#40545a!important}
+html.dme-contact-page .page-hero .eyebrow{background:rgba(255,255,255,.82)!important;color:#075e59!important;border-color:rgba(8,127,120,.22)!important}
+html.dme-contact-page .dme-glass-rail{display:flex!important}
+@media(max-width:1399px){html.dme-account-page .dme-glass-rail,html.dme-learning-page .dme-glass-rail,html.dme-contact-page .dme-glass-rail{display:none!important}}
