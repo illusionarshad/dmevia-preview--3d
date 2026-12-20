@@ -201,3 +201,7 @@ html.dme-suite-page body .price-card .checkout-button{
  -webkit-text-fill-color:#FFF9F1!important;border:1px solid #8F3518!important;
  box-shadow:0 10px 24px rgba(143,53,24,.2)!important
 }
+
+html.dme-suite-page.dme-light-theme body .hero h1,
+html.dme-suite-page body .hero h1{color:#171311!important;-webkit-text-fill-color:#171311!important}
+html.dme-suite-page.dme-light-theme body .hero p{color:#51443D!important}
