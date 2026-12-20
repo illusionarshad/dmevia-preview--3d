@@ -755,11 +755,14 @@ form.addEventListener("submit", async function(event) {
                 "success"
             );
 
-            // Send authenticated customers to the existing dashboard.
-            // The dashboard reads the signed-in user's own subscription
-            // through Supabase Row Level Security.
+            // Honour only the known internal Learning Hub return route.
+            // All other sign-ins continue to the customer dashboard.
+            const requestedNext = new URLSearchParams(window.location.search).get("next");
+            const destination = requestedNext === "learning-hub.html"
+                ? "learning-hub.html"
+                : "dashboard.html";
             window.setTimeout(() => {
-                window.location.assign("dashboard.html");
+                window.location.assign(destination);
             }, 700);
 
         }
