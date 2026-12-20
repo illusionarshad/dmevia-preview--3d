@@ -949,3 +949,47 @@ body.dme-how-it-works main .note p{
 @media(prefers-reduced-motion:reduce){
  .dme-depth{transform:none!important}
 }
+
+
+/* Supplier Directory contrast: replace white-on-translucent category labels with clear cards. */
+body.dme-supplier-directory .category{
+ background:rgba(255,255,255,.94)!important;
+ border:1px solid rgba(15,23,42,.10)!important;
+ color:#0F172A!important;
+ box-shadow:0 12px 30px rgba(15,23,42,.07)!important;
+}
+body.dme-supplier-directory .category strong{
+ color:#0F172A!important;-webkit-text-fill-color:#0F172A!important;
+ font-weight:800!important;
+}
+body.dme-supplier-directory .category small{
+ color:#475569!important;-webkit-text-fill-color:#475569!important;
+}
+body.dme-supplier-directory .category .icon{
+ background:linear-gradient(145deg,#DDF7FC,#E8F7F4)!important;
+ color:#0077B6!important;
+}
+body.dme-supplier-directory .category .icon svg{
+ stroke:#0077B6!important;
+}
+body.dme-supplier-directory .category:hover,
+body.dme-supplier-directory .category.active{
+ border-color:#0077B6!important;
+ background:#F8FAFC!important;
+}
+body.dme-supplier-directory .request-cta{
+ color:#F8FAFC!important;
+}
+body.dme-supplier-directory .request-cta h3,
+body.dme-supplier-directory .request-cta p{
+ color:#F8FAFC!important;-webkit-text-fill-color:#F8FAFC!important;
+}
+body.dme-supplier-directory .request-btn{
+ color:#0F172A!important;-webkit-text-fill-color:#0F172A!important;
+}
+body.dme-supplier-directory .info-strip{
+ color:#334155!important;-webkit-text-fill-color:#334155!important;
+}
+body.dme-supplier-directory .info-strip strong{
+ color:#0F172A!important;-webkit-text-fill-color:#0F172A!important;
+}
