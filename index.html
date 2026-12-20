@@ -136,12 +136,47 @@ h1 em{color:#D94B35!important}
 }
 
 </style>
+
+<style id="dme-warm-cinematic-palette">
+:root{--ink:#F7F3ED;--white:#171311;--muted:#51443D;--blue:#9F351F;--cyan:#C6531B;--coral:#8F1D24;--gold:#E9A23B}
+html,body{background:#F7F3ED!important;color:#171311!important}
+.stage{background:radial-gradient(ellipse at 50% 0%,#FFFCF7 0%,#F7F1E8 58%,#EDE2D5 100%)!important}
+.stage:before{opacity:.11!important;background-image:linear-gradient(rgba(65,35,24,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(65,35,24,.07) 1px,transparent 1px)!important}
+.top{border-bottom:1px solid rgba(53,32,24,.14)!important}
+.top-note{color:#6C554A!important}
+.brand{color:#171311!important}
+.brand span span{color:#A93424!important}
+.kicker{color:#A43B20!important}
+.kicker:before,.kicker:after{background:linear-gradient(90deg,transparent,#C6531B)!important}
+h1{color:#171311!important}
+h1 em{color:#982B27!important}
+.intro p{color:#51443D!important}
+.choice{background:#FFFDF9!important;border-color:rgba(89,48,30,.18)!important}
+.choice:before{background:radial-gradient(ellipse at 70% 28%,rgba(198,83,27,.18),transparent 49%),linear-gradient(155deg,#FFFCF7,#F0E5D8 75%)!important}
+.choice.compliance:before{background:radial-gradient(ellipse at 72% 28%,rgba(143,29,36,.17),transparent 46%),linear-gradient(155deg,#FFFCF7,#EFE1DC 75%)!important}
+.choice:after{background:linear-gradient(0deg,rgba(255,253,249,.99) 0%,rgba(255,253,249,.93) 42%,rgba(255,253,249,.02) 100%)!important}
+.choice:hover{border-color:#C6531B!important;box-shadow:0 28px 90px rgba(74,38,20,.13),0 0 48px rgba(198,83,27,.12)!important}
+.choice.compliance:hover{border-color:#982B27!important;box-shadow:0 28px 90px rgba(74,38,20,.13),0 0 48px rgba(143,29,36,.12)!important}
+.content h2{color:#171311!important}
+.content p{color:#51443D!important}
+.index{color:#9B4A2E!important}
+.index:after{background:rgba(151,55,35,.38)!important}
+.enter{color:#8F251F!important}
+.arrow{border-color:rgba(143,37,31,.45)!important;color:#8F251F!important}
+.choice:hover .arrow{background:#C6531B!important;border-color:#C6531B!important;color:#fff!important}
+.compliance:hover .arrow{background:#982B27!important;border-color:#982B27!important;color:#fff!important}
+.footer{color:#75665C!important}
+.footer b{color:#211915!important}
+.equipment{filter:drop-shadow(0 25px 30px rgba(74,38,20,.25))!important}
+@media(prefers-reduced-motion:reduce){.equipment,.orbit,.pulse{animation:none!important}}
+</style>
+
 </head>
 <body>
 <main class="stage">
 <header class="top">
 <a class="brand" href="index.html" aria-label="DMEvia home">
-<svg viewBox="0 0 48 54" aria-hidden="true"><defs><linearGradient id="pinGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00B4D8"/><stop offset="1" stop-color="#0077B6"/></linearGradient></defs><path d="M24 2C11.8 2 3 11.2 3 23.1 3 37.4 24 52 24 52s21-14.6 21-28.9C45 11.2 36.2 2 24 2Z" fill="url(#pinGrad)"/><path d="M20 12h8v8h8v8h-8v8h-8v-8h-8v-8h8z" fill="#071321"/></svg>
+<svg viewBox="0 0 48 54" aria-hidden="true"><defs><linearGradient id="pinGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D65A1F"/><stop offset="1" stop-color="#0077B6"/></linearGradient></defs><path d="M24 2C11.8 2 3 11.2 3 23.1 3 37.4 24 52 24 52s21-14.6 21-28.9C45 11.2 36.2 2 24 2Z" fill="url(#pinGrad)"/><path d="M20 12h8v8h8v8h-8v8h-8v-8h-8v-8h8z" fill="#071321"/></svg>
 <span>DME<span>via</span></span>
 </a>
 <div class="top-note">Connected intelligence for DMEPOS</div>
@@ -155,20 +190,20 @@ h1 em{color:#D94B35!important}
 <a class="choice suppliers" href="dme-suppliers.html" aria-label="Explore DME supplier search">
 <div class="art" aria-hidden="true">
 <svg class="equipment" viewBox="0 0 520 390" fill="none">
-<defs><linearGradient id="metal" x1="80" y1="40" x2="410" y2="350"><stop stop-color="#F7FBFF"/><stop offset=".28" stop-color="#9BAFC2"/><stop offset=".55" stop-color="#40566D"/><stop offset=".8" stop-color="#D9E8F3"/><stop offset="1" stop-color="#5D7288"/></linearGradient><linearGradient id="blueMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#42D9F4"/><stop offset="1" stop-color="#00669C"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="9"/></filter></defs>
-<ellipse cx="260" cy="333" rx="160" ry="24" fill="#00B4D8" opacity=".15" filter="url(#glow)"/>
-<g class="orbit"><circle cx="260" cy="190" r="166" stroke="#5ADBF0" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="3 11"/><circle cx="260" cy="24" r="5" fill="#00B4D8"/><circle cx="426" cy="190" r="3" fill="#F4A261"/></g>
+<defs><linearGradient id="metal" x1="80" y1="40" x2="410" y2="350"><stop stop-color="#F7FBFF"/><stop offset=".28" stop-color="#9BAFC2"/><stop offset=".55" stop-color="#40566D"/><stop offset=".8" stop-color="#D9E8F3"/><stop offset="1" stop-color="#5D7288"/></linearGradient><linearGradient id="blueMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5B84B"/><stop offset="1" stop-color="#B74425"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<ellipse cx="260" cy="333" rx="160" ry="24" fill="#D65A1F" opacity=".15" filter="url(#glow)"/>
+<g class="orbit"><circle cx="260" cy="190" r="166" stroke="#D65A1F" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="3 11"/><circle cx="260" cy="24" r="5" fill="#D65A1F"/><circle cx="426" cy="190" r="3" fill="#C6531B"/></g>
 <g transform="translate(72 55)">
-<path d="M95 185 145 95Q155 78 176 78h94q23 0 33 21l45 86q8 16-4 29l-31 33H119q-32-8-24-37Z" fill="url(#metal)" stroke="#E7F5FF" stroke-width="3"/>
-<path d="M151 98h114l36 70H116z" fill="#10243A" stroke="#6E8BA4" stroke-width="4"/>
-<path d="M171 112h75l21 39h-116z" fill="#071523"/>
-<path d="M190 119h40v7h-40zM190 134h58v4h-58z" fill="#00B4D8" opacity=".85"/>
-<circle cx="130" cy="239" r="37" fill="#101D2C" stroke="url(#metal)" stroke-width="12"/><circle cx="130" cy="239" r="13" fill="url(#blueMetal)"/>
-<circle cx="302" cy="239" r="37" fill="#101D2C" stroke="url(#metal)" stroke-width="12"/><circle cx="302" cy="239" r="13" fill="url(#blueMetal)"/>
+<path d="M95 185 145 95Q155 78 176 78h94q23 0 33 21l45 86q8 16-4 29l-31 33H119q-32-8-24-37Z" fill="url(#metal)" stroke="#F8E7D5" stroke-width="3"/>
+<path d="M151 98h114l36 70H116z" fill="#3A2924" stroke="#A75A39" stroke-width="4"/>
+<path d="M171 112h75l21 39h-116z" fill="#211815"/>
+<path d="M190 119h40v7h-40zM190 134h58v4h-58z" fill="#D65A1F" opacity=".85"/>
+<circle cx="130" cy="239" r="37" fill="#2B211D" stroke="url(#metal)" stroke-width="12"/><circle cx="130" cy="239" r="13" fill="url(#blueMetal)"/>
+<circle cx="302" cy="239" r="37" fill="#2B211D" stroke="url(#metal)" stroke-width="12"/><circle cx="302" cy="239" r="13" fill="url(#blueMetal)"/>
 <path d="M116 181h210" stroke="#F7FBFF" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
 <path d="M175 77V50h95v28" stroke="url(#metal)" stroke-width="12" stroke-linecap="round"/>
 </g>
-<g class="pulse"><circle cx="425" cy="85" r="12" fill="#00B4D8" opacity=".18"/><circle cx="425" cy="85" r="4" fill="#5DEBFA"/></g>
+<g class="pulse"><circle cx="425" cy="85" r="12" fill="#D65A1F" opacity=".18"/><circle cx="425" cy="85" r="4" fill="#5DEBFA"/></g>
 </svg>
 </div>
 <div class="content"><div class="index">01 / Discover</div><h2>DME Supplier Search</h2><p>Find durable medical equipment suppliers by equipment category and location. Explore the directory and connect with suppliers serving your needs.</p><span class="enter">Explore suppliers <span class="arrow">↗</span></span></div>
@@ -176,11 +211,11 @@ h1 em{color:#D94B35!important}
 <a class="choice compliance" href="rule-radar.html" aria-label="Explore DMEvia Compliance Suite">
 <div class="art" aria-hidden="true">
 <svg class="equipment" viewBox="0 0 520 390" fill="none">
-<defs><linearGradient id="glass" x1="80" y1="30" x2="420" y2="340"><stop stop-color="#F4A261" stop-opacity=".9"/><stop offset=".45" stop-color="#F8FAFC" stop-opacity=".16"/><stop offset="1" stop-color="#00B4D8" stop-opacity=".8"/></linearGradient><linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4A261"/><stop offset="1" stop-color="#FF6B6B"/></linearGradient></defs>
-<g class="orbit"><ellipse cx="260" cy="190" rx="190" ry="105" transform="rotate(-28 260 190)" stroke="#F4A261" stroke-opacity=".35" stroke-width="1.4" stroke-dasharray="4 10"/><circle cx="440" cy="100" r="5" fill="#F4A261"/></g>
-<g class="orbit two"><ellipse cx="260" cy="190" rx="145" ry="176" transform="rotate(35 260 190)" stroke="#00B4D8" stroke-opacity=".35" stroke-width="1.4" stroke-dasharray="2 9"/><circle cx="105" cy="300" r="5" fill="#00B4D8"/></g>
-<g class="pulse"><path d="M260 44 377 88v91c0 85-48 137-117 174-69-37-117-89-117-174V88z" fill="url(#glass)" stroke="#F4A261" stroke-width="3"/><path d="M260 65 355 101v78c0 67-36 110-95 144-59-34-95-77-95-144v-78z" fill="#0B1422" fill-opacity=".86" stroke="#F8FAFC" stroke-opacity=".45" stroke-width="2"/><path d="m215 194 31 31 63-70" stroke="url(#shield)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><circle cx="260" cy="190" r="139" stroke="#F4A261" stroke-opacity=".13" stroke-width="1"/></g>
-<g fill="#F4A261"><circle cx="118" cy="112" r="4"/><circle cx="401" cy="275" r="4"/><circle cx="365" cy="47" r="3"/></g>
+<defs><linearGradient id="glass" x1="80" y1="30" x2="420" y2="340"><stop stop-color="#C6531B" stop-opacity=".9"/><stop offset=".45" stop-color="#FFF6EA" stop-opacity=".16"/><stop offset="1" stop-color="#D65A1F" stop-opacity=".8"/></linearGradient><linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C6531B"/><stop offset="1" stop-color="#982B27"/></linearGradient></defs>
+<g class="orbit"><ellipse cx="260" cy="190" rx="190" ry="105" transform="rotate(-28 260 190)" stroke="#C6531B" stroke-opacity=".35" stroke-width="1.4" stroke-dasharray="4 10"/><circle cx="440" cy="100" r="5" fill="#C6531B"/></g>
+<g class="orbit two"><ellipse cx="260" cy="190" rx="145" ry="176" transform="rotate(35 260 190)" stroke="#D65A1F" stroke-opacity=".35" stroke-width="1.4" stroke-dasharray="2 9"/><circle cx="105" cy="300" r="5" fill="#D65A1F"/></g>
+<g class="pulse"><path d="M260 44 377 88v91c0 85-48 137-117 174-69-37-117-89-117-174V88z" fill="url(#glass)" stroke="#C6531B" stroke-width="3"/><path d="M260 65 355 101v78c0 67-36 110-95 144-59-34-95-77-95-144v-78z" fill="#0B1422" fill-opacity=".86" stroke="#FFF6EA" stroke-opacity=".45" stroke-width="2"/><path d="m215 194 31 31 63-70" stroke="url(#shield)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><circle cx="260" cy="190" r="139" stroke="#C6531B" stroke-opacity=".13" stroke-width="1"/></g>
+<g fill="#C6531B"><circle cx="118" cy="112" r="4"/><circle cx="401" cy="275" r="4"/><circle cx="365" cy="47" r="3"/></g>
 </svg>
 </div>
 <div class="content"><div class="index">02 / Understand</div><h2>DMEvia Compliance Suite</h2><p>Stay informed on DMEPOS regulations, coverage, coding and operational requirements with focused regulatory intelligence and practical resources.</p><span class="enter">Explore compliance <span class="arrow">↗</span></span></div>
