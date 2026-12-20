@@ -220,8 +220,8 @@ html{scroll-behavior:smooth;scroll-padding-top:96px}
 .dme-unified-footer-bottom{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-top:12px;padding-top:20px;border-top:1px solid rgba(210,238,234,.16)}
 .dme-unified-footer-bottom p{max-width:780px;margin:0;color:#afc2c5!important;font-size:.74rem;line-height:1.65}
 .dme-unified-footer-bottom span{flex-shrink:0;color:#d0dfe0;font-size:.76rem}
-html.dme-light-theme body :is(p,small,label,.muted,.subtitle,.description){color:#40545a}
-html.dme-light-theme body :is(.hero p,.hero-description,.section-heading p,.sec-head p,.card p,.panel p){color:#40545a}
+html.dme-light-theme body :is(p,small,label,.muted,.subtitle,.description){color:#102d35}
+html.dme-light-theme body :is(.hero p,.hero-description,.section-heading p,.sec-head p,.card p,.panel p){color:#102d35}
 html.dme-light-theme body :is(h1,h2,h3) .gradient{background:none!important;color:#087f78!important;-webkit-text-fill-color:#087f78!important}
 html.dme-dark-theme body :is(p,small,label,.muted,.subtitle,.description){color:#c5d5df}
 html.dme-dark-theme body :is(h1,h2,h3) .gradient{background:none!important;color:#65e6d4!important;-webkit-text-fill-color:#65e6d4!important}
@@ -254,7 +254,7 @@ html.dme-dark-theme .dme-nav-toggle i{background:#e6f5f5}
 .dme-unified-nav-inner{min-height:82px!important}
 html.dme-light-theme body .dme-card-3d{color:#102d35!important}
 html.dme-light-theme body .dme-card-3d :is(h2,h3,h4,strong,b){color:#102d35!important}
-html.dme-light-theme body .dme-card-3d :is(p,li,small,label){color:#40545a!important}
+html.dme-light-theme body .dme-card-3d :is(p,li,small,label){color:#102d35!important}
 html.dme-light-theme body .dme-card-3d :is(a:not(.btn)){color:#087f78}
 html.dme-light-theme body .suite-feature .icon{color:#075e59!important;background:linear-gradient(145deg,rgba(8,127,120,.2),rgba(59,130,246,.16))!important;border:1px solid rgba(8,127,120,.28)}
 html.dme-light-theme body .suite-feature .icon svg{stroke:#075e59!important;fill:none}
@@ -278,14 +278,14 @@ html.dme-suite-page .hero h1 .gradient{background:none!important;color:#087f78!i
 .dme-glass-rail a[aria-current=page]{color:#fff!important;background:linear-gradient(135deg,#0b8d83,#2563a8);box-shadow:0 7px 18px rgba(8,127,120,.25)}
 .dme-rail-icon{font-size:21px;line-height:1;font-weight:700}
 html.dme-light-theme:not(.dme-city-page) body{color:#102d35!important;background:radial-gradient(ellipse at 8% 12%,rgba(104,220,202,.26),transparent 34%),radial-gradient(ellipse at 92% 30%,rgba(255,174,142,.24),transparent 35%),linear-gradient(135deg,#f3faf7 0%,#f7f8f3 52%,#fff2ed 100%)!important}
-html.dme-light-theme:not(.dme-city-page) body :is(p,li,small,label,.muted,.subtitle,.description){color:#40545a}
+html.dme-light-theme:not(.dme-city-page) body :is(p,li,small,label,.muted,.subtitle,.description){color:#102d35}
 html.dme-light-theme:not(.dme-city-page) body :is(h1,h2,h3,h4){color:#102d35}
 html.dme-light-theme:not(.dme-city-page) body :is(.intro,.panel,.form-card,.contact-card,.contact-box,.search-panel,.results-section,.section,.step,.feature-card){color:#102d35}
 html.dme-light-theme:not(.dme-city-page) body :is(.intro,.panel,.form-card,.contact-card,.contact-box,.search-panel,.step,.feature-card){background:rgba(255,255,255,.78)!important;border-color:rgba(16,72,73,.14)!important;box-shadow:0 20px 55px rgba(18,60,58,.09)}
 html.dme-light-theme:not(.dme-city-page) body :is(input,select,textarea){background:rgba(255,255,255,.94)!important;color:#102d35!important;border-color:rgba(16,72,73,.22)!important}
 html.dme-light-theme:not(.dme-city-page) body :is(input,textarea)::placeholder{color:#687b7e!important}
 html.dme-light-theme:not(.dme-city-page) body .button,html.dme-light-theme:not(.dme-city-page) body .btn{font-weight:800}
-html.dme-light-theme:not(.dme-city-page) body .hero p,html.dme-light-theme:not(.dme-city-page) body .lede{color:#40545a!important}
+html.dme-light-theme:not(.dme-city-page) body .hero p,html.dme-light-theme:not(.dme-city-page) body .lede{color:#102d35!important}
 html.dme-light-theme:not(.dme-city-page) .dme-unified-header{background:rgba(249,253,251,.94)!important}
 html.dme-suite-page .badge{color:#075e59!important;-webkit-text-fill-color:#075e59!important;background:rgba(255,255,255,.88)!important;border:1px solid rgba(8,127,120,.28)!important;box-shadow:0 5px 18px rgba(8,127,120,.08)}
 html.dme-suite-page .badge-dot{background:#e33d4f!important;box-shadow:0 0 0 4px rgba(227,61,79,.12)!important}
@@ -319,10 +319,10 @@ html.dme-account-page .account-layout{background:rgba(255,255,255,.92)!important
 html.dme-account-page .intro{background:radial-gradient(ellipse at 8% 5%,rgba(20,184,166,.13),transparent 50%),linear-gradient(145deg,#fff,#f1faf7)!important;color:#102d35!important}
 html.dme-account-page .intro h1,html.dme-account-page .form-panel h2{color:#102d35!important}
 html.dme-account-page .intro .gradient{background:none!important;color:#087f78!important;-webkit-text-fill-color:#087f78!important}
-html.dme-account-page .intro p,html.dme-account-page .form-footer{color:#40545a!important}
-html.dme-account-page .benefit{color:#40545a!important}
+html.dme-account-page .intro p,html.dme-account-page .form-footer{color:#102d35!important}
+html.dme-account-page .benefit{color:#102d35!important}
 html.dme-account-page .form-panel{background:rgba(255,255,255,.97)!important;color:#102d35!important;border-left:1px solid rgba(8,127,120,.12)}
-html.dme-account-page .form-panel :is(label,.subtitle){color:#40545a!important}
+html.dme-account-page .form-panel :is(label,.subtitle){color:#102d35!important}
 html.dme-account-page .form-panel input{background:#f7fbfa!important;color:#102d35!important;border:1px solid rgba(16,72,73,.2)!important}
 html.dme-account-page .form-panel input::placeholder{color:#748582!important}
 html.dme-account-page .form-panel .tab{color:#526966!important}
@@ -335,10 +335,10 @@ html.dme-account-page .form-panel .message.error{color:#a52a32!important}
 html.dme-learning-page body{background:radial-gradient(ellipse at 10% 5%,rgba(104,220,202,.2),transparent 36%),linear-gradient(135deg,#f3faf7,#f7f8f3 58%,#fff2ed)!important;color:#102d35!important}
 html.dme-learning-page .wrap{width:min(1120px,90%)!important;margin:42px auto!important}
 html.dme-learning-page .wrap>h1,html.dme-learning-page .wrap>h2{color:#102d35!important}
-html.dme-learning-page .wrap>.muted{color:#40545a!important}
+html.dme-learning-page .wrap>.muted{color:#102d35!important}
 html.dme-learning-page .panel,html.dme-learning-page .admin-review{background:rgba(255,255,255,.92)!important;border:1px solid rgba(8,127,120,.16)!important;color:#102d35!important;box-shadow:0 18px 50px rgba(20,62,57,.09)!important}
 html.dme-learning-page .panel :is(h2,h3,h4,strong){color:#102d35!important}
-html.dme-learning-page .panel :is(p,small,.muted,li){color:#40545a!important}
+html.dme-learning-page .panel :is(p,small,.muted,li){color:#102d35!important}
 html.dme-learning-page .course{background:#f5faf8!important;color:#102d35!important;border:1px solid rgba(8,127,120,.18)!important}
 html.dme-learning-page .course:hover,html.dme-learning-page .course.selected{background:#e5f5f1!important;border-color:#087f78!important}
 html.dme-learning-page .course small,html.dme-learning-page .lesson-link small{color:#526966!important}
@@ -346,7 +346,7 @@ html.dme-learning-page .lesson-link{background:#f7fbfa!important;color:#173c3b!i
 html.dme-learning-page .lesson-link:hover,html.dme-learning-page .lesson-link.selected{background:#e8f7f3!important;border-color:#087f78!important}
 html.dme-learning-page .lesson-view{color:#183a3a!important}
 html.dme-learning-page .lesson-view :is(h1,h2,h3,h4){color:#102d35!important}
-html.dme-learning-page .lesson-view :is(p,li,blockquote){color:#40545a!important}
+html.dme-learning-page .lesson-view :is(p,li,blockquote){color:#102d35!important}
 html.dme-learning-page .lesson-view pre,html.dme-learning-page .lesson-view code{background:#edf4f2!important;color:#173c3b!important}
 html.dme-learning-page .notice{background:#eaf8f4!important;color:#174b45!important;border-color:rgba(8,127,120,.22)!important}
 html.dme-learning-page .notice .muted{color:#405f59!important}
@@ -358,7 +358,7 @@ html.dme-learning-page input,html.dme-learning-page select,html.dme-learning-pag
 html.dme-contact-page body{background:radial-gradient(ellipse at 8% 12%,rgba(104,220,202,.23),transparent 34%),radial-gradient(ellipse at 92% 30%,rgba(255,174,142,.2),transparent 35%),linear-gradient(135deg,#f3faf7,#f7f8f3 52%,#fff2ed)!important;color:#102d35!important}
 html.dme-contact-page .form-card{background:rgba(255,255,255,.94)!important;border:1px solid rgba(8,127,120,.18)!important;box-shadow:0 24px 65px rgba(20,62,57,.12)!important;color:#102d35!important}
 html.dme-contact-page .form-card :is(h2,h3,strong){color:#102d35!important}
-html.dme-contact-page .form-card :is(p,.note,.topic-head p){color:#40545a!important}
+html.dme-contact-page .form-card :is(p,.note,.topic-head p){color:#102d35!important}
 html.dme-contact-page .form-card .field label{color:#294a48!important}
 html.dme-contact-page .form-card .field input,html.dme-contact-page .form-card .field select,html.dme-contact-page .form-card .field textarea{background:#f7fbfa!important;color:#102d35!important;border:1px solid rgba(16,72,73,.22)!important}
 html.dme-contact-page .form-card .field input::placeholder,html.dme-contact-page .form-card .field textarea::placeholder{color:#71817e!important}
@@ -367,7 +367,7 @@ html.dme-contact-page .form-card .warn{background:#fff7e9!important;color:#76501
 html.dme-contact-page .form-card .warn strong{color:#67410e!important}
 html.dme-contact-page .form-card .err{color:#b42336!important}
 html.dme-contact-page .page-hero h1{color:#102d35!important}
-html.dme-contact-page .page-hero p{color:#40545a!important}
+html.dme-contact-page .page-hero p{color:#102d35!important}
 html.dme-contact-page .page-hero .eyebrow{background:rgba(255,255,255,.82)!important;color:#075e59!important;border-color:rgba(8,127,120,.22)!important}
 html.dme-contact-page .dme-glass-rail{display:flex!important}
 @media(max-width:1399px){html.dme-account-page .dme-glass-rail,html.dme-learning-page .dme-glass-rail,html.dme-contact-page .dme-glass-rail{display:none!important}}
@@ -376,10 +376,10 @@ html.dme-contact-page .dme-glass-rail{display:flex!important}
 /* Final page-specific surface polish. */
 html.dme-contact-page.dme-light-theme body .form-card.dme-card-3d{background:rgba(255,255,255,.96)!important;border-color:rgba(8,127,120,.2)!important}
 html.dme-contact-page.dme-light-theme body .form-card .field :is(input,select,textarea){background:#fff!important}
-html.dme-contact-page.dme-light-theme body .form-card .topic-head p,html.dme-contact-page.dme-light-theme body .form-card .note{color:#40545a!important}
+html.dme-contact-page.dme-light-theme body .form-card .topic-head p,html.dme-contact-page.dme-light-theme body .form-card .note{color:#102d35!important}
 html.dme-learning-page.dme-light-theme body .panel.dme-card-3d{background:rgba(255,255,255,.96)!important;color:#102d35!important}
 html.dme-learning-page.dme-light-theme body .panel.dme-card-3d :is(h2,h3,h4,strong){color:#102d35!important}
-html.dme-learning-page.dme-light-theme body .panel.dme-card-3d :is(p,li,small,.muted){color:#40545a!important}
+html.dme-learning-page.dme-light-theme body .panel.dme-card-3d :is(p,li,small,.muted){color:#102d35!important}
 html.dme-learning-page.dme-light-theme body .panel.dme-card-3d .course{background:#f5faf8!important;color:#102d35!important}
 html.dme-learning-page.dme-light-theme body .panel.dme-card-3d .lesson-link{background:#f7fbfa!important;color:#173c3b!important}
 html.dme-account-page.dme-light-theme body .form-panel{box-shadow:none!important}
