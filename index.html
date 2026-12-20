@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080B18">
+<meta name="theme-color" content="#F8F5F0">
 <title>DMEvia — DME Supplier Search & Compliance Intelligence</title>
 <meta name="description" content="Choose your DMEvia experience: discover durable medical equipment suppliers or explore DMEPOS compliance intelligence.">
 <meta property="og:type" content="website">
@@ -70,6 +70,71 @@ h1 em{font-style:normal;color:var(--cyan)}
 @media(max-width:800px){.top{height:70px}.top-note{display:none}.intro{padding-top:44px}.choices{width:calc(100% - 32px);grid-template-columns:1fr;gap:14px;margin-top:18px;min-height:0}.choice{min-height:430px}.art{inset:0 0 45px}.content{padding:26px 26px 30px}.footer{gap:10px;flex-wrap:wrap}.footer span:last-child{display:none}}
 @media(max-width:440px){.choice{min-height:390px}.equipment{width:75%}.compliance .equipment{width:78%}.content h2{font-size:30px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.choice:hover{transform:none}}
+
+/* DMEvia landing visual direction: warm light, black typography, orange/red accents. */
+:root{
+ --ink:#F8F5F0;--white:#101114;--muted:#41434A;
+ --blue:#D94B35;--cyan:#E86A2C;--coral:#D93D36;--gold:#F2A541;
+}
+html,body{background:#F8F5F0!important;color:#101114!important}
+.stage{
+ background:
+ radial-gradient(ellipse at 18% 12%,rgba(242,165,65,.19),transparent 34%),
+ radial-gradient(ellipse at 86% 18%,rgba(217,61,54,.12),transparent 34%),
+ linear-gradient(145deg,#FBF8F3 0%,#F3EEE7 58%,#F8F5F0 100%)!important;
+}
+.stage:before{
+ opacity:.24!important;
+ background-image:linear-gradient(rgba(16,17,20,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(16,17,20,.055) 1px,transparent 1px)!important;
+}
+.top{border-bottom-color:rgba(16,17,20,.12)!important}
+.brand{color:#101114!important}
+.brand span span{color:#D94B35!important}
+.brand svg{filter:drop-shadow(0 8px 14px rgba(217,75,53,.2))!important}
+.top-note{color:#55545A!important}
+.kicker{color:#B7442C!important}
+.kicker:before,.kicker:after{background:linear-gradient(90deg,transparent,#E86A2C)!important}
+h1{color:#101114!important}
+h1 em{color:#D94B35!important}
+.intro p{color:#41434A!important}
+.choice{
+ background:#191B20!important;
+ border-color:rgba(16,17,20,.13)!important;
+ box-shadow:0 20px 55px rgba(47,34,23,.12)!important;
+}
+.choice:before{
+ background:
+ radial-gradient(ellipse at 70% 25%,rgba(242,165,65,.25),transparent 45%),
+ linear-gradient(155deg,#35302C 0%,#17191D 76%)!important;
+}
+.choice.compliance:before{
+ background:
+ radial-gradient(ellipse at 72% 25%,rgba(217,61,54,.28),transparent 44%),
+ linear-gradient(155deg,#382B2B 0%,#17191D 76%)!important;
+}
+.choice:after{background:linear-gradient(0deg,rgba(10,11,14,.98) 0%,rgba(10,11,14,.76) 38%,rgba(10,11,14,.04) 100%)!important}
+.choice:hover{border-color:#E86A2C!important;box-shadow:0 28px 80px rgba(47,34,23,.2),0 0 45px rgba(232,106,44,.12)!important}
+.choice.compliance:hover{border-color:#D93D36!important;box-shadow:0 28px 80px rgba(47,34,23,.2),0 0 45px rgba(217,61,54,.12)!important}
+.art:after{background:rgba(242,165,65,.23)!important}
+.compliance .art:after{background:rgba(217,61,54,.23)!important}
+.content h2{color:#FFFFFF!important}
+.content p{color:#E1E0DF!important}
+.index{color:#F2B37C!important}
+.index:after{background:rgba(255,255,255,.45)!important}
+.enter{color:#FFFFFF!important}
+.arrow{border-color:rgba(255,255,255,.62)!important}
+.choice:hover .arrow{background:#E86A2C!important;border-color:#E86A2C!important;color:#17120F!important}
+.compliance:hover .arrow{background:#D93D36!important;border-color:#D93D36!important;color:#FFFFFF!important}
+.footer{color:#69666A!important}
+.footer b{color:#101114!important}
+/* Keep the hero objects visually distinct from the warm backgrounds. */
+.suppliers .equipment{filter:drop-shadow(0 26px 32px rgba(0,0,0,.42)) drop-shadow(0 0 22px rgba(0,180,216,.2))!important}
+.compliance .equipment{filter:drop-shadow(0 26px 32px rgba(0,0,0,.42)) drop-shadow(0 0 24px rgba(242,165,65,.22))!important}
+@media(prefers-reduced-motion:reduce){
+ .equipment,.orbit,.pulse{animation:none!important}
+ .choice{transition:none!important}
+}
+
 </style>
 </head>
 <body>
