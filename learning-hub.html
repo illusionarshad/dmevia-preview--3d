@@ -122,7 +122,7 @@ function notice(text,error=false){statusBox.textContent=text;statusBox.className
 function invoke(name,body){return db.functions.invoke(name,{body});}
 async function init(){
  const {data:{user},error}=await db.auth.getUser();
- if(error||!user){location.replace("account.html?mode=login");return}
+ if(error||!user){location.replace("account.html?mode=login&next=learning-hub.html");return}
  const {data:access,error:accessError}=await invoke("learning-entitlement",{});
  if(accessError){notice("Unable to verify Learning Hub access. Please try again.",true);return}
  if(!access?.has_access){notice("An active DMEvia subscription is required to access the Learning Hub.");return}
