@@ -2,6 +2,10 @@
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const path=location.pathname.split('/').pop()||'index.html';
 if(path==='rule-radar.html')document.documentElement.classList.add('dme-suite-page');
+if(path==='account.html')document.documentElement.classList.add('dme-account-page');
+if(path==='learning-hub.html')document.documentElement.classList.add('dme-learning-page');
+if(path==='contact.html')document.documentElement.classList.add('dme-contact-page');
+if(path==='supplier-sign-in.html')document.documentElement.classList.add('dme-supplier-auth-page');
 const active=path==='index.html'?'home':path==='how-it-works.html'?'how':path==='rule-radar.html'?'suite':path.includes('suppliers')?'suppliers':path==='learning-hub.html'?'learning':'';
 const logo='<svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dmeviaSharedLogo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#36e0c0"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs><path d="M32 3C18.7 3 9 13.4 9 26c0 17 23 35 23 35s23-18 23-35C55 13.4 45.3 3 32 3z" fill="url(#dmeviaSharedLogo)"/><path d="M28 15h8v9h9v8h-9v9h-8v-9h-9v-8h9z" fill="#082b35"/></svg>';
 const nav='<div class="dme-unified-nav-inner"><a class="dme-unified-brand" href="index.html" aria-label="DMEvia home">'+logo+'<span>DME<b>via</b></span></a><button class="dme-nav-toggle" type="button" aria-expanded="false" aria-controls="dme-unified-links" aria-label="Toggle navigation"><i></i><i></i><i></i></button><nav id="dme-unified-links" class="dme-unified-links" aria-label="Main navigation"><a data-key="home" href="index.html">Home</a><a data-key="how" href="how-it-works.html">How It Works</a><a data-key="suite" href="rule-radar.html">Compliance Suite</a><a data-key="learning" href="learning-hub.html">Learning Hub</a><a data-key="suppliers" href="dme-suppliers.html">Supplier Directory</a><a href="supplier-sign-in.html">Supplier Sign In</a><a class="dme-nav-cta" href="contact.html">Contact Us</a></nav></div>';
