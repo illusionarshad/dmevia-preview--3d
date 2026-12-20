@@ -238,6 +238,38 @@ h1 em{color:#982B27!important}
 .stage .choices>a.choice .enter{color:#FFE6C7!important}
 .stage .choices>a.choice .arrow{border-color:rgba(255,239,220,.78)!important;color:#FFF7EC!important}
 @media(max-width:800px){.stage .choices>a.choice{border-radius:23px!important}}
+
+/* FINAL VISUAL OVERRIDE — solid dark warm cards and generous rounding */
+.stage .choices>a.choice{
+ background-color:#9F3A12!important;
+ background-image:radial-gradient(ellipse at 76% 18%,rgba(255,196,122,.22),transparent 44%),linear-gradient(135deg,#B64C19 0%,#9F3A12 58%,#7B2A10 100%)!important;
+ border:1px solid #7B2A10!important;
+ border-radius:34px!important;
+ overflow:hidden!important;
+ isolation:isolate!important;
+ box-shadow:0 24px 58px rgba(88,39,16,.22)!important;
+}
+.stage .choices>a.choice.compliance{
+ background-color:#85251F!important;
+ background-image:radial-gradient(ellipse at 76% 18%,rgba(255,174,126,.2),transparent 44%),linear-gradient(135deg,#A83B27 0%,#85251F 58%,#5C171B 100%)!important;
+ border-color:#5C171B!important;
+}
+.stage .choices>a.choice:before{content:none!important;display:none!important}
+.stage .choices>a.choice:after{
+ content:""!important;display:block!important;position:absolute!important;inset:0!important;z-index:0!important;
+ background:linear-gradient(0deg,rgba(42,15,8,.76) 0%,rgba(42,15,8,.24) 32%,transparent 70%)!important;
+ pointer-events:none!important;
+}
+.stage .choices>a.choice .art{z-index:1!important}
+.stage .choices>a.choice .content{z-index:2!important}
+.stage .choices>a.choice .content h2{color:#FFF9F1!important}
+.stage .choices>a.choice .content p{color:#F7E8DC!important}
+.stage .choices>a.choice .index{color:#FFE2C1!important}
+.stage .choices>a.choice .enter{color:#FFF0D9!important}
+.stage .choices>a.choice .arrow{border-color:rgba(255,245,232,.8)!important;color:#FFF9F1!important}
+.stage .choices>a.choice:hover{transform:translateY(-8px)!important;border-color:#F3B64A!important;box-shadow:0 34px 90px rgba(88,39,16,.3),0 0 40px rgba(214,106,40,.22)!important}
+.stage .choices>a.choice.compliance:hover{border-color:#FF9A78!important}
+@media(max-width:800px){.stage .choices>a.choice{border-radius:27px!important}}
 </style>
 
 </head>
