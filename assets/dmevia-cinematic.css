@@ -238,3 +238,95 @@ html body.dme-how-it-works .hero .actions a.btn.secondary:hover{
 .dme-video-how>.dme-video-shade,.dme-video-compliance>.dme-video-shade{background:linear-gradient(90deg,rgba(247,244,239,.91),rgba(247,244,239,.72) 58%,rgba(247,244,239,.42)),linear-gradient(0deg,rgba(247,244,239,.58),transparent 55%)!important}
 @media(max-width:760px){.dme-video-hero>.dme-hero-video{object-position:center!important}.dme-video-hero>.dme-video-shade{background:rgba(247,244,239,.76)!important}.dme-video-landing{min-height:330px}}
 @media(prefers-reduced-motion:reduce){.dme-video-hero>.dme-hero-video{display:none!important}}
+
+
+/* DMEvia design-system consolidation — December 2026 */
+:root{
+ --navy:#F7F4EF!important;--navy2:#FFF9F1!important;--teal:#A33A27!important;
+ --cyan:#B95019!important;--purple:#8F3518!important;--blue:#8F3518!important;
+ --primary:#B95019!important;--accent:#A33A27!important;
+ --white:#171311!important;--muted:#75665C!important;
+ --text:#171311!important;--light:#F7F4EF!important;
+ --border:rgba(75,43,27,.16)!important;--line:rgba(75,43,27,.16)!important
+}
+html,body{max-width:100%;overflow-x:clip}
+body{background-color:#F7F4EF!important;color:#171311!important}
+html body [style*="color: #087f78"],html body [style*="color:#087f78"],
+html body [style*="color: #16c6b2"],html body [style*="color:#16c6b2"],
+html body [style*="color: #00c6aa"],html body [style*="color:#00c6aa"]{color:#A33A27!important}
+html body .gradient,html body .gradient-text,html body .highlight,html body .accent-text{
+ background:linear-gradient(105deg,#B95019,#A33A27 72%,#5D171B)!important;
+ background-clip:text!important;-webkit-background-clip:text!important;
+ color:transparent!important;-webkit-text-fill-color:transparent!important
+}
+html body .eyebrow,html body .badge,html body .status-pill,html body .section-tag{
+ color:#8F3518!important;background:rgba(185,80,25,.09)!important;
+ border-color:rgba(143,53,24,.22)!important
+}
+html body .button,html body .btn,html body button,html body a.button,html body a.btn,
+html body .checkout-button,html body .button-primary,html body .btn-primary,
+html body .action-btn,html body .request-btn,html body .join-btn{
+ background:linear-gradient(120deg,#B95019,#A33A27)!important;
+ border-color:#8F3518!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important
+}
+html body .button-secondary,html body .btn-secondary,html body button.secondary,
+html body .btn-ghost,html body .secondary{
+ background:#FFF9F1!important;color:#7B2A18!important;
+ -webkit-text-fill-color:#7B2A18!important;border:1px solid rgba(123,42,24,.3)!important
+}
+html body input,html body select,html body textarea{
+ background:#FFFDF9!important;color:#171311!important;border-color:rgba(75,43,27,.25)!important
+}
+html body input::placeholder,html body textarea::placeholder{color:#8B7D72!important}
+html body input:focus,html body select:focus,html body textarea:focus{
+ border-color:#B95019!important;box-shadow:0 0 0 3px rgba(185,80,25,.12)!important
+}
+html body label,html body .field label,html body .form-label{color:#39271F!important}
+html body .panel,html body .card,html body .form-card,html body .form-panel,
+html body .price-card,html body .course,html body .course-card,html body .lesson-card,
+html body .question,html body .admin-lesson,html body .admin-question{
+ background:rgba(255,253,249,.96)!important;color:#171311!important;
+ border-color:rgba(75,43,27,.16)!important
+}
+html body .panel p,html body .card p,html body .course p,html body .course small,
+html body .lesson-view p,html body .lesson-view li,html body .muted,
+html body .subtitle,html body .helper,html body .hint{color:#51443D!important}
+html body .course:hover,html body .course.selected,html body .lesson-link:hover,
+html body .lesson-link.selected{border-color:#B95019!important;background:#F7EDE3!important}
+html body .lesson-link{background:#FFF9F1!important;color:#39271F!important;border-color:rgba(75,43,27,.18)!important}
+html body .action-btn{background:#F7EDE3!important;color:#8F3518!important;border-color:rgba(143,53,24,.28)!important}
+html body .action-btn:hover{background:#B95019!important;color:#FFF9F1!important}
+html body .account-layout,html body .account-layout .intro,html body .account-layout .form-panel,
+html body .dme-supplier-portal .intro,html body .dme-supplier-portal .panel{
+ background:linear-gradient(145deg,#FFF9F1,#F1E9DF)!important;color:#171311!important;
+ border-color:rgba(75,43,27,.16)!important;box-shadow:0 22px 60px rgba(64,35,20,.10)!important
+}
+html body .account-layout p,html body .account-layout li,html body .dme-supplier-portal p,
+html body .dme-supplier-portal .feature{color:#51443D!important}
+html body .account-layout h1,html body .account-layout h2,html body .dme-supplier-portal h1,
+html body .dme-supplier-portal h2{color:#171311!important}
+html body .feature .tick,html body .tick{background:rgba(185,80,25,.12)!important;color:#8F3518!important}
+html body .message.success,html body .notice{color:#5D171B!important;background:#F7EDE3!important;border-color:rgba(143,53,24,.24)!important}
+html body .message.error,html body .notice.error{color:#8F241B!important;background:#FCEBE6!important}
+html body .dme-unified-header{z-index:100!important}
+html body .dme-unified-brand svg{flex:0 0 42px!important}
+html body .dme-unified-brand>span{color:#171311!important}
+html body .dme-brand-via{color:#9D351F!important}
+html body .dme-unified-links a{color:#39271F!important}
+html body .dme-unified-links a:hover,html body .dme-unified-links a[aria-current="page"]{color:#9D351F!important}
+html body .dme-nav-cta{color:#FFF9F1!important}
+html body .dme-glass-rail a{color:#39271F!important}
+html body .dme-glass-rail a[aria-current="page"]{color:#FFF9F1!important}
+html body h1,html body h2,html body h3,html body h4{overflow-wrap:normal;word-break:normal}
+html body .hero h1,html body .page-hero h1{line-height:1.12!important}
+@media(max-width:760px){
+ html body .dme-unified-header{height:70px!important;min-height:70px!important}
+ html body .dme-unified-nav-inner{min-height:70px!important}
+ html body .dme-unified-links{max-width:calc(100vw - 24px)!important}
+ html body .dme-glass-rail{display:none!important}
+ html body .account-layout{grid-template-columns:1fr!important}
+ html body .account-layout .intro{padding:30px 24px!important}
+}
+@media(min-width:761px){
+ html body .dme-glass-rail{z-index:90!important}
+}
