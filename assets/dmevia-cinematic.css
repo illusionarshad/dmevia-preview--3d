@@ -91,3 +91,59 @@ hr,.divider{border-color:var(--dme-line)!important}
 .reveal{transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media(max-width:760px){.hero:before,.page-hero:before{width:85vw;height:85vw;right:-25%}.hero-buttons,.actions{flex-wrap:wrap}.glass-sidebar{backdrop-filter:blur(14px)}}
+
+/* HARD OVERRIDES — remove legacy blue/teal/purple styling from page-specific CSS */
+:root{--primary:#B95019!important;--primary-color:#B95019!important;--accent:#A33A27!important;--teal:#A33A27!important;--cyan:#B95019!important;--blue:#A33A27!important;--bg:#F7F4EF!important;--text:#171311!important}
+html body{background-color:#F7F4EF!important;color:#171311!important}
+html body .background,html body .bg,html body .page-background{
+ background:radial-gradient(ellipse at 12% 8%,rgba(185,80,25,.14),transparent 36%),radial-gradient(ellipse at 88% 30%,rgba(163,58,39,.10),transparent 38%),linear-gradient(135deg,#F7F4EF,#F1E9DF 58%,#FFF9F1)!important
+}
+html body .orb,html body .orb.one,html body .orb.two,html body .orb.three{
+ background:radial-gradient(circle at 35% 30%,rgba(242,165,65,.62),rgba(185,80,25,.24) 45%,rgba(118,39,14,0) 72%)!important;
+ border:1px solid rgba(185,80,25,.12)!important;filter:blur(1px)!important
+}
+html body .orb.two{background:radial-gradient(circle at 35% 30%,rgba(230,107,75,.54),rgba(163,58,39,.2) 48%,rgba(93,23,27,0) 74%)!important}
+html body .orb.three{background:radial-gradient(circle at 35% 30%,rgba(242,165,65,.42),rgba(163,58,39,.16) 48%,transparent 74%)!important}
+html body h1,html body h2,html body h3,html body h4{color:#171311!important}
+html body h1 span,html body h1 strong,html body h2 span,html body .highlight,html body .accent-text{color:#A33A27!important}
+html body .hero h1,html body header.hero h1{color:#171311!important}
+html body .hero h1 span,html body header.hero h1 span{color:#A33A27!important}
+html body .button,html body .btn,html body button,html body a.button,html body a.btn,
+html body .checkout-button,html body button.checkout-button,html body .button-primary,html body .btn-primary{
+ background:linear-gradient(120deg,#B95019,#A33A27)!important;background-color:#A33A27!important;
+ border-color:#8B321B!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important
+}
+html body .button-secondary,html body .btn-secondary,html body button.secondary{
+ background:#FFF9F1!important;color:#7B2A18!important;-webkit-text-fill-color:#7B2A18!important;border:1px solid rgba(123,42,24,.3)!important
+}
+html body .category-card,html body .step,html body .step-card,html body .feature-card,html body .pricing-card,html body .plan-card,html body .price-card,html body .form-card,html body .panel,html body .glass-card,html body .course-card,html body .course,.dme-card-3d{
+ background:linear-gradient(145deg,rgba(255,253,249,.98),rgba(241,233,223,.96))!important;
+ border:1px solid rgba(117,69,43,.2)!important;color:#171311!important;
+ box-shadow:0 18px 42px rgba(64,35,20,.09),inset 0 1px 0 rgba(255,255,255,.8)!important
+}
+html body .category-card *,html body .step *,html body .step-card *,html body .feature-card *,html body .pricing-card *,html body .plan-card *,html body .price-card *,html body .form-card *,html body .panel *,html body .course-card *,html body .course *{color:inherit}
+html body .category-card p,html body .step p,html body .step-card p,html body .feature-card p,html body .pricing-card p,html body .plan-card p,html body .price-card p,html body .form-card p,html body .panel p,html body .course-card p,html body .course p{color:#51443D!important}
+html body .category-card:hover,html body .step-card:hover,html body .feature-card:hover,html body .pricing-card:hover,html body .plan-card:hover,html body .price-card:hover,html body .course-card:hover{
+ transform:perspective(1100px) translateY(-8px) rotateX(3deg) rotateY(-2deg)!important;
+ border-color:rgba(185,80,25,.5)!important;box-shadow:0 30px 65px rgba(64,35,20,.17),0 8px 20px rgba(185,80,25,.1)!important
+}
+html body .dme-card-3d{transform-style:preserve-3d;perspective:1000px;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s!important}
+html body .dme-card-3d:hover{transform:perspective(1000px) translateY(-8px) rotateX(4deg) rotateY(-3deg)!important}
+html body .icon,html body .category-icon,html body .step-icon{color:#B95019!important;filter:drop-shadow(0 8px 10px rgba(185,80,25,.18))}
+html body .nav a,html body nav a,html body .dme-unified-links a{color:#171311!important}
+html body .nav a:hover,html body nav a:hover,html body .dme-unified-links a:hover,html body .nav a.active,html body nav a.active{color:#A33A27!important}
+html body .hero,.page-hero{isolation:isolate}
+html body .hero:after,html body .page-hero:after{
+ content:"";position:absolute;z-index:-1;pointer-events:none;right:4%;top:8%;width:clamp(120px,19vw,260px);aspect-ratio:1;
+ border-radius:42% 58% 56% 44%;background:radial-gradient(circle at 35% 30%,rgba(255,249,241,.9),rgba(242,165,65,.38) 28%,rgba(185,80,25,.12) 58%,transparent 72%);
+ filter:blur(1px);animation:dmeHeroSculpt 12s ease-in-out infinite
+}
+@keyframes dmeHeroSculpt{0%,100%{transform:translate3d(0,0,0) rotate(0) scale(1)}50%{transform:translate3d(-12px,18px,0) rotate(18deg) scale(1.06)}}
+html body .action-banner,html body .final-cta,html body .cta-band,html body .feature-band{
+ background:radial-gradient(ellipse at 80% 10%,rgba(242,165,65,.16),transparent 40%),linear-gradient(125deg,#8F3518,#5D171B)!important;color:#FFF9F1!important;border:1px solid rgba(255,249,241,.14)!important
+}
+html body .action-banner *,html body .final-cta *,html body .cta-band *,html body .feature-band *{color:#FFF9F1!important}
+html body .badge,html body .eyebrow,html body .tag,html body .pill:not(.nav-cta){background:rgba(185,80,25,.1)!important;border-color:rgba(185,80,25,.25)!important;color:#8F3518!important}
+html body input,html body select,html body textarea{background:#FFFDF9!important;color:#171311!important;border-color:rgba(75,43,27,.25)!important}
+html body input::placeholder,html body textarea::placeholder{color:#88776B!important}
+@media(prefers-reduced-motion:reduce){html body .hero:after,html body .page-hero:after{animation:none!important}}
