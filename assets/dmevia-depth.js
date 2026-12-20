@@ -27,6 +27,8 @@ if(probe.startsWith('#')){let h=probe.slice(1);if(h.length===3)h=h.split('').map
 else if(probe.startsWith('rgb')){const raw=probe.slice(probe.indexOf('(')+1,probe.indexOf(')')).split(',').map(Number);if(raw.length>=3&&(raw.length<4||raw[3]>.05))dark=(.2126*raw[0]+.7152*raw[1]+.0722*raw[2])/255<.48;else{const tc=bodyStyle.color.slice(bodyStyle.color.indexOf('(')+1,bodyStyle.color.indexOf(')')).split(',').map(Number);dark=(.2126*tc[0]+.7152*tc[1]+.0722*tc[2])/255>.62}}
 else{const bg=bodyStyle.backgroundColor;const raw=bg.slice(bg.indexOf('(')+1,bg.indexOf(')')).split(',').map(Number);if(raw.length>=3&&(raw.length<4||raw[3]>.05))dark=(.2126*raw[0]+.7152*raw[1]+.0722*raw[2])/255<.48;else{const tc=bodyStyle.color.slice(bodyStyle.color.indexOf('(')+1,bodyStyle.color.indexOf(')')).split(',').map(Number);dark=(.2126*tc[0]+.7152*tc[1]+.0722*tc[2])/255>.62}}
 document.documentElement.classList.add(dark?'dme-dark-theme':'dme-light-theme');
+const cityPage=/(texas|arlington|austin|dallas|el-paso|fort-worth|houston|lubbock|plano|san-antonio)-dme-suppliers\\.html$/.test(path);
+if(cityPage){document.documentElement.classList.add('dme-city-page')}else{document.documentElement.classList.remove('dme-dark-theme');document.documentElement.classList.add('dme-light-theme')}
 const bar=document.createElement('div');bar.className='dme-scroll-progress';document.body.prepend(bar);
 const rename=new Map([['Rule Radar','Compliance Suite'],['DME Suppliers','Supplier Directory'],['Explore Rule Radar','Explore Compliance Suite'],['Visit Rule Radar →','Explore Compliance Suite →']]);
 document.querySelectorAll('header a,nav a,.menu a,.glass-sidebar a,footer a').forEach(el=>{const t=(el.textContent||'').trim();if(rename.has(t))el.textContent=rename.get(t)});
