@@ -34,3 +34,26 @@ html{scroll-behavior:smooth;scroll-padding-top:96px}
 @media(max-width:900px){.suite-features{grid-template-columns:1fr 1fr}.suite-feature:last-child{grid-column:1/-1}.suite-plans{align-items:flex-start;flex-direction:column}}
 @media(max-width:620px){.suite-features{grid-template-columns:1fr}.suite-feature:last-child{grid-column:auto}.suite-orbit{opacity:.35;right:-5%;top:8%;width:130px}.suite-plans{padding:22px}.plan-levels{gap:8px}.plan-levels i{width:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dme-depth,.dme-card-3d{transition:none!important;transform:none!important;filter:none!important;opacity:1!important}}
+
+/* Visible spatial layers: depth cues must read as structure, not just hover polish. */
+.hero{perspective:1500px;transform-style:preserve-3d}
+.hero-grid{transform-style:preserve-3d}
+.hero-copy{position:relative;z-index:2;transform:translateZ(72px)}
+.radar-wrap{transform:translateZ(30px) rotateY(-9deg) rotateX(5deg);transform-style:preserve-3d;filter:drop-shadow(0 35px 42px rgba(0,0,0,.25))}
+.radar{transform:translateZ(24px);box-shadow:0 35px 90px rgba(20,214,192,.2),inset 0 0 70px rgba(20,214,192,.12)}
+.pin{transform:translate(-50%,-58%) translateZ(90px)}
+.chip{transform:translateZ(75px)}
+.chip.c1{transform:translateZ(95px) rotateY(8deg)}
+.chip.c2{transform:translateZ(115px) rotateY(-8deg)}
+.hero .dme-floating-orb{right:-4%;top:4%}
+.suite-section .sec-head{transform:translateZ(55px)}
+.suite-feature{transform-style:preserve-3d}
+.suite-feature .status{transform:translateZ(28px)}
+.suite-feature h3{transform:translateZ(42px)}
+.suite-feature p{transform:translateZ(26px)}
+.suite-feature .tags{transform:translateZ(18px)}
+.dme-card-3d{transform-style:preserve-3d;backface-visibility:hidden}
+.dme-depth{transition:filter .3s ease,opacity .3s ease}
+.dme-depth-in{filter:drop-shadow(0 16px 32px rgba(7,27,53,.09))}
+@media(max-width:760px){.hero-copy{transform:translateZ(22px)}.radar-wrap{transform:translateZ(12px) scale(.9)}.chip{transform:translateZ(25px)}.chip.c1,.chip.c2{transform:translateZ(30px)}}
+@media(prefers-reduced-motion:reduce){.hero-copy,.radar-wrap,.radar,.pin,.chip,.suite-feature>*{transform:none!important}}
