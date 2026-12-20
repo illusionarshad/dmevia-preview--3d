@@ -269,3 +269,31 @@ html.dme-light-theme:not(.dme-suite-page) .hero h1 .gradient{background:none!imp
 html.dme-suite-page .hero h1{color:#122b2a!important}
 html.dme-suite-page .hero h1 .gradient{background:none!important;color:#087f78!important;-webkit-text-fill-color:#087f78!important}
 @media(max-width:820px){.dme-unified-header,.dme-unified-nav-inner{min-height:68px!important}.dme-unified-brand svg{width:38px!important;height:38px!important;flex-basis:38px!important}}
+
+
+/* DMEvia unified visual system — page-wide theme, rail and strong hierarchy. */
+.dme-glass-rail{position:fixed;z-index:9000;left:12px;top:50%;transform:translateY(-50%);width:76px;padding:9px 6px;border:1px solid rgba(255,255,255,.9);border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(230,246,241,.58));backdrop-filter:blur(22px) saturate(165%);-webkit-backdrop-filter:blur(22px) saturate(165%);box-shadow:0 18px 46px rgba(20,62,57,.18),inset 0 1px 0 rgba(255,255,255,.95)}
+.dme-glass-rail a{min-height:60px;margin:3px 0;padding:7px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border-radius:14px;color:#294b4b!important;text-decoration:none!important;font-size:10px;font-weight:800;line-height:1.12;text-align:center;transition:transform .2s,background .2s,color .2s,box-shadow .2s}
+.dme-glass-rail a:hover{transform:translateY(-2px);background:rgba(8,127,120,.12);color:#075e59!important}
+.dme-glass-rail a[aria-current=page]{color:#fff!important;background:linear-gradient(135deg,#0b8d83,#2563a8);box-shadow:0 7px 18px rgba(8,127,120,.25)}
+.dme-rail-icon{font-size:21px;line-height:1;font-weight:700}
+html.dme-light-theme:not(.dme-city-page) body{color:#102d35!important;background:radial-gradient(ellipse at 8% 12%,rgba(104,220,202,.26),transparent 34%),radial-gradient(ellipse at 92% 30%,rgba(255,174,142,.24),transparent 35%),linear-gradient(135deg,#f3faf7 0%,#f7f8f3 52%,#fff2ed 100%)!important}
+html.dme-light-theme:not(.dme-city-page) body :is(p,li,small,label,.muted,.subtitle,.description){color:#40545a}
+html.dme-light-theme:not(.dme-city-page) body :is(h1,h2,h3,h4){color:#102d35}
+html.dme-light-theme:not(.dme-city-page) body :is(.intro,.panel,.form-card,.contact-card,.contact-box,.search-panel,.results-section,.section,.step,.feature-card){color:#102d35}
+html.dme-light-theme:not(.dme-city-page) body :is(.intro,.panel,.form-card,.contact-card,.contact-box,.search-panel,.step,.feature-card){background:rgba(255,255,255,.78)!important;border-color:rgba(16,72,73,.14)!important;box-shadow:0 20px 55px rgba(18,60,58,.09)}
+html.dme-light-theme:not(.dme-city-page) body :is(input,select,textarea){background:rgba(255,255,255,.94)!important;color:#102d35!important;border-color:rgba(16,72,73,.22)!important}
+html.dme-light-theme:not(.dme-city-page) body :is(input,textarea)::placeholder{color:#687b7e!important}
+html.dme-light-theme:not(.dme-city-page) body .button,html.dme-light-theme:not(.dme-city-page) body .btn{font-weight:800}
+html.dme-light-theme:not(.dme-city-page) body .hero p,html.dme-light-theme:not(.dme-city-page) body .lede{color:#40545a!important}
+html.dme-light-theme:not(.dme-city-page) .dme-unified-header{background:rgba(249,253,251,.94)!important}
+html.dme-suite-page .badge{color:#075e59!important;-webkit-text-fill-color:#075e59!important;background:rgba(255,255,255,.88)!important;border:1px solid rgba(8,127,120,.28)!important;box-shadow:0 5px 18px rgba(8,127,120,.08)}
+html.dme-suite-page .badge-dot{background:#e33d4f!important;box-shadow:0 0 0 4px rgba(227,61,79,.12)!important}
+html.dme-light-theme:not(.dme-suite-page) .hero h1 .gradient{background:none!important;color:#075e59!important;-webkit-text-fill-color:#075e59!important;text-shadow:0 1px 0 rgba(255,255,255,.28)}
+html.dme-light-theme:not(.dme-suite-page) .hero h1{font-weight:850!important}
+html.dme-light-theme:not(.dme-suite-page) .hero .gradient{font-weight:850!important}
+html.dme-light-theme:not(.dme-city-page) .dme-glass-rail{display:flex}
+@media(max-width:1399px){.dme-glass-rail{display:none!important}}
+@media(min-width:1400px){.dme-glass-rail{display:flex!important}}
+@media(max-width:820px){.dme-unified-header,.dme-unified-nav-inner{min-height:68px!important}}
+@media(prefers-reduced-motion:reduce){.dme-glass-rail a{transition:none!important}}
