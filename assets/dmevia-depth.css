@@ -890,3 +890,62 @@ html.dme-account-page .account-layout>.intro .gradient{
  html.dme-light-theme body .categories .category .icon,
  html.dme-light-theme body .category-card .category-icon{animation:none!important;transform:none!important}
 }
+
+
+/* Full-site visual QA fixes: keep content readable during 3D scroll motion. */
+html,body{max-width:100%;overflow-x:clip}
+.dme-depth:not(.dme-depth-in){opacity:1!important;filter:none!important}
+.dme-depth{backface-visibility:visible}
+
+/* Supplier portal: dark feature panel with explicit high-contrast copy. */
+body.dme-supplier-portal .intro{
+ background:linear-gradient(145deg,#0F172A 0%,#173653 100%)!important;
+ color:#F8FAFC!important;
+ border:1px solid rgba(0,180,216,.22)!important;
+ opacity:1!important;visibility:visible!important;
+}
+body.dme-supplier-portal .intro :is(.eyebrow,h1,p,.feature,.free-note,.free-note strong){
+ color:#F8FAFC!important;
+ -webkit-text-fill-color:#F8FAFC!important;
+ opacity:1!important;visibility:visible!important;
+}
+body.dme-supplier-portal .intro .gradient{
+ background:none!important;color:#00B4D8!important;
+ -webkit-text-fill-color:#00B4D8!important;
+}
+body.dme-supplier-portal .intro .eyebrow{
+ display:inline-flex!important;padding:8px 13px!important;
+ background:#DDF7FC!important;border:1px solid #8EDDED!important;
+ border-radius:999px!important;color:#075985!important;
+ -webkit-text-fill-color:#075985!important;letter-spacing:.08em!important;
+}
+body.dme-supplier-portal .intro .tick{
+ background:rgba(0,180,216,.2)!important;
+ color:#67E8F9!important;-webkit-text-fill-color:#67E8F9!important;
+}
+body.dme-supplier-portal .intro .free-note{
+ background:rgba(0,180,216,.12)!important;
+ border:1px solid rgba(103,232,249,.32)!important;
+ color:#E8F8FC!important;-webkit-text-fill-color:#E8F8FC!important;
+}
+body.dme-supplier-portal .intro .free-note strong{
+ color:#67E8F9!important;-webkit-text-fill-color:#67E8F9!important;
+}
+
+/* How It Works disclosure: pale surface and dark readable text. */
+body.dme-how-it-works main .note{
+ background:#EAF4F8!important;
+ border:1px solid rgba(0,119,182,.2)!important;
+ color:#33465B!important;
+ box-shadow:0 12px 30px rgba(15,23,42,.06)!important;
+}
+body.dme-how-it-works main .note strong{
+ color:#075985!important;-webkit-text-fill-color:#075985!important;
+}
+body.dme-how-it-works main .note p{
+ color:#33465B!important;-webkit-text-fill-color:#33465B!important;
+ opacity:1!important;
+}
+@media(prefers-reduced-motion:reduce){
+ .dme-depth{transform:none!important}
+}
