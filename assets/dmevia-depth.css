@@ -656,3 +656,159 @@ body :is(.hero h1,.page-hero h1){color:var(--dme-navy)!important}
 .dme-floating-orb{background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95),rgba(0,180,216,.24) 30%,rgba(244,162,97,.14) 60%,transparent 72%)!important}
 .dme-scroll-progress{background:linear-gradient(90deg,var(--dme-brand),var(--dme-cyan),var(--dme-gold))!important}
 @media(prefers-reduced-motion:reduce){.dme-depth,.dme-card-3d,.dme-glass-rail a{transition:none!important}}
+
+
+/* =========================================================
+   Contrast and layout repair — user screenshot QA
+   ========================================================= */
+/* The header must remain one continuous light surface. */
+.dme-unified-header,
+html.dme-light-theme .dme-unified-header{
+ display:block!important;
+ width:100%!important;
+ background:rgba(248,250,252,.97)!important;
+ color:#172033!important;
+}
+.dme-unified-nav-inner{
+ width:min(1500px,94%)!important;
+ min-height:76px!important;
+ margin:0 auto!important;
+ background:transparent!important;
+ color:#172033!important;
+}
+.dme-unified-links{
+ background:transparent!important;
+ color:#172033!important;
+}
+.dme-unified-links a,
+html.dme-light-theme .dme-unified-links a{
+ color:#263548!important;
+}
+.dme-unified-links a:hover,
+.dme-unified-links a[aria-current=page]{
+ color:#006B9F!important;
+}
+.dme-unified-links .dme-nav-cta,
+.dme-unified-links .dme-nav-cta:hover{
+ background:linear-gradient(115deg,#0077B6,#00B4D8)!important;
+ color:#fff!important;
+}
+.dme-unified-header :is(.dme-unified-brand,.dme-unified-brand span){color:#0F172A!important}
+.dme-unified-header .dme-unified-brand b{color:#0077B6!important}
+
+/* Supplier directory disclosure was inheriting the old dark feature-band
+   background while its paragraph inherited dark text. Make contrast explicit. */
+body .info-strip{
+ display:block!important;
+ background:#EAF4F8!important;
+ color:#24364B!important;
+ border:1px solid rgba(0,119,182,.18)!important;
+ border-radius:16px!important;
+ padding:22px 24px!important;
+ box-shadow:0 12px 30px rgba(15,23,42,.06)!important;
+}
+body .info-strip strong,
+body .info-strip b{color:#075985!important}
+body .info-strip p,
+body .info-strip li,
+body .info-strip span{color:#33465B!important}
+body .info-strip a{color:#006B9F!important;text-decoration:underline!important}
+
+/* Account page: restore a deliberate dark intro panel with readable copy.
+   Keep the form side light and all content visible. */
+html.dme-account-page .account-layout{
+ width:min(1120px,calc(100% - 48px))!important;
+ margin:38px auto!important;
+ background:#fff!important;
+ border:1px solid rgba(15,23,42,.12)!important;
+ border-radius:26px!important;
+ overflow:hidden!important;
+ box-shadow:0 24px 70px rgba(15,23,42,.12)!important;
+}
+html.dme-account-page .account-layout>.intro{
+ min-width:0!important;
+ background:linear-gradient(145deg,#0F172A 0%,#173653 100%)!important;
+ color:#F8FAFC!important;
+ padding:clamp(32px,5vw,58px)!important;
+}
+html.dme-account-page .account-layout>.intro :is(h1,h2,h3,p,.benefit,.check){
+ color:#F8FAFC!important;
+ -webkit-text-fill-color:#F8FAFC!important;
+ opacity:1!important;
+}
+html.dme-account-page .account-layout>.intro h1{
+ font-size:clamp(2rem,3.5vw,3rem)!important;
+ line-height:1.18!important;
+}
+html.dme-account-page .account-layout>.intro .gradient{
+ color:#48D3E8!important;
+ -webkit-text-fill-color:#48D3E8!important;
+ background:none!important;
+}
+html.dme-account-page .account-layout>.intro .badge{
+ display:inline-flex!important;
+ width:max-content!important;
+ max-width:100%!important;
+ color:#075985!important;
+ -webkit-text-fill-color:#075985!important;
+ background:#E0F5FB!important;
+ border:1px solid rgba(0,180,216,.3)!important;
+}
+html.dme-account-page .account-layout>.intro .benefits{
+ display:grid!important;
+ gap:14px!important;
+ margin-top:28px!important;
+}
+html.dme-account-page .account-layout>.intro .benefit{
+ display:flex!important;
+ align-items:center!important;
+ gap:12px!important;
+ font-weight:600!important;
+}
+html.dme-account-page .account-layout>.intro .check{
+ display:grid!important;
+ place-items:center!important;
+ width:28px!important;height:28px!important;flex:0 0 28px!important;
+ border-radius:50%!important;
+ background:rgba(0,180,216,.18)!important;
+ color:#65E8E8!important;
+ -webkit-text-fill-color:#65E8E8!important;
+}
+html.dme-account-page .account-layout>.form-panel{
+ min-width:0!important;
+ background:#fff!important;
+ color:#172033!important;
+ padding:clamp(28px,4vw,52px)!important;
+}
+html.dme-account-page .account-layout>.form-panel :is(h1,h2,h3,label,.subtitle,.form-footer){
+ color:#172033!important;
+ -webkit-text-fill-color:#172033!important;
+ opacity:1!important;
+}
+html.dme-account-page .account-layout>.form-panel .tabs{
+ background:#F1F5F9!important;
+}
+html.dme-account-page .account-layout>.form-panel .tab{
+ color:#526174!important;
+}
+html.dme-account-page .account-layout>.form-panel .tab.active{
+ background:#E0F5FB!important;
+ color:#075985!important;
+}
+html.dme-account-page .account-layout>.form-panel input{
+ background:#fff!important;color:#172033!important;
+}
+html.dme-account-page .account-layout>.form-panel .primary-button{
+ background:linear-gradient(115deg,#0077B6,#00B4D8)!important;
+ color:#fff!important;
+}
+html.dme-account-page .dme-unified-header,
+html.dme-learning-page .dme-unified-header{
+ background:rgba(248,250,252,.98)!important;
+}
+@media(max-width:760px){
+ html.dme-account-page .account-layout{grid-template-columns:1fr!important;width:min(100% - 28px,560px)!important;margin:22px auto!important}
+ html.dme-account-page .account-layout>.intro{padding:30px 24px!important}
+ html.dme-account-page .account-layout>.form-panel{padding:28px 22px!important}
+ .dme-unified-nav-inner{width:94%!important}
+}
