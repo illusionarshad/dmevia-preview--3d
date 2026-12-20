@@ -455,3 +455,6 @@ html.dme-dark-theme .suite-kicker,html.dme-dark-theme .status,
 html.dme-dark-theme .plan-label,html.dme-dark-theme .texas-badge{
   opacity:1!important;visibility:visible!important;
 }
+/* Preserve component geometry for status containers and indicator dots. */
+.status-card{display:block!important;min-height:0!important;padding:20px!important;border-radius:16px!important;background:rgba(22,198,178,.08)!important;color:inherit!important}
+.account-status-indicator{display:inline-block!important;min-height:0!important;width:9px;height:9px;padding:0!important;border-radius:50%!important}
