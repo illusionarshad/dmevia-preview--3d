@@ -1,5 +1,5 @@
 /* DMEvia Compliance Suite — perspective-led scroll experience */
-:root{--dme-teal:#087f78;--dme-turquoise:#14d6c0;--dme-orange:#f47721;--dme-orange-deep:#e85a32;--dme-orange-soft:#fff0e6;--dme-red:#e12632}
+:root{--dme-teal:#087f78;--dme-gold:#F5B700;--dme-orange:#f47721;--dme-orange-deep:#e85a32;--dme-orange-soft:#fff0e6;--dme-red:#e12632}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 .dme-scroll-progress{position:fixed;z-index:9999;top:0;left:0;height:4px;width:100%;transform-origin:left center;transform:scaleX(var(--dme-scroll,0));background:linear-gradient(90deg,var(--dme-teal),var(--dme-orange),var(--dme-red));pointer-events:none}
 .dme-depth{position:relative;transform-style:preserve-3d;backface-visibility:hidden;will-change:transform;--dme-y:0px;--dme-rot:0deg;--dme-roty:0deg;--dme-scale:1;transform:perspective(1250px) translate3d(0,var(--dme-y),0) rotateX(var(--dme-rot)) rotateY(var(--dme-roty)) scale(var(--dme-scale))}
@@ -465,3 +465,22 @@ html.dme-dark-theme .plan-label,html.dme-dark-theme .texas-badge{
 .dme-unified-footer-col h3{ text-decoration-color:var(--dme-orange)!important }
 .dme-unified-links .dme-nav-cta,
 .dme-unified-links .dme-nav-cta:hover{background:linear-gradient(110deg,#f47721,#e85a32)!important}
+
+
+/* Refined DMEvia palette: reduce cool blue tones and add a vivid warm contrast. */
+:root{
+  --dme-navy:#102D35;
+  --dme-teal:#087F78;
+  --dme-orange:#F47721;
+  --dme-coral:#FF6B5E;
+  --dme-gold:#F5B700;
+  --dme-mint:#E9F8F4;
+}
+.dme-scroll-progress{
+  background:linear-gradient(90deg,var(--dme-teal),var(--dme-orange),var(--dme-gold))!important;
+}
+.dme-unified-links .dme-nav-cta,
+.dme-unified-links .dme-nav-cta:hover{
+  background:linear-gradient(110deg,var(--dme-orange),var(--dme-coral))!important;
+}
+.dme-unified-kicker{color:var(--dme-orange)!important}
