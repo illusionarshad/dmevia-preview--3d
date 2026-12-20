@@ -226,3 +226,15 @@ html body.dme-how-it-works .hero .actions a.btn.secondary:hover{
   color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
   transform:translateY(-2px)!important;box-shadow:0 14px 28px rgba(123,42,24,.2)!important;
 }
+
+
+/* Cinematic hero video layers — content remains live HTML above the footage */
+.dme-video-hero{position:relative!important;isolation:isolate!important;overflow:hidden!important}
+.dme-video-hero>.dme-hero-video{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 48%!important;z-index:-2!important;pointer-events:none!important}
+.dme-video-hero>.dme-video-shade{position:absolute!important;inset:0!important;z-index:-1!important;pointer-events:none!important;background:linear-gradient(90deg,rgba(247,244,239,.88),rgba(247,244,239,.58) 55%,rgba(247,244,239,.38)),linear-gradient(0deg,rgba(247,244,239,.55),transparent 45%)!important}
+.dme-video-landing{min-height:390px;display:flex;flex-direction:column;justify-content:center}
+.dme-video-landing>*:not(.dme-hero-video):not(.dme-video-shade){position:relative;z-index:1}
+.dme-video-how>.wrap,.dme-video-compliance>.container{position:relative;z-index:1}
+.dme-video-how>.dme-video-shade,.dme-video-compliance>.dme-video-shade{background:linear-gradient(90deg,rgba(247,244,239,.91),rgba(247,244,239,.72) 58%,rgba(247,244,239,.42)),linear-gradient(0deg,rgba(247,244,239,.58),transparent 55%)!important}
+@media(max-width:760px){.dme-video-hero>.dme-hero-video{object-position:center!important}.dme-video-hero>.dme-video-shade{background:rgba(247,244,239,.76)!important}.dme-video-landing{min-height:330px}}
+@media(prefers-reduced-motion:reduce){.dme-video-hero>.dme-hero-video{display:none!important}}
