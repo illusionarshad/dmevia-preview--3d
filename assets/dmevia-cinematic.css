@@ -176,3 +176,28 @@ html.dmevia-suite-page body .dme-unified-links a:not(.dme-nav-cta):hover{color:#
 html.dmevia-suite-page body .hero{background:rgba(255,251,246,.88)!important}
 html.dmevia-suite-page body .hero h1{color:#171311!important}
 html.dmevia-suite-page body .hero p{color:#51443D!important}
+
+
+/* Correct root-class target: the published suite uses html.dme-suite-page */
+html.dme-suite-page body .dme-unified-links .dme-nav-cta,
+html.dme-suite-page body .dme-unified-links .dme-nav-cta:hover{
+ background:linear-gradient(120deg,#B95019,#8F3518)!important;
+ background-image:linear-gradient(120deg,#B95019,#8F3518)!important;
+ color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+ box-shadow:0 9px 22px rgba(143,53,24,.2)!important
+}
+html.dme-suite-page body .hero h1 .gradient,
+html.dme-suite-page body h1 .gradient,
+html.dme-light-theme.dme-suite-page body .hero h1 .gradient{
+ background:none!important;background-image:none!important;
+ color:#A33A27!important;-webkit-text-fill-color:#A33A27!important
+}
+html.dme-suite-page body .pricing-grid .price-card button.checkout-button,
+html.dme-suite-page body button.button.checkout-button,
+html.dme-suite-page body .price-card .checkout-button{
+ background:linear-gradient(120deg,#B95019,#8F3518)!important;
+ background-image:linear-gradient(120deg,#B95019,#8F3518)!important;
+ background-color:#8F3518!important;color:#FFF9F1!important;
+ -webkit-text-fill-color:#FFF9F1!important;border:1px solid #8F3518!important;
+ box-shadow:0 10px 24px rgba(143,53,24,.2)!important
+}
