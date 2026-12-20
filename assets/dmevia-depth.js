@@ -7,6 +7,9 @@ const nav='<div class="dme-unified-nav-inner"><a class="dme-unified-brand" href=
 const chromeHeader=document.createElement('div');chromeHeader.className='dme-unified-header';chromeHeader.innerHTML=nav;
 const existingHeader=document.querySelector('header:not(.hero)');
 if(existingHeader){existingHeader.replaceWith(chromeHeader)}else{const heroHeader=document.querySelector('header.hero');if(heroHeader)heroHeader.before(chromeHeader);else document.body.prepend(chromeHeader)}
+// Remove legacy page-level navigation and the old floating rail: the shared header is the sole site navigation.
+document.querySelectorAll('body > nav, body > header nav').forEach(el=>el.remove());
+document.querySelectorAll('.glass-sidebar').forEach(el=>el.remove());
 const current=document.querySelector('.dme-unified-links [data-key="'+active+'"]');if(current)current.setAttribute('aria-current','page');
 const toggle=document.querySelector('.dme-nav-toggle'),links=document.querySelector('.dme-unified-links');
 toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));links.classList.toggle('is-open',open)});
