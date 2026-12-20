@@ -330,3 +330,39 @@ html body .hero h1,html body .page-hero h1{line-height:1.12!important}
 @media(min-width:761px){
  html body .dme-glass-rail{z-index:90!important}
 }
+
+
+/* Final cascade corrections for legacy root theme selectors */
+html.dme-light-theme:not(.dme-city-page) body :is(h1,h2,h3,h4),
+html.dme-suite-page body :is(h1,h2,h3,h4),
+html.dme-account-page body :is(h1,h2,h3,h4),
+html.dme-supplier-auth-page body :is(h1,h2,h3,h4),
+html.dme-learning-page body :is(h1,h2,h3,h4){color:#171311!important}
+html.dme-light-theme:not(.dme-city-page) body :is(p,.subtitle,.hero-description,.muted,.helper,.hint),
+html.dme-suite-page body :is(p,.subtitle,.hero-description,.muted,.helper,.hint),
+html.dme-learning-page body :is(p,.subtitle,.hero-description,.muted,.helper,.hint){color:#51443D!important}
+html.dme-light-theme:not(.dme-city-page) body .hero h1,
+html.dme-suite-page body .hero h1,
+html.dme-account-page body .intro h1,
+html.dme-supplier-auth-page body .intro h1{color:#171311!important;line-height:1.12!important}
+html.dme-account-page body .intro,
+html.dme-supplier-auth-page body .intro,
+html.dme-account-page body .form-panel,
+html.dme-supplier-auth-page body .panel{background:linear-gradient(145deg,#FFF9F1,#F1E9DF)!important;color:#171311!important}
+html.dme-account-page body .intro p,
+html.dme-supplier-auth-page body .intro p,
+html.dme-supplier-auth-page body .feature,
+html.dme-account-page body .benefit{color:#51443D!important}
+html.dme-account-page body .nav-link,
+html.dme-account-page body .forgot,
+html.dme-account-page body .form-foot a,
+html.dme-supplier-auth-page body .form-foot a{color:#8F3518!important}
+html.dme-learning-page body .lesson-view,
+html.dme-learning-page body .lesson-view *,
+html.dme-learning-page body .course *,
+html.dme-learning-page body .admin-review *{color:#39271F}
+html.dme-learning-page body .lesson-view h1,
+html.dme-learning-page body .lesson-view h2,
+html.dme-learning-page body .lesson-view h3{color:#171311!important}
+html.dme-learning-page body .lesson-view p,
+html.dme-learning-page body .lesson-view li{color:#51443D!important}
