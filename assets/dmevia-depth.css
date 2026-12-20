@@ -244,3 +244,28 @@ html.dme-dark-theme .dme-nav-toggle i{background:#e6f5f5}
 @media(max-width:820px){.dme-unified-header,.dme-unified-nav-inner{min-height:66px}.dme-nav-toggle{display:block}.dme-unified-links{display:none;position:absolute;top:calc(100% - 1px);left:0;right:0;padding:12px 4% 18px;background:rgba(248,252,252,.99);border-bottom:1px solid rgba(8,52,62,.14);box-shadow:0 18px 25px rgba(7,30,43,.12);flex-direction:column;align-items:stretch;gap:3px}.dme-unified-links.is-open{display:flex}.dme-unified-links a{padding:10px 12px;min-height:42px}.dme-unified-links .dme-nav-cta{justify-content:center;margin-top:5px}.dme-unified-footer-inner{grid-template-columns:1fr 1fr;gap:28px 22px}.dme-unified-footer-brand{grid-column:1/-1}.dme-unified-footer-bottom{display:block}.dme-unified-footer-bottom span{display:block;margin-top:12px}}
 @media(max-width:480px){.dme-unified-footer{padding:42px 0 20px!important}.dme-unified-footer-inner{grid-template-columns:1fr 1fr;gap:24px 16px}.dme-unified-footer-col a{font-size:.82rem}.dme-unified-footer-bottom{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){.dme-depth,.dme-card-3d,.dme-unified-links a{transition:none!important}.dme-card-3d:hover{transform:none!important}}
+
+
+/* Final visual QA corrections: single navigation, legible marks and dependable contrast. */
+.dme-unified-brand{font-size:1.48rem!important;letter-spacing:-.045em!important}
+.dme-unified-brand svg{width:42px!important;height:42px!important;flex-basis:42px!important;filter:drop-shadow(0 2px 3px rgba(7,42,50,.22))}
+.dme-unified-footer-brand .dme-unified-brand svg{width:42px!important;height:42px!important}
+.dme-unified-header{min-height:82px!important}
+.dme-unified-nav-inner{min-height:82px!important}
+html.dme-light-theme body .dme-card-3d{color:#102d35!important}
+html.dme-light-theme body .dme-card-3d :is(h2,h3,h4,strong,b){color:#102d35!important}
+html.dme-light-theme body .dme-card-3d :is(p,li,small,label){color:#40545a!important}
+html.dme-light-theme body .dme-card-3d :is(a:not(.btn)){color:#087f78}
+html.dme-light-theme body .suite-feature .icon{color:#075e59!important;background:linear-gradient(145deg,rgba(8,127,120,.2),rgba(59,130,246,.16))!important;border:1px solid rgba(8,127,120,.28)}
+html.dme-light-theme body .suite-feature .icon svg{stroke:#075e59!important;fill:none}
+html.dme-light-theme body .suite-feature .icon svg :is(path,circle,rect,line,polyline){stroke:#075e59!important}
+html.dme-dark-theme body .dme-card-3d{color:#e7f1f2}
+html.dme-dark-theme body .dme-card-3d :is(h2,h3,h4,strong,b){color:#f4fbfb!important}
+html.dme-dark-theme body .dme-card-3d :is(p,li,small,label){color:#c5d5df!important}
+html.dme-dark-theme .hero h1{color:#f4fbfb!important}
+html.dme-dark-theme .hero h1 .gradient{background:none!important;color:#65e6d4!important;-webkit-text-fill-color:#65e6d4!important}
+html.dme-light-theme:not(.dme-suite-page) .hero h1{color:#102d35!important}
+html.dme-light-theme:not(.dme-suite-page) .hero h1 .gradient{background:none!important;color:#087f78!important;-webkit-text-fill-color:#087f78!important}
+html.dme-suite-page .hero h1{color:#122b2a!important}
+html.dme-suite-page .hero h1 .gradient{background:none!important;color:#087f78!important;-webkit-text-fill-color:#087f78!important}
+@media(max-width:820px){.dme-unified-header,.dme-unified-nav-inner{min-height:68px!important}.dme-unified-brand svg{width:38px!important;height:38px!important;flex-basis:38px!important}}
