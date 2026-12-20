@@ -366,3 +366,34 @@ html.dme-learning-page body .lesson-view h2,
 html.dme-learning-page body .lesson-view h3{color:#171311!important}
 html.dme-learning-page body .lesson-view p,
 html.dme-learning-page body .lesson-view li{color:#51443D!important}
+
+
+/* High-specificity legacy page colour normalization */
+html.dme-light-theme:not(.dme-city-page) body :is(h1,h2,h3,h4),
+html.dme-suite-page body :is(h1,h2,h3,h4),
+html.dme-account-page body :is(h1,h2,h3,h4),
+html.dme-supplier-auth-page body :is(h1,h2,h3,h4),
+html.dme-learning-page body :is(h1,h2,h3,h4){color:#171311!important;-webkit-text-fill-color:#171311!important}
+html.dme-light-theme:not(.dme-city-page) body :is(p,.subtitle,.hero-description,.muted,.helper,.hint),
+html.dme-suite-page body :is(p,.subtitle,.hero-description,.muted,.helper,.hint),
+html.dme-learning-page body :is(p,.subtitle,.hero-description,.muted,.helper,.hint){color:#51443D!important;-webkit-text-fill-color:#51443D!important}
+html.dme-supplier-auth-page body .intro h1,
+html.dme-account-page body .intro h1{color:#171311!important;-webkit-text-fill-color:#171311!important}
+html.dme-supplier-auth-page body .intro,
+html.dme-account-page body .intro{background:linear-gradient(145deg,#FFF9F1,#F1E9DF)!important}
+html.dme-supplier-auth-page body .intro>p,
+html.dme-account-page body .intro>p{color:#51443D!important}
+html.dme-supplier-auth-page body .feature{color:#51443D!important}
+html.dme-supplier-auth-page body .free-note{color:#5D171B!important;background:#F7EDE3!important;border-color:rgba(143,53,24,.2)!important}
+html.dme-supplier-auth-page body .status-card{background:#F7EDE3!important;border-color:rgba(143,53,24,.2)!important}
+html.dme-supplier-auth-page body .status-card p{color:#51443D!important}
+html.dme-supplier-auth-page body .status-pill{background:#F2E2D1!important;color:#8F3518!important}
+html.dme-account-page body .forgot,html.dme-account-page body .form-foot a{color:#8F3518!important}
+html.dme-learning-page body .lesson-view,html.dme-learning-page body .lesson-view *{color:#39271F!important}
+html.dme-learning-page body .lesson-view h1,html.dme-learning-page body .lesson-view h2,html.dme-learning-page body .lesson-view h3{color:#171311!important}
+html.dme-learning-page body .lesson-view p,html.dme-learning-page body .lesson-view li{color:#51443D!important}
+html.dme-light-theme:not(.dme-city-page) body .hero h1,
+html.dme-suite-page body .hero h1{line-height:1.14!important}
+@media(min-width:761px){
+ html body .stage .intro h1{line-height:1.12!important;padding-bottom:5px!important}
+}
