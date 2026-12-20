@@ -371,3 +371,15 @@ html.dme-contact-page .page-hero p{color:#40545a!important}
 html.dme-contact-page .page-hero .eyebrow{background:rgba(255,255,255,.82)!important;color:#075e59!important;border-color:rgba(8,127,120,.22)!important}
 html.dme-contact-page .dme-glass-rail{display:flex!important}
 @media(max-width:1399px){html.dme-account-page .dme-glass-rail,html.dme-learning-page .dme-glass-rail,html.dme-contact-page .dme-glass-rail{display:none!important}}
+
+
+/* Final page-specific surface polish. */
+html.dme-contact-page.dme-light-theme body .form-card.dme-card-3d{background:rgba(255,255,255,.96)!important;border-color:rgba(8,127,120,.2)!important}
+html.dme-contact-page.dme-light-theme body .form-card .field :is(input,select,textarea){background:#fff!important}
+html.dme-contact-page.dme-light-theme body .form-card .topic-head p,html.dme-contact-page.dme-light-theme body .form-card .note{color:#40545a!important}
+html.dme-learning-page.dme-light-theme body .panel.dme-card-3d{background:rgba(255,255,255,.96)!important;color:#102d35!important}
+html.dme-learning-page.dme-light-theme body .panel.dme-card-3d :is(h2,h3,h4,strong){color:#102d35!important}
+html.dme-learning-page.dme-light-theme body .panel.dme-card-3d :is(p,li,small,.muted){color:#40545a!important}
+html.dme-learning-page.dme-light-theme body .panel.dme-card-3d .course{background:#f5faf8!important;color:#102d35!important}
+html.dme-learning-page.dme-light-theme body .panel.dme-card-3d .lesson-link{background:#f7fbfa!important;color:#173c3b!important}
+html.dme-account-page.dme-light-theme body .form-panel{box-shadow:none!important}
