@@ -397,3 +397,25 @@ html.dme-suite-page body .hero h1{line-height:1.14!important}
 @media(min-width:761px){
  html body .stage .intro h1{line-height:1.12!important;padding-bottom:5px!important}
 }
+
+
+/* DMEvia warm identity — Learning Hub, Contact and Compliance Suite */
+html.dme-learning-page body,html.dme-contact-page body,html.dme-suite-page body{color:#171311!important}
+html.dme-learning-page body{background:#F7F4EF!important}
+html.dme-learning-page body :is(.nav,.panel,.course,.lesson,.question,.admin-review,.admin-lesson,.admin-question,.admin-source,.certificate-box){background:#FFF9F1!important;border-color:rgba(75,43,27,.16)!important;color:#171311!important}
+html.dme-learning-page body :is(.nav-actions a,.nav-actions button,.brand,.brand b,a,.muted,.course small,.lesson-view p,.lesson-view li,.lesson-view blockquote,.option){color:#51443D!important}
+html.dme-learning-page body .brand b,html.dme-learning-page body .eyebrow{color:#9D351F!important}
+html.dme-learning-page body .course:hover,html.dme-learning-page body .course.selected,html.dme-learning-page body .lesson-link:hover,html.dme-learning-page body .lesson-link.selected{background:#F7EDE3!important;border-color:#B95019!important}
+html.dme-learning-page body .lesson-link{background:#FFFDF9!important;color:#39271F!important;border-color:rgba(75,43,27,.18)!important}
+html.dme-learning-page body .action-btn{background:linear-gradient(120deg,#B95019,#A33A27)!important;color:#FFF9F1!important;border-color:#8F3518!important}
+html.dme-learning-page body .notice{background:#F7EDE3!important;color:#5D171B!important;border-color:rgba(143,53,24,.24)!important}
+html.dme-learning-page body .notice.error{background:#FCEBE6!important;color:#8F241B!important}
+html.dme-learning-page body .lesson-view pre,html.dme-learning-page body .lesson-view code{background:#F1E9DF!important;color:#39271F!important}
+html.dme-learning-page body .result-good{color:#47704B!important}html.dme-learning-page body .result-bad{color:#A52B22!important}
+html.dme-contact-page body :is(h1,h2,h3,label,.lede,.section-title){color:#171311!important}
+html.dme-contact-page body label{color:#51443D!important}html.dme-contact-page body .form-card{background:rgba(255,249,241,.97)!important;border-color:rgba(75,43,27,.16)!important}
+html.dme-contact-page body .form-card :is(h2,p){color:#39271F!important}
+html.dme-suite-page body :is(h1,h2,h3){color:#171311!important;-webkit-text-fill-color:#171311!important}
+html.dme-suite-page body :is(.plan-card h2,.pricing-card h2,.price-card h2){color:#171311!important;-webkit-text-fill-color:#171311!important}
+html.dme-contact-page body :is(input,select,textarea){color:#171311!important;background:#FFFDF9!important}
+html.dme-contact-page body :is(input,select,textarea)::placeholder{color:#8B7D72!important}
