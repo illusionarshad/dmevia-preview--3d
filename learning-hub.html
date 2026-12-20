@@ -44,6 +44,50 @@ nav{background:rgba(255,255,255,.72);border-bottom:1px solid rgba(255,255,255,.8
 
 /* DMEvia glass reduced motion */@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.glass-sidebar a{transition:none}}
 @media(max-width:760px){.nav-actions{gap:8px;max-width:calc(100vw - 130px);overflow-x:auto;white-space:nowrap;scrollbar-width:thin}.nav-actions a,.nav-actions button{font-size:12px;flex:0 0 auto}}
+
+/* DMEvia Learning Hub — complete light-theme alignment */
+:root{
+ --bg:#f7faf8;--panel:#ffffff;--panel2:#e9f8f4;--text:#102d35;
+ --muted:#102d35;--teal:#087f78;--cyan:#f47721;--purple:#ff6b5e;
+ --line:rgba(16,45,53,.14);--dme-gold:#f5b700;
+}
+body{
+ background:radial-gradient(ellipse at 12% 8%,rgba(244,119,33,.10),transparent 36%),
+ radial-gradient(ellipse at 88% 32%,rgba(8,127,120,.09),transparent 38%),#f7faf8;
+ color:#102d35;
+}
+a{color:#087f78}
+.nav{background:rgba(255,255,255,.86);border-bottom:1px solid rgba(16,45,53,.10);box-shadow:0 8px 28px rgba(16,45,53,.07)}
+.brand{color:#102d35}.brand b{color:#087f78}
+.nav-actions a,.nav-actions button{color:#102d35}
+.nav-actions a:hover,.nav-actions button:hover{color:#f47721}
+.wrap{color:#102d35}
+.eyebrow{color:#f47721}
+h1,h2,h3,strong{color:#102d35}
+.muted,.course small,.lesson-view p,.lesson-view li,.lesson-view blockquote,.option{color:#102d35}
+.panel,.course,.lesson{
+ background:rgba(255,255,255,.88);border:1px solid rgba(16,45,53,.13);
+ color:#102d35;box-shadow:0 14px 36px rgba(16,45,53,.06);
+}
+.course:hover,.course.selected{border-color:#087f78;background:#e9f8f4}
+.lesson-link{background:#f7faf8;border:1px solid rgba(16,45,53,.13);color:#102d35}
+.lesson-link:hover,.lesson-link.selected{border-color:#087f78;background:#e9f8f4}
+.action-btn{border-color:#087f78;background:rgba(8,127,120,.10);color:#087f78}
+.action-btn:hover{background:#087f78;color:#fff}
+.admin-tag,.admin-pill{background:rgba(244,119,33,.12);color:#c65a12}
+.notice{border-color:rgba(8,127,120,.24);background:rgba(8,127,120,.07);color:#102d35}
+.notice.error{border-color:rgba(225,38,50,.28);background:rgba(225,38,50,.06);color:#102d35}
+.question,.admin-lesson,.admin-question,.admin-source{background:#fff;border:1px solid rgba(16,45,53,.13);color:#102d35}
+.result-good{color:#087f78}.result-bad{color:#c9362b}
+.lesson-view pre,.lesson-view code{background:#e9f8f4;color:#102d35}
+.lesson-view blockquote{border-left-color:#f47721}
+.admin-review,.certificate-box{background:#fff;border-color:rgba(8,127,120,.24);color:#102d35}
+.glass-sidebar{border-color:rgba(255,255,255,.9);background:linear-gradient(145deg,rgba(255,255,255,.86),rgba(233,248,244,.72));box-shadow:0 18px 48px rgba(16,45,53,.13),inset 0 1px 0 rgba(255,255,255,.95)}
+.glass-sidebar a{color:#102d35}
+.glass-sidebar a:hover{background:rgba(8,127,120,.10);color:#087f78}
+.glass-sidebar a[aria-current="location"],.glass-sidebar a[aria-current="page"]{background:linear-gradient(125deg,#f47721,#ff6b5e);color:#fff;box-shadow:0 8px 18px rgba(244,119,33,.22)}
+@media(prefers-reduced-motion:reduce){.course,.lesson-link,.glass-sidebar a{transition:none}}
+
 </style>
 <link rel="stylesheet" href="assets/dmevia-depth.css">
 </head>
