@@ -136,3 +136,59 @@ html{scroll-behavior:smooth;scroll-padding-top:96px}
 .dme-footer-bottom>span{flex-shrink:0;color:#c5d5d2;font-size:.78rem}
 @media(max-width:900px){.dme-footer-main{grid-template-columns:1.4fr 1fr 1fr;gap:34px}.dme-footer-brand{grid-column:1/-1}}
 @media(max-width:620px){.dme-footer{padding:48px 0 24px}.dme-footer-main{grid-template-columns:1fr 1fr;gap:30px 22px}.dme-footer-brand{grid-column:1/-1}.dme-footer-bottom{display:block}.dme-footer-bottom>span{display:block;margin-top:14px}.plan-levels{flex-wrap:wrap}.plan-levels i{display:none}}
+
+
+/* Compliance Suite page: clearer navigation, readable title and equal plan interaction. */
+.glass-sidebar{width:88px !important;padding:7px 6px !important}
+.glass-sidebar a{min-height:58px !important;padding:8px 4px !important;font-size:10px !important;white-space:normal}
+.glass-sidebar a span:last-child{max-width:76px;overflow-wrap:anywhere}
+.hero h1{color:#122b2a !important;text-shadow:0 1px 0 rgba(255,255,255,.55)}
+.hero h1 .gradient{
+  background:none !important;
+  -webkit-text-fill-color:#087f78 !important;
+  color:#087f78 !important;
+  text-shadow:none !important;
+}
+#plans .section-heading h2{color:#122b2a !important}
+#plans .section-heading h2 .gradient{
+  background:none !important;
+  -webkit-text-fill-color:#087f78 !important;
+  color:#087f78 !important;
+}
+#plans .section-heading p{color:#425752 !important}
+.pricing-grid{align-items:stretch}
+.pricing-grid .price-card,
+.pricing-grid .price-card.featured{
+  position:relative;
+  transform:translateY(0) scale(1);
+  border:1px solid rgba(8,70,65,.2) !important;
+  background:linear-gradient(155deg,rgba(255,255,255,.96),rgba(236,246,242,.9)) !important;
+  box-shadow:0 12px 30px rgba(23,57,50,.09) !important;
+  transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,border-color .28s,background .28s !important;
+}
+.pricing-grid .price-card:hover,
+.pricing-grid .price-card:focus-within{
+  transform:translateY(-12px) scale(1.025) !important;
+  border-color:#087f78 !important;
+  background:linear-gradient(155deg,#fff,#e5f8f3) !important;
+  box-shadow:0 28px 58px rgba(8,90,79,.2) !important;
+  z-index:2;
+}
+.pricing-grid .price-card h3{color:#102d2a !important}
+.pricing-grid .price-card .price{color:#0b3935 !important}
+.pricing-grid .price-card .price small{color:#506660 !important}
+.pricing-grid .price-card>p{color:#405650 !important}
+.pricing-grid .price-card li{color:#344a44 !important;border-color:rgba(8,70,65,.12) !important}
+.pricing-grid .price-card .plan-label{color:#087f78 !important}
+.pricing-grid .price-card .checkout-button{transition:transform .22s,box-shadow .22s,filter .22s}
+.pricing-grid .price-card:hover .checkout-button,
+.pricing-grid .price-card:focus-within .checkout-button{transform:translateY(-2px);box-shadow:0 12px 24px rgba(8,127,120,.2)}
+@media(max-width:760px){
+ .glass-sidebar{width:58px !important}
+ .glass-sidebar a{font-size:8px !important}
+ .glass-sidebar a span:last-child{max-width:50px}
+ .pricing-grid .price-card:hover,.pricing-grid .price-card:focus-within{transform:translateY(-5px) !important}
+}
+@media(prefers-reduced-motion:reduce){
+ .pricing-grid .price-card,.pricing-grid .price-card:hover,.pricing-grid .price-card:focus-within{transition:none!important;transform:none!important}
+}
