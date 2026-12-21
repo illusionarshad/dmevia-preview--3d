@@ -966,5 +966,16 @@ if (urlParams.get("mode") === "reset") {
 </script>
 
 <script src="assets/dmevia-depth.js?v=2.7" defer></script>
+<script>
+(function(){
+ const p=new URLSearchParams(location.search),n=(p.get("next")||"").toLowerCase();
+ if(n!=="learning-hub.html"&&!n.endsWith("/learning-hub.html"))return;
+ const hero=document.getElementById("learningReturnVideo");if(hero){hero.removeAttribute("hidden");hero.style.display="flex";document.body.classList.add("learning-return");const v=hero.querySelector("video");if(v){v.muted=true;v.play().catch(()=>{});}}
+ const back=document.querySelector("body>nav .nav-link");if(back){back.href="learning-hub.html";back.textContent="← Back to Learning Hub";}
+ const h=document.querySelector(".account-layout>.intro h1");if(h)h.innerHTML='Continue your <span class="gradient">DMEvia Learning Hub</span> journey.';
+ const p=document.querySelector(".account-layout>.intro p");if(p){p.textContent="Sign in or create your DMEvia account to access structured DMEPOS education, lessons, and knowledge checks.";p.removeAttribute("style");}
+ const title=document.getElementById("formTitle");if(title)title.textContent="Welcome to the Learning Hub";
+})();
+</script>
 </body>
 </html>
