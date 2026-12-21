@@ -241,6 +241,6 @@ $("signOutButton").addEventListener("click",async()=>{await supabaseClient.auth.
 const params=new URLSearchParams(window.location.search);if(params.get("mode")==="reset")setMode("reset");else setMode("login");
 (async()=>{const {data:{session}}=await supabaseClient.auth.getSession();if(session?.user){try{await loadUser(session.user)}catch(error){showMessage(error.message||"We could not load your supplier account.","error");$("authArea").classList.remove("hidden")}}})();
 </script>
-<script src="assets/dmevia-depth.js?v=2.6" defer></script>
+<script src="assets/dmevia-depth.js?v=2.7" defer></script>
 </body>
 </html>
