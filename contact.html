@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact DMEvia | Supplier Requests and Rule Questions</title>
+<title>Contact Us | DMEvia</title>
 <meta name="description" content="Contact DMEvia: submit a DME supplier search request, ask a DME rule question, report a listing correction or get in touch about working together.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DMEvia">
@@ -325,8 +325,8 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
 <link rel="stylesheet" href="assets/dmevia-cinematic.css?v=5.3">
 </head>
 <body>
-<div class="supplier-access" role="navigation" aria-label="Supplier account"><a href="supplier-sign-in.html">Supplier Sign In <span aria-hidden="true">→</span></a></div>
 <a class="skip" href="#main">Skip to main content</a>
+<div class="supplier-access" role="navigation" aria-label="Supplier account"><a href="supplier-sign-in.html">Supplier Sign In <span aria-hidden="true">→</span></a></div>
 <div class="bg" aria-hidden="true"></div>
 
 <header class="site">
@@ -365,7 +365,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
       <div class="form-card" id="formCard">
         <noscript><div class="noscript">This form needs JavaScript to work. Please turn JavaScript on in your browser and reload the page.</div></noscript>
 
-        <form id="enquiryForm" novalidate autocomplete="on">
+        <form id="inquiryForm" novalidate autocomplete="on">
           <div class="topic-head" id="topicHead" aria-live="polite">
             <h2 id="topicTitle">Send us a message</h2>
             <p id="topicIntro">Choose a category and tell us how we can help.</p>
@@ -380,8 +380,8 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
 
           <div class="fgrid">
             <div class="field full">
-              <label for="category">Enquiry category<span class="req" aria-hidden="true">*</span></label>
-              <select id="category" name="Enquiry Category" required></select>
+              <label for="category">Inquiry category<span class="req" aria-hidden="true">*</span></label>
+              <select id="category" name="Inquiry Category" required></select>
               <p class="err" id="err-category"></p>
             </div>
             <div class="field">
@@ -399,7 +399,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
           <div class="fgrid" id="dynamicFields" style="margin-top:18px"></div>
 
           <!-- spam trap: real visitors never see or fill this in -->
-          <div class="hp" aria-hidden="true">
+          <div class="hp" aria-hidden="true" inert>
             <label for="website">Leave this field empty</label>
             <input id="website" name="_honey" type="text" tabindex="-1" autocomplete="off">
           </div>
@@ -411,7 +411,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
             </button>
           </div>
 
-          <p class="note">By submitting this form, you agree that your information will be used to respond to your enquiry. Our form service provider, FormSubmit, processes submissions on our behalf. Please review our <a href="privacy.html">Privacy Policy</a>. Fields marked with * are required.</p>
+          <p class="note">By submitting this form, you agree that your information will be used to respond to your inquiry. Our form service provider, FormSubmit, processes submissions on our behalf. Please review our <a href="privacy.html">Privacy Policy</a>. Fields marked with * are required.</p>
         </form>
 
         <div class="success" id="successPanel" hidden tabindex="-1">
@@ -435,7 +435,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
         <p>Find the Right DME Supplier Near You.</p>
       </div>
       <div>
-        <h4>Explore</h4>
+        <h3>Explore</h3>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="rule-radar.html">Rule Radar</a></li>
@@ -443,14 +443,14 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h3>Company</h3>
         <ul>
           <li><a href="contact.html" aria-current="page">Contact Us</a></li>
-          <li><a href="contact.html?topic=partnership">Supplier enquiries</a></li>
+          <li><a href="contact.html?topic=partnership">Supplier inquiries</a></li>
         </ul>
       </div>
       <div>
-        <h4>Legal</h4>
+        <h3>Legal</h3>
         <ul>
           <li><a href="privacy.html">Privacy Policy</a></li>
           <li><a href="terms.html">Terms of Use</a></li>
@@ -490,20 +490,20 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
   };
 
   /* ---------- Topics ----------
-     Each enquiry category is one entry. Add a new category here and it appears in the menu,
+     Each inquiry category is one entry. Add a new category here and it appears in the menu,
      can be opened with contact.html?topic=<key>, and is labelled in the email you receive. */
   var TOPICS = [
-    { key: "general", label: "General enquiry", title: "Send us a message", intro: "Tell us how we can help and we will get back to you.",
+    { key: "general", label: "General inquiry", title: "Send us a message", intro: "Tell us how we can help and we will get back to you.",
       fields: [["message", true]] },
     { key: "supplier-search", label: "DME Supplier Search", title: "Submit a supplier search request", intro: "Can’t find the supplier you need? Tell us where you are and what equipment you are looking for, and the DMEvia team will review your request.", phi: true,
       fields: [["org", false], ["state", true], ["city", false], ["zip", true], ["equipment", true], ["details", false]] },
-    { key: "rule-radar", label: "Rule Radar – Regulatory Enquiry", title: "Ask a DME rule question", intro: "Have a question about a Medicare, Medicaid or payer rule that affects durable medical equipment? Send it to us.", phi: true,
+    { key: "rule-radar", label: "Rule Radar – Regulatory Inquiry", title: "Ask a DME rule question", intro: "Have a question about a Medicare, Medicaid or payer rule that affects durable medical equipment? Send it to us.", phi: true,
       fields: [["org", false], ["ruleTopic", true], ["state", false], ["question", true]] },
     { key: "rule-radar-access", label: "Rule Radar – Early Access", title: "Request Rule Radar early access", intro: "Rule Radar is still in development. Leave your details and tell us which plan interests you, and we will keep you in mind for early access.",
       fields: [["org", false], ["plan", false], ["message", false]] },
     { key: "correction", label: "Supplier information correction", title: "Request a supplier listing correction", intro: "Tell us which listing needs to be corrected and what the correct information is.",
       fields: [["org", false], ["state", false], ["message", true]] },
-    { key: "partnership", label: "Supplier partnership or registration", title: "Supplier partnership or registration enquiry", intro: "Are you a DME supplier who would like to work with DMEvia? Tell us about your business.",
+    { key: "partnership", label: "Supplier partnership or registration", title: "Supplier partnership or registration inquiry", intro: "Are you a DME supplier who would like to work with DMEvia? Tell us about your business.",
       fields: [["org", true], ["state", false], ["message", true]] },
     { key: "advertising", label: "Advertising or business opportunity", title: "Advertising or business opportunity", intro: "Tell us about your idea or organization.",
       fields: [["org", false], ["message", true]] },
@@ -514,7 +514,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
   ];
 
   /* ---------- Page elements ---------- */
-  var form = document.getElementById("enquiryForm");
+  var form = document.getElementById("inquiryForm");
   var category = document.getElementById("category");
   var dyn = document.getElementById("dynamicFields");
   var titleEl = document.getElementById("topicTitle");
@@ -540,7 +540,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
   /* ---------- Build the category menu ---------- */
   (function () {
     var first = document.createElement("option");
-    first.value = ""; first.textContent = "Select an enquiry category";
+    first.value = ""; first.textContent = "Select an inquiry category";
     category.appendChild(first);
     TOPICS.forEach(function (t) {
       var o = document.createElement("option");
@@ -640,7 +640,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
     function bad(input, msg) { setError(input, msg); if (!firstBad) firstBad = input; }
 
     var cat = document.getElementById("category");
-    setError(cat, ""); if (!cat.value) bad(cat, "Please choose an enquiry category.");
+    setError(cat, ""); if (!cat.value) bad(cat, "Please choose an inquiry category.");
 
     var name = document.getElementById("fullName");
     setError(name, ""); if (!name.value.trim()) bad(name, "Please enter your full name.");
@@ -691,8 +691,8 @@ footer{border-top:1px solid var(--line);padding:52px 0 36px;background:rgba(5,9,
     if (document.getElementById("website").value) { showSuccess(); return; }
 
     var fd = new FormData(form);
-    fd.set("Enquiry Category", current.label);
-    fd.set("_subject", "DMEvia enquiry: " + current.label);
+    fd.set("Inquiry Category", current.label);
+    fd.set("_subject", "DMEvia inquiry: " + current.label);
     fd.set("_template", "table");
     fd.set("Entry Point", current.key);
     var from = "direct visit";
