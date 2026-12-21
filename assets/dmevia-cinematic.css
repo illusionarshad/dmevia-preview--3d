@@ -440,3 +440,28 @@ html.dme-contact-page body :is(input,select,textarea)::placeholder{color:#8B7D72
 .dme-learning-hero-copy h1{color:#171311!important;-webkit-text-fill-color:#171311!important;font-size:clamp(38px,5vw,62px)!important;margin:14px 0!important}
 .dme-learning-hero-copy p{color:#51443D!important;font-size:clamp(15px,1.5vw,18px)!important;line-height:1.7!important}
 @media(max-width:760px){.dme-video-directory{min-height:390px!important;padding:36px 6%!important;gap:18px!important}.dme-video-learning{min-height:280px!important;padding:42px 6%!important}}
+
+
+/* Final warm-theme normalization for Learning Hub and customer auth shell */
+html.dme-learning-page body{background:#F7F4EF!important;color:#171311!important}
+html.dme-learning-page body :is(.nav,.panel,.course,.lesson,.question,.admin-review,.admin-lesson,.admin-question,.admin-source,.certificate-box){background:#FFF9F1!important;color:#171311!important;border-color:rgba(75,43,27,.16)!important;box-shadow:0 14px 36px rgba(64,35,20,.06)!important}
+html.dme-learning-page body :is(.nav-actions a,.nav-actions button,.brand,.brand b,a,.muted,.course small,.lesson-view p,.lesson-view li,.lesson-view blockquote,.option){color:#51443D!important;-webkit-text-fill-color:#51443D!important}
+html.dme-learning-page body .brand b,html.dme-learning-page body .eyebrow{color:#9D351F!important;-webkit-text-fill-color:#9D351F!important}
+html.dme-learning-page body .course:hover,html.dme-learning-page body .course.selected,html.dme-learning-page body .lesson-link:hover,html.dme-learning-page body .lesson-link.selected{background:#F7EDE3!important;border-color:#B95019!important}
+html.dme-learning-page body .lesson-link{background:#FFFDF9!important;color:#39271F!important;border-color:rgba(75,43,27,.18)!important}
+html.dme-learning-page body .action-btn{background:linear-gradient(120deg,#B95019,#A33A27)!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;border-color:#8F3518!important}
+html.dme-learning-page body .notice{background:#F7EDE3!important;color:#5D171B!important;border-color:rgba(143,53,24,.24)!important}
+html.dme-learning-page body .notice.error{background:#FCEBE6!important;color:#8F241B!important}
+html.dme-learning-page body .lesson-view pre,html.dme-learning-page body .lesson-view code{background:#F1E9DF!important;color:#39271F!important}
+html.dme-learning-page body .result-good{color:#47704B!important}html.dme-learning-page body .result-bad{color:#A52B22!important}
+html.dme-learning-page body .dme-unified-header{background:rgba(255,249,241,.96)!important;border-color:rgba(75,43,27,.14)!important}
+html.dme-learning-page body .dme-unified-header :is(a,span,.dme-unified-brand){color:#39271F!important;-webkit-text-fill-color:#39271F!important}
+html.dme-learning-page body .dme-unified-header .dme-brand-via{color:#9D351F!important;-webkit-text-fill-color:#9D351F!important}
+html.dme-learning-page body .dme-unified-header .dme-nav-cta{background:linear-gradient(120deg,#B95019,#A33A27)!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important}
+html.dme-account-page body .account-layout>.intro{background:linear-gradient(145deg,#FFF9F1,#F1E9DF)!important;color:#171311!important}
+html.dme-account-page body .account-layout>.intro :is(h1,p,.benefit){color:#171311!important;-webkit-text-fill-color:#171311!important}
+html.dme-account-page body .account-layout>.intro h1 .gradient{background:linear-gradient(105deg,#B95019,#A33A27 72%,#5D171B)!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+html.dme-account-page body .account-layout>.intro .badge{background:#F7EDE3!important;border-color:rgba(143,53,24,.25)!important;color:#8F3518!important;-webkit-text-fill-color:#8F3518!important}
+html.dme-account-page body .account-layout>.intro .check{background:rgba(185,80,25,.12)!important;color:#8F3518!important;-webkit-text-fill-color:#8F3518!important}
+html.dme-account-page body .account-layout>.form-panel{background:#FFFDF9!important;color:#171311!important}
+html.dme-account-page body .account-layout>.form-panel :is(h2,label,.subtitle){color:#39271F!important;-webkit-text-fill-color:#39271F!important}
