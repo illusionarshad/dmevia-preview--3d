@@ -413,6 +413,51 @@ h1 em{color:#982B27!important}
  .choices{margin:14px auto 24px!important}
 }
 </style>
+
+<style id="dmevia-home-mobile-repair">
+/* Homepage mobile composition: retain the two circular destination experiences,
+   but keep the cards legible, tactile and fully visible while scrolling. */
+html,body{width:100%;max-width:100%;overflow-x:hidden!important}
+.stage{width:100%;min-width:0;overflow-x:clip!important}
+.top{width:100%;min-width:0;padding-inline:clamp(16px,5vw,76px)}
+.brand{font-size:clamp(21px,6vw,25px)!important;gap:9px!important}
+.brand svg{flex:0 0 auto}
+.intro{width:100%;min-width:0}
+.choices{min-width:0}
+@media(max-width:800px){
+ html,body{height:auto!important;min-height:100%!important;overflow-x:hidden!important;overflow-y:auto!important}
+ .stage{height:auto!important;min-height:100svh!important;max-height:none!important;overflow:visible!important}
+ .top{height:66px!important;min-height:66px!important;padding:0 18px!important}
+ .top-note{display:none!important}
+ .intro{padding:clamp(26px,6vw,38px) 18px 12px!important}
+ .kicker{font-size:9px!important;letter-spacing:.16em!important;gap:7px!important}
+ .kicker:before,.kicker:after{width:18px!important}
+ .intro h1{font-size:clamp(31px,8.5vw,42px)!important;line-height:1.08!important;margin:15px 0 10px!important}
+ .intro p{font-size:14px!important;line-height:1.55!important;max-width:32rem;margin-inline:auto!important}
+ .stage .choices{width:min(calc(100% - 32px),430px)!important;grid-template-columns:1fr!important;gap:20px!important;margin:18px auto 26px!important}
+ .stage .choices>a.choice{width:100%!important;max-width:390px!important;aspect-ratio:1/1!important;height:auto!important;min-height:0!important;justify-self:center!important;border-radius:50%!important}
+ .stage .choices>a.choice .art{inset:7% 11% 36%!important}
+ .stage .choices>a.choice img.equipment{width:88%!important;height:100%!important;object-fit:contain!important}
+ .stage .choices>a.choice .content{padding:0 10% 11%!important;text-align:center!important}
+ .stage .choices>a.choice .index{font-size:9px!important;margin-bottom:8px!important}
+ .stage .choices>a.choice .content h2{font-size:clamp(20px,5.7vw,25px)!important;line-height:1.12!important;margin:0 0 8px!important}
+ .stage .choices>a.choice .content p{font-size:clamp(11px,3.1vw,12.5px)!important;line-height:1.45!important;margin:0 auto 10px!important;max-width:34ch!important}
+ .stage .choices>a.choice .enter{font-size:9px!important}
+ .stage .choices>a.choice .arrow{width:30px!important;height:30px!important}
+ .stage .footer{width:100%!important;padding:0 18px 22px!important;justify-content:center!important;text-align:center!important;line-height:1.6!important;font-size:9px!important;letter-spacing:.08em!important}
+ .stage .footer p{width:100%;flex-basis:100%;margin:6px 0!important;line-height:1.55!important}
+}
+@media(max-width:360px){
+ .stage .choices{width:calc(100% - 24px)!important}
+ .stage .choices>a.choice .content{padding-inline:9%!important}
+ .stage .choices>a.choice .content h2{font-size:19px!important}
+ .stage .choices>a.choice .content p{font-size:10.5px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .stage .choices>a.choice img.equipment{animation:none!important}
+}
+</style>
+
 </head>
 <body>
 <main class="stage">
