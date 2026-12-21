@@ -383,90 +383,21 @@ footer {
 <link rel="stylesheet" href="assets/dmevia-depth.css?v=2.5">
 
 <style id="dme-account-contrast-final">
-/* Final, page-local contrast contract for the customer portal.
-   Kept in account.html so it cannot be defeated by shared theme cache/order. */
-html body .account-layout > .intro{
-  background:linear-gradient(145deg,#0F172A 0%,#173653 100%) !important;
-  color:#F8FAFC !important;
-  opacity:1 !important;
-  visibility:visible !important;
-  isolation:isolate !important;
-}
-html body .account-layout > .intro h1,
-html body .account-layout > .intro p,
-html body .account-layout > .intro .benefit{
-  color:#F8FAFC !important;
-  -webkit-text-fill-color:#F8FAFC !important;
-  opacity:1 !important;
-  visibility:visible !important;
-  text-shadow:none !important;
-}
-html body .account-layout > .intro h1{
-  font-family:'Manrope','DM Sans',sans-serif !important;
-  font-weight:800 !important;
-  line-height:1.18 !important;
-}
-html body .account-layout > .intro h1 .gradient{
-  color:#00B4D8 !important;
-  -webkit-text-fill-color:#00B4D8 !important;
-  background:none !important;
-  opacity:1 !important;
-}
-html body .account-layout > .intro .badge{
-  display:inline-flex !important;
-  align-items:center !important;
-  width:max-content !important;
-  max-width:100% !important;
-  padding:8px 14px !important;
-  background:#DDF7FC !important;
-  border:1px solid #8EDDED !important;
-  color:#075985 !important;
-  -webkit-text-fill-color:#075985 !important;
-  opacity:1 !important;
-  visibility:visible !important;
-}
-html body .account-layout > .intro .benefits{
-  opacity:1 !important;
-  visibility:visible !important;
-}
-html body .account-layout > .intro .benefit{
-  display:flex !important;
-  align-items:center !important;
-  gap:12px !important;
-  font-weight:600 !important;
-}
-html body .account-layout > .intro .check{
-  flex:0 0 30px !important;
-  width:30px !important;
-  height:30px !important;
-  display:grid !important;
-  place-items:center !important;
-  border-radius:50% !important;
-  background:rgba(0,180,216,.2) !important;
-  color:#67E8F9 !important;
-  -webkit-text-fill-color:#67E8F9 !important;
-}
-html body .account-layout > .form-panel{
-  background:#FFFFFF !important;
-  color:#0F172A !important;
-}
-html body .account-layout > .form-panel h2,
-html body .account-layout > .form-panel label,
-html body .account-layout > .form-panel .subtitle{
-  color:#0F172A !important;
-  -webkit-text-fill-color:#0F172A !important;
-  opacity:1 !important;
-}
-html body .dme-unified-links .dme-nav-cta{
-  color:#FFFFFF !important;
-  -webkit-text-fill-color:#FFFFFF !important;
-}
-@media(max-width:760px){
- html body .account-layout > .intro{padding:30px 24px !important}
-}
+html body .account-layout>.intro{background:linear-gradient(145deg,#FFF9F1,#F1E9DF)!important;color:#171311!important;opacity:1!important;visibility:visible!important;isolation:isolate!important}
+html body .account-layout>.intro :is(h1,p,.benefit){color:#171311!important;-webkit-text-fill-color:#171311!important;opacity:1!important;visibility:visible!important;text-shadow:none!important}
+html body .account-layout>.intro h1{font-family:'Manrope','DM Sans',sans-serif!important;font-weight:800!important;line-height:1.18!important}
+html body .account-layout>.intro h1 .gradient{background:linear-gradient(105deg,#B95019,#A33A27 72%,#5D171B)!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+html body .account-layout>.intro .badge{display:inline-flex!important;align-items:center!important;width:max-content!important;max-width:100%!important;padding:8px 14px!important;background:#F7EDE3!important;border:1px solid rgba(143,53,24,.25)!important;color:#8F3518!important;-webkit-text-fill-color:#8F3518!important;opacity:1!important;visibility:visible!important}
+html body .account-layout>.intro .benefits{opacity:1!important;visibility:visible!important}
+html body .account-layout>.intro .benefit{display:flex!important;align-items:center!important;gap:12px!important;font-weight:600!important}
+html body .account-layout>.intro .check{flex:0 0 30px!important;width:30px!important;height:30px!important;display:grid!important;place-items:center!important;border-radius:50%!important;background:rgba(185,80,25,.12)!important;color:#8F3518!important;-webkit-text-fill-color:#8F3518!important}
+html body .account-layout>.form-panel{background:#FFFDF9!important;color:#171311!important;border:1px solid rgba(75,43,27,.16)!important}
+html body .account-layout>.form-panel :is(h2,label,.subtitle){color:#39271F!important;-webkit-text-fill-color:#39271F!important;opacity:1!important}
+html body .dme-unified-links .dme-nav-cta{color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important}
+@media(max-width:760px){html body .account-layout>.intro{padding:30px 24px!important}}
 </style>
 
-<link rel="stylesheet" href="assets/dmevia-cinematic.css?v=5.3">
+<link rel="stylesheet" href="assets/dmevia-cinematic.css?v=5.6">
 </head>
 
 <body>
@@ -480,13 +411,13 @@ html body .dme-unified-links .dme-nav-cta{
 
 <div class="account-layout">
 
-    <section class="intro" style="background:linear-gradient(145deg,#0F172A 0%,#173653 100%) !important;color:#F8FAFC !important;opacity:1 !important;visibility:visible !important;">
+    <section class="intro" >
 
-        <div class="badge" style="display:inline-flex;width:max-content;max-width:100%;padding:8px 14px;background:#DDF7FC !important;border:1px solid #8EDDED !important;color:#075985 !important;-webkit-text-fill-color:#075985 !important;opacity:1 !important;visibility:visible !important;">DMEVIA CUSTOMER PORTAL</div>
+        <div class="badge" >DMEVIA CUSTOMER PORTAL</div>
 
-        <h1 style="color:#F8FAFC !important;-webkit-text-fill-color:#F8FAFC !important;opacity:1 !important;visibility:visible !important;text-shadow:none !important;">
+        <h1 >
             Intelligence that keeps your business
-            <span class="gradient" style="background:none !important;color:#00B4D8 !important;-webkit-text-fill-color:#00B4D8 !important;opacity:1 !important;">one step ahead.</span>
+            <span class="gradient" >one step ahead.</span>
         </h1>
 
         <p style="color:#F8FAFC !important;-webkit-text-fill-color:#F8FAFC !important;opacity:1 !important;visibility:visible !important;">
