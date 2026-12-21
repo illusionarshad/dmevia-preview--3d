@@ -398,6 +398,31 @@ html body .dme-unified-links .dme-nav-cta{color:#FFF9F1!important;-webkit-text-f
 </style>
 
 <link rel="stylesheet" href="assets/dmevia-cinematic.css?v=5.6">
+<style id="dme-account-learning-video-style">
+html.dme-account-page body .dme-account-learning-video[hidden]{display:none!important}
+html.dme-account-page body .dme-account-learning-video:not([hidden]){display:flex!important;position:relative!important;isolation:isolate!important;width:100%!important;min-height:clamp(230px,32vw,390px)!important;margin:0!important;padding:48px 24px!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;border-radius:0 0 30px 30px!important}
+html.dme-account-page body .dme-account-learning-video .dme-hero-video{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;z-index:-2!important}
+html.dme-account-page body .dme-account-learning-video .dme-video-shade{position:absolute!important;inset:0!important;background:linear-gradient(90deg,rgba(247,244,239,.76),rgba(255,249,241,.62))!important;z-index:-1!important}
+html.dme-account-page body .dme-account-learning-video .dme-learning-hero-copy{position:relative!important;z-index:1!important;text-align:center!important;max-width:900px!important}
+html.dme-account-page body .dme-account-learning-video h1{font-size:clamp(34px,5vw,58px)!important;color:#171311!important;-webkit-text-fill-color:#171311!important;margin:10px 0!important}
+html.dme-account-page body .dme-account-learning-video p{color:#39271F!important;-webkit-text-fill-color:#39271F!important;font-size:clamp(14px,1.6vw,18px)!important}
+html.dme-account-page body.learning-return .main{padding-top:30px!important;min-height:auto!important}
+html.dme-account-page body.learning-return .account-layout>.intro :is(p,.benefit){color:#51443D!important;-webkit-text-fill-color:#51443D!important;opacity:1!important}
+html.dme-account-page body.learning-return .account-layout>.intro .check{background:rgba(185,80,25,.12)!important;color:#8F3518!important;-webkit-text-fill-color:#8F3518!important}
+html.dme-account-page body .account-layout>.intro :is(p,.benefit){color:#51443D!important;-webkit-text-fill-color:#51443D!important;opacity:1!important}
+html.dme-account-page body .account-layout>.intro .check{background:rgba(185,80,25,.12)!important;color:#8F3518!important;-webkit-text-fill-color:#8F3518!important}
+@media(max-width:760px){html.dme-account-page body .dme-account-learning-video:not([hidden]){min-height:220px!important;padding:34px 18px!important;border-radius:0 0 22px 22px!important}}
+</style>
+<script>
+(function(){
+ const params=new URLSearchParams(location.search);
+ const next=(params.get('next')||'').toLowerCase();
+ if(next==='learning-hub.html'||next.endsWith('/learning-hub.html')){
+  const video=document.getElementById('learningReturnVideo');
+  if(video){video.hidden=false;document.body.classList.add('learning-return');const v=video.querySelector('video');if(v){v.muted=true;const play=()=>v.play().catch(()=>{});play();document.addEventListener('visibilitychange',()=>{if(!document.hidden)play()});}}
+ }
+})();
+</script>
 
 <style id="dme-account-final-layout">
 /* Account access should feel like the same warm DMEvia site, not a separate dark portal. */
@@ -454,7 +479,11 @@ html.dme-account-page body .account-layout .message.error{background:#FCEBE6!imp
     <a href="index.html" class="logo"><svg viewBox="0 0 64 64" aria-hidden="true" style="width:32px;height:32px;flex-shrink:0;display:block"><defs><linearGradient id="dmeviaLogoGradient1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14d6c0"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs><path d="M32 3C18.7 3 9 13.4 9 26c0 17 23 35 23 35s23-18 23-35C55 13.4 45.3 3 32 3z" fill="url(#dmeviaLogoGradient1)"/><path d="M28 15h8v9h9v8h-9v9h-8v-9h-9v-8h9z" fill="#0a1230"/></svg><span style="color:inherit">DME<b style="color:#14d6c0;font-weight:700">via</b></span></a>
     <a href="rule-radar.html" class="nav-link">← Back to Rule Radar</a>
 </nav>
-
+<section class="dme-video-hero dme-account-learning-video" id="learningReturnVideo" aria-label="DMEvia Learning Hub introduction" hidden>
+<video class="dme-hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="assets/DMEvia%20Learning%20hub.mp4" type="video/mp4"></video>
+<div class="dme-video-shade" aria-hidden="true"></div>
+<div class="dme-learning-hero-copy"><span class="dme-video-kicker">DMEvia Professional Education</span><h1>Learning Hub</h1><p>Structured learning for DMEPOS teams — courses, lessons and knowledge checks in one place.</p></div>
+</section>
 <main class="main">
 
 <div class="account-layout">
@@ -468,30 +497,30 @@ html.dme-account-page body .account-layout .message.error{background:#FCEBE6!imp
             <span class="gradient" >one step ahead.</span>
         </h1>
 
-        <p style="color:#F8FAFC !important;-webkit-text-fill-color:#F8FAFC !important;opacity:1 !important;visibility:visible !important;">
+        <p >
             Create your DMEvia account to prepare for access
             to Rule Radar, our healthcare regulatory intelligence
             platform for US DME suppliers.
         </p>
 
         <div class="benefits" style="opacity:1 !important;visibility:visible !important;">
-            <div class="benefit" style="color:#F8FAFC !important;-webkit-text-fill-color:#F8FAFC !important;opacity:1 !important;visibility:visible !important;">
-                <span class="check" style="background:rgba(0,180,216,.2) !important;color:#67E8F9 !important;-webkit-text-fill-color:#67E8F9 !important;">✓</span>
+            <div class="benefit" >
+                <span class="check" >✓</span>
                 Secure customer account
             </div>
 
-            <div class="benefit" style="color:#F8FAFC !important;-webkit-text-fill-color:#F8FAFC !important;opacity:1 !important;visibility:visible !important;">
-                <span class="check" style="background:rgba(0,180,216,.2) !important;color:#67E8F9 !important;-webkit-text-fill-color:#67E8F9 !important;">✓</span>
+            <div class="benefit" >
+                <span class="check" >✓</span>
                 Regulatory intelligence
             </div>
 
-            <div class="benefit" style="color:#F8FAFC !important;-webkit-text-fill-color:#F8FAFC !important;opacity:1 !important;visibility:visible !important;">
-                <span class="check" style="background:rgba(0,180,216,.2) !important;color:#67E8F9 !important;-webkit-text-fill-color:#67E8F9 !important;">✓</span>
+            <div class="benefit" >
+                <span class="check" >✓</span>
                 Subscription management
             </div>
 
-            <div class="benefit" style="color:#F8FAFC !important;-webkit-text-fill-color:#F8FAFC !important;opacity:1 !important;visibility:visible !important;">
-                <span class="check" style="background:rgba(0,180,216,.2) !important;color:#67E8F9 !important;-webkit-text-fill-color:#67E8F9 !important;">✓</span>
+            <div class="benefit" >
+                <span class="check" >✓</span>
                 Dedicated customer portal
             </div>
         </div>
