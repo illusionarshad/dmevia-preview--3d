@@ -398,6 +398,54 @@ html body .dme-unified-links .dme-nav-cta{color:#FFF9F1!important;-webkit-text-f
 </style>
 
 <link rel="stylesheet" href="assets/dmevia-cinematic.css?v=5.6">
+
+<style id="dme-account-final-layout">
+/* Account access should feel like the same warm DMEvia site, not a separate dark portal. */
+html.dme-account-page,html.dme-account-page body{min-height:100%;background:#F7F4EF!important;color:#171311!important}
+html.dme-account-page body{background:radial-gradient(ellipse at 10% 10%,rgba(185,80,25,.07),transparent 38%),radial-gradient(ellipse at 90% 70%,rgba(143,53,24,.055),transparent 42%),#F7F4EF!important}
+html.dme-account-page body>nav{background:rgba(255,249,241,.96)!important;border-bottom:1px solid rgba(75,43,27,.12)!important;box-shadow:0 8px 28px rgba(64,35,20,.06)!important;color:#171311!important}
+html.dme-account-page body>nav .logo{color:#171311!important}
+html.dme-account-page body>nav .logo span{color:#9D351F!important}
+html.dme-account-page body>nav .nav-link{color:#51443D!important}
+html.dme-account-page body>nav .nav-link:hover{color:#B95019!important}
+html.dme-account-page body>.main{min-height:calc(100svh - 76px)!important;align-items:flex-start!important;padding:clamp(36px,7vh,76px) 20px 56px!important}
+html.dme-account-page body .account-layout{width:min(100%,1040px)!important;background:#FFFDF9!important;border:1px solid rgba(75,43,27,.16)!important;border-radius:24px!important;box-shadow:0 24px 70px rgba(64,35,20,.11)!important}
+html.dme-account-page body .account-layout>.intro{background:linear-gradient(145deg,#FFF9F1 0%,#F1E9DF 100%)!important;color:#171311!important;padding:clamp(34px,4vw,56px)!important}
+html.dme-account-page body .account-layout>.intro :is(h1,p,.benefit){color:#39271F!important;-webkit-text-fill-color:#39271F!important;opacity:1!important;text-shadow:none!important}
+html.dme-account-page body .account-layout>.intro h1{font-size:clamp(30px,3.4vw,44px)!important;line-height:1.18!important;letter-spacing:-1.2px!important}
+html.dme-account-page body .account-layout>.intro h1 .gradient{background:linear-gradient(105deg,#B95019,#A33A27 72%,#5D171B)!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+html.dme-account-page body .account-layout>.intro p{margin-top:18px!important;color:#51443D!important;font-size:14px!important;line-height:1.75!important}
+html.dme-account-page body .account-layout>.intro .badge{background:#F7EDE3!important;border:1px solid rgba(143,53,24,.22)!important;color:#8F3518!important;-webkit-text-fill-color:#8F3518!important}
+html.dme-account-page body .account-layout>.intro .benefits{gap:13px!important}
+html.dme-account-page body .account-layout>.intro .benefit{color:#51443D!important;-webkit-text-fill-color:#51443D!important;font-size:13px!important}
+html.dme-account-page body .account-layout>.intro .check{background:rgba(185,80,25,.12)!important;color:#8F3518!important;-webkit-text-fill-color:#8F3518!important}
+html.dme-account-page body .account-layout>.form-panel{background:#FFFDF9!important;color:#171311!important;padding:clamp(32px,4vw,52px)!important}
+html.dme-account-page body .account-layout>.form-panel :is(h2,label,.subtitle){color:#39271F!important;-webkit-text-fill-color:#39271F!important;opacity:1!important}
+html.dme-account-page body .account-layout>.form-panel .subtitle{color:#6A5A50!important}
+html.dme-account-page body .account-layout .tabs{background:#F1E9DF!important;border:1px solid rgba(75,43,27,.12)!important}
+html.dme-account-page body .account-layout .tab{color:#51443D!important}
+html.dme-account-page body .account-layout .tab.active{background:linear-gradient(120deg,#B95019,#A33A27)!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;box-shadow:0 5px 14px rgba(143,53,24,.16)!important}
+html.dme-account-page body .account-layout label{color:#51443D!important}
+html.dme-account-page body .account-layout input{background:#FFF9F1!important;border:1px solid rgba(75,43,27,.2)!important;color:#171311!important}
+html.dme-account-page body .account-layout input::placeholder{color:#9A8B80!important}
+html.dme-account-page body .account-layout input:focus{border-color:#B95019!important;box-shadow:0 0 0 3px rgba(185,80,25,.12)!important}
+html.dme-account-page body .account-layout .primary-button{background:linear-gradient(120deg,#B95019,#A33A27)!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;box-shadow:0 10px 24px rgba(143,53,24,.16)!important}
+html.dme-account-page body .account-layout .forgot{color:#8F3518!important}
+html.dme-account-page body .account-layout .form-footer{color:#6A5A50!important}
+html.dme-account-page body .account-layout .form-footer a{color:#8F3518!important}
+html.dme-account-page body .account-layout .message.success{background:#EDF4E9!important;color:#355C38!important;border-color:#C9DDC2!important}
+html.dme-account-page body .account-layout .message.error{background:#FCEBE6!important;color:#8F241B!important;border-color:#EBC6BB!important}
+@media(max-width:760px){
+ html.dme-account-page body>.main{min-height:calc(100svh - 64px)!important;padding:28px 16px 40px!important}
+ html.dme-account-page body .account-layout{grid-template-columns:1fr!important;max-width:520px!important}
+ html.dme-account-page body .account-layout>.intro{padding:28px 24px!important}
+ html.dme-account-page body .account-layout>.intro h1{font-size:clamp(28px,7vw,36px)!important}
+ html.dme-account-page body .account-layout>.intro .benefits{grid-template-columns:1fr 1fr!important}
+ html.dme-account-page body .account-layout>.intro .benefit{font-size:11px!important}
+ html.dme-account-page body .account-layout>.form-panel{padding:28px 24px!important}
+}
+@media(max-width:420px){html.dme-account-page body .account-layout>.intro .benefits{grid-template-columns:1fr!important}}
+</style>
 </head>
 
 <body>
