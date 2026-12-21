@@ -414,10 +414,11 @@ html.dme-account-page body .account-layout>.intro .check{background:rgba(185,80,
 @media(max-width:760px){html.dme-account-page body .dme-account-learning-video:not([hidden]){min-height:220px!important;padding:34px 18px!important;border-radius:0 0 22px 22px!important}}
 </style>
 <script>
-document.addEventListener("DOMContentLoaded",function(){
- const params=new URLSearchParams(location.search);
- const next=(params.get("next")||"").toLowerCase();
- if(next==="learning-hub.html"||next.endsWith("/learning-hub.html")){
+(function(){
+ function applyLearningReturn(){
+  const params=new URLSearchParams(location.search);
+  const next=(params.get("next")||"").toLowerCase();
+  if(next!=="learning-hub.html"&&!next.endsWith("/learning-hub.html"))return;
   const hero=document.getElementById("learningReturnVideo");
   if(hero){hero.hidden=false;document.body.classList.add("learning-return");const v=hero.querySelector("video");if(v){v.muted=true;v.play().catch(()=>{});}}
   const back=document.querySelector("body>nav .nav-link");
@@ -426,12 +427,10 @@ document.addEventListener("DOMContentLoaded",function(){
   if(h){h.innerHTML='Continue your <span class="gradient">DMEvia Learning Hub</span> journey.';}
   const p=document.querySelector(".account-layout>.intro p");
   if(p){p.textContent="Sign in or create your DMEvia account to access structured DMEPOS education, lessons, and knowledge checks.";p.removeAttribute("style");}
-  const formTitle=document.getElementById("formTitle");
-  if(formTitle)formTitle.textContent="Welcome to the Learning Hub";
+  const title=document.getElementById("formTitle");if(title)title.textContent="Welcome to the Learning Hub";
  }
- document.querySelectorAll(".account-layout>.intro .benefit").forEach(e=>{e.removeAttribute("style");});
- document.querySelectorAll(".account-layout>.intro .check").forEach(e=>{e.removeAttribute("style");});
-});
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",applyLearningReturn,{once:true});else applyLearningReturn();
+})();
 </script>
 
 <style id="dme-account-final-layout">
@@ -966,6 +965,6 @@ if (urlParams.get("mode") === "reset") {
 
 </script>
 
-<script src="assets/dmevia-depth.js?v=2.6" defer></script>
+<script src="assets/dmevia-depth.js?v=2.7" defer></script>
 </body>
 </html>
