@@ -17,7 +17,7 @@ document.querySelectorAll('body > nav, body > header nav').forEach(el=>el.remove
 document.querySelectorAll('.glass-sidebar').forEach(el=>el.remove());
 document.querySelectorAll('.supplier-access').forEach(el=>el.remove());
 const rail=document.createElement('aside');rail.className='dme-glass-rail';rail.setAttribute('aria-label','Quick navigation');
-rail.innerHTML='<a href="index.html" '+(active==='home'?'aria-current="page"':'')+'><span class="dme-rail-icon">⌂</span><span>Home</span></a><a href="rule-radar.html" '+(active==='suite'?'aria-current="page"':'')+'><span class="dme-rail-icon">◎</span><span>Compliance<br>Suite</span></a><a href="learning-hub.html" '+(active==='learning'?'aria-current="page"':'')+'><span class="dme-rail-icon">▤</span><span>Learning<br>Hub</span></a><a href="dme-suppliers.html" '+(active==='suppliers'?'aria-current="page"':'')+'><span class="dme-rail-icon">✚</span><span>Suppliers</span></a><a href="contact.html"><span class="dme-rail-icon">✉</span><span>Support</span></a>';
+rail.innerHTML='<a href="index.html" '+(active==='home'?'aria-current="page"':'')+'><span>Home</span></a><a href="how-it-works.html" '+(active==='how'?'aria-current="page"':'')+'><span>How It Works</span></a><a href="rule-radar.html" '+(active==='suite'?'aria-current="page"':'')+'><span>Rule Radar</span></a><a href="dme-suppliers.html" '+(active==='suppliers'?'aria-current="page"':'')+'><span>DME Suppliers</span></a><a href="contact.html"><span>Contact Us</span></a>';
 document.body.append(rail);
 const current=document.querySelector('.dme-unified-links [data-key="'+active+'"]');if(current)current.setAttribute('aria-current','page');
 const toggle=document.querySelector('.dme-nav-toggle'),links=document.querySelector('.dme-unified-links');
