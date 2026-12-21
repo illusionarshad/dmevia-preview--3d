@@ -425,3 +425,18 @@ html.dme-contact-page body :is(input,select,textarea)::placeholder{color:#8B7D72
 .dme-video-feature{width:min(1180px,calc(100% - 48px));margin:34px auto 18px;display:grid;grid-template-columns:minmax(250px,.82fr) minmax(0,1.18fr);align-items:center;gap:28px;padding:22px;border:1px solid rgba(143,53,24,.18);border-radius:26px;background:linear-gradient(135deg,rgba(255,249,241,.96),rgba(247,237,227,.92));box-shadow:0 22px 60px rgba(45,26,17,.10);color:#171311}
 .dme-video-copy{padding:10px 12px}.dme-video-kicker{display:inline-block;color:#9D351F;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.dme-video-copy h2{margin:12px 0;color:#171311;font-size:clamp(23px,3vw,36px);line-height:1.16;letter-spacing:-.035em}.dme-video-copy p{margin:0;color:#51443D;line-height:1.7;font-size:15px}.dme-feature-video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:17px;background:#171311;box-shadow:0 12px 30px rgba(23,19,17,.16)}
 @media(max-width:760px){.dme-video-feature{width:calc(100% - 32px);grid-template-columns:1fr;gap:14px;margin:22px auto 14px;padding:16px;border-radius:20px}.dme-video-copy{padding:4px}.dme-video-copy h2{font-size:25px}.dme-video-copy p{font-size:14px}}
+
+
+/* Match the original DMEvia cinematic hero-video treatment on the new pages */
+.dme-video-directory{min-height:440px!important;max-width:none!important;width:100%!important;margin:0 auto 38px!important;padding:46px 7% 54px!important;display:flex!important;flex-direction:column!important;justify-content:center!important;gap:24px!important;text-align:center!important;border-radius:0 0 34px 34px!important}
+.dme-video-directory .dme-video-copy{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:0!important}
+.dme-video-directory .dme-video-copy h2{color:#171311!important;margin:8px 0!important;font-size:clamp(25px,3.4vw,39px)!important}
+.dme-video-directory .dme-video-copy p{color:#51443D!important}
+.dme-video-directory .dme-directory-heading{position:relative;z-index:1;max-width:900px;margin:0 auto}
+.dme-video-directory .dme-directory-heading h1{margin:12px auto!important}
+.dme-video-directory .dme-directory-heading p{color:#51443D!important}
+.dme-video-learning{min-height:330px!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:54px 7%!important;margin:0 0 34px!important;border-radius:0 0 34px 34px!important}
+.dme-learning-hero-copy{position:relative;z-index:1;width:min(1040px,100%);margin:auto;text-align:center}
+.dme-learning-hero-copy h1{color:#171311!important;-webkit-text-fill-color:#171311!important;font-size:clamp(38px,5vw,62px)!important;margin:14px 0!important}
+.dme-learning-hero-copy p{color:#51443D!important;font-size:clamp(15px,1.5vw,18px)!important;line-height:1.7!important}
+@media(max-width:760px){.dme-video-directory{min-height:390px!important;padding:36px 6%!important;gap:18px!important}.dme-video-learning{min-height:280px!important;padding:42px 6%!important}}
