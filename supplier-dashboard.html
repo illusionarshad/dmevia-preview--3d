@@ -27,4 +27,4 @@ $("locations").innerHTML=locations.length?locations.map(l=>{const d=l.approved_o
 $("requests").innerHTML=requests.length?requests.map(r=>'<div class="row"><div><strong>'+esc(r.request_type.replaceAll("_"," "))+'</strong><small>Submitted '+esc(r.submitted_at?new Date(r.submitted_at).toLocaleDateString():"—")+'</small>'+(r.rejection_reason?'<small>'+esc(r.rejection_reason)+'</small>':'')+'</div><span class="pill">'+esc(r.request_status)+'</span></div>').join(""):'<div class="empty">You have no submitted change requests.</div>';
 status.classList.add("hidden");$("workspace").classList.remove("hidden");
 }catch(e){fail("We could not load your supplier workspace securely. "+(e.message||"Please sign in again."))}})();
-</script><script src="assets/dmevia-depth.js?v=2.6" defer></script></body></html>
+</script><script src="assets/dmevia-depth.js?v=2.7" defer></script></body></html>
