@@ -341,7 +341,10 @@ async function openAdminReview(){
    results.push(course.course_code+": "+(run.error?(run.data?.error||"validation failed"):(run.data?.status+" · "+(run.data?.findings?.total||0)+" findings")));
   }
   out.innerHTML="<h3>Automatic validation</h3><p class='muted'>Course checks run automatically when an administrator opens the Learning Hub. No per-lesson human checklist is required.</p><div class='admin-source'>"+results.map(esc).join("<br>")+"</div>";
-  if(courses.length){sel.value=courses[0].id;await showAdminCourse(courses[0].id)}
+  // Keep internal manuscripts, answer keys and detailed QA records out of the initial page render.
+  // Automated validation still runs above; administrators can open a course detail explicitly from the selector.
+  sel.value="";
+  out.insertAdjacentHTML("beforeend","<p class=\"muted\">Automated checks have completed. Select a course above to open its restricted detailed review.</p>");
  })();
  try{await adminQAInFlight}finally{adminQAInFlight=null}
 }
