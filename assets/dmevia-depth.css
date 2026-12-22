@@ -1065,3 +1065,13 @@ a,button,input,select,textarea{touch-action:manipulation}
 @media(prefers-reduced-motion:reduce){
  .dme-depth,.dme-card-3d,.dme-card-3d:hover{transform:none!important;transition:none!important}
 }
+
+
+/* Global footer correction: warm orange section labels, no inherited nav panels, legible copy. */
+.dme-unified-footer .dme-unified-footer-col,
+.dme-unified-footer nav.dme-unified-footer-col{background:transparent!important;background-color:transparent!important;background-image:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;outline:0!important;padding:0!important;margin:0!important;min-height:0!important;width:auto!important;max-width:none!important}
+.dme-unified-footer .dme-unified-footer-col h3{color:#F3B27F!important;font-weight:850!important;opacity:1!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+.dme-unified-footer .dme-unified-footer-brand p{color:#E9DED4!important;opacity:1!important}
+.dme-unified-footer .dme-unified-footer-col a{color:#F2E8DF!important;opacity:1!important;background:transparent!important;border:0!important;box-shadow:none!important}
+.dme-unified-footer .dme-unified-footer-bottom p{color:#D8C9BF!important;opacity:1!important}
+.dme-unified-footer .dme-unified-brand b{color:#F3B27F!important}
