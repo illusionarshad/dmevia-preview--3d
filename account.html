@@ -412,7 +412,6 @@ html.dme-account-page body.learning-return .account-layout>.intro .check{backgro
 html.dme-account-page body .account-layout>.intro :is(p,.benefit){color:#51443D!important;-webkit-text-fill-color:#51443D!important;opacity:1!important}
 html.dme-account-page body .account-layout>.intro .check{background:rgba(185,80,25,.12)!important;color:#8F3518!important;-webkit-text-fill-color:#8F3518!important}
 @media(max-width:760px){html.dme-account-page body .dme-account-learning-video:not([hidden]){min-height:220px!important;padding:34px 18px!important;border-radius:0 0 22px 22px!important}}
-.dme-account-learning-back{display:inline-flex;margin-top:18px;padding:10px 17px;border-radius:999px;background:linear-gradient(120deg,#B95019,#A33A27);color:#FFF9F1!important;text-decoration:none;font-weight:700;font-size:13px}
 </style>
 <script>
 (function(){
@@ -422,8 +421,7 @@ html.dme-account-page body .account-layout>.intro .check{background:rgba(185,80,
   if(next!=="learning-hub.html"&&!next.endsWith("/learning-hub.html"))return;
   const hero=document.getElementById("learningReturnVideo");
   if(hero){hero.hidden=false;document.body.classList.add("learning-return");const v=hero.querySelector("video");if(v){v.muted=true;v.play().catch(()=>{});}}
-  const back=document.querySelector("body>nav .nav-link");
-  if(back){back.href="learning-hub.html";back.textContent="← Back to Learning Hub";}
+  
   const h=document.querySelector(".account-layout>.intro h1");
   if(h){h.innerHTML='Continue your <span class="gradient">DMEvia Learning Hub</span> journey.';}
   const p=document.querySelector(".account-layout>.intro p");
@@ -515,7 +513,7 @@ html.dme-account-page body .account-layout .tabs .tab.active{
 <section class="dme-video-hero dme-account-learning-video" id="learningReturnVideo" aria-label="DMEvia Learning Hub introduction" hidden>
 <video class="dme-hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="assets/DMEvia%20Learning%20hub.mp4" type="video/mp4"></video>
 <div class="dme-video-shade" aria-hidden="true"></div>
-<div class="dme-learning-hero-copy"><span class="dme-video-kicker">DMEvia Professional Education</span><div class="dme-account-learning-title">Learning Hub</div><p>Structured learning for DMEPOS teams — courses, lessons and knowledge checks in one place.</p><a class="dme-account-learning-back" href="learning-hub.html">← Back to Learning Hub</a></div>
+<div class="dme-learning-hero-copy"><span class="dme-video-kicker">DMEvia Professional Education</span><div class="dme-account-learning-title">Learning Hub</div><p>Structured learning for DMEPOS teams — courses, lessons and knowledge checks in one place.</p></div>
 </section>
 <main class="main">
 
@@ -993,7 +991,7 @@ if (urlParams.get("mode") === "reset") {
  const p=new URLSearchParams(location.search),n=(p.get("next")||"").toLowerCase();
  if(n!=="learning-hub.html"&&!n.endsWith("/learning-hub.html"))return;
  const hero=document.getElementById("learningReturnVideo");if(hero){hero.removeAttribute("hidden");hero.style.display="flex";document.body.classList.add("learning-return");const v=hero.querySelector("video");if(v){v.muted=true;v.play().catch(()=>{});}}
- const back=document.querySelector("body>nav .nav-link");if(back){back.href="learning-hub.html";back.textContent="← Back to Learning Hub";}
+ 
  const h=document.querySelector(".account-layout>.intro h1");if(h)h.innerHTML='Continue your <span class="gradient">DMEvia Learning Hub</span> journey.';
  const p=document.querySelector(".account-layout>.intro p");if(p){p.textContent="Sign in or create your DMEvia account to access structured DMEPOS education, lessons, and knowledge checks.";p.removeAttribute("style");}
  const title=document.getElementById("formTitle");if(title)title.textContent="Welcome to the Learning Hub";
