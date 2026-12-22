@@ -64,7 +64,7 @@ footer{text-align:center;color:#8296ad;font-size:.78rem;padding:0 20px 26px}
 @media(max-width:1399px){.glass-sidebar{display:none}}
 @media(prefers-reduced-motion:reduce){.glass-sidebar a{transition:none}}
 </style>
-<link rel="stylesheet" href="assets/dmevia-depth.css?v=2.8">
+<link rel="stylesheet" href="assets/dmevia-depth.css?v=3.0">
 <link rel="stylesheet" href="assets/dmevia-cinematic.css?v=5.7">
 <style id="dme-supplier-warm-theme">
 html.dme-supplier-auth-page,html.dme-supplier-portal,html.dme-supplier-portal body,body.dme-supplier-portal{color-scheme:light!important;background:#F7F4EF!important;color:#171311!important}
@@ -263,7 +263,7 @@ $("signOutButton").addEventListener("click",async()=>{await supabaseClient.auth.
 const params=new URLSearchParams(window.location.search);if(params.get("mode")==="reset")setMode("reset");else setMode("login");
 (async()=>{const {data:{session}}=await supabaseClient.auth.getSession();if(session?.user){try{await loadUser(session.user)}catch(error){showMessage(error.message||"We could not load your supplier account.","error");$("authArea").classList.remove("hidden")}}})();
 </script>
-<script src="assets/dmevia-depth.js?v=3.0" defer></script>
+<script src="assets/dmevia-depth.js?v=3.1" defer></script>
   <script src="assets/dmevia-footer.js?v=1.3" defer></script>
 </body>
 </html>
