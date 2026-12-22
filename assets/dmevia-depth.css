@@ -1116,3 +1116,22 @@ html body .dme-unified-header .dme-unified-brand .dme-brand-via{
   -webkit-text-fill-color:#F47721!important;
   opacity:1!important;
 }
+
+
+/* How It Works final CTA: restore strong contrast and consistent primary buttons. */
+body.dme-how-it-works main .final-cta>p{
+  color:#FFF!important;
+  -webkit-text-fill-color:#FFF!important;
+  opacity:1!important;
+}
+body.dme-how-it-works main .final-cta .actions .btn.secondary{
+  background:linear-gradient(110deg,#F47721,#FF6B5E)!important;
+  border:1px solid transparent!important;
+  color:#FFF!important;
+  -webkit-text-fill-color:#FFF!important;
+  box-shadow:0 10px 24px rgba(244,119,33,.25)!important;
+}
+body.dme-how-it-works main .final-cta .actions .btn.secondary:hover{
+  filter:brightness(1.06)!important;
+  transform:translateY(-2px);
+}
