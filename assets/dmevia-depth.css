@@ -1107,3 +1107,12 @@ a,button,input,select,textarea{touch-action:manipulation}
  .dme-unified-brand,.dme-unified-brand>span{font-size:25px!important;letter-spacing:-1.4px!important}
  .dme-unified-brand svg{width:37px!important;height:42px!important;flex-basis:37px!important}
 }
+
+
+/* Brand accent lock: keep only “via” orange, matching the landing page. */
+html body .dme-unified-header .dme-unified-brand>span .dme-brand-via,
+html body .dme-unified-header .dme-unified-brand .dme-brand-via{
+  color:#F47721!important;
+  -webkit-text-fill-color:#F47721!important;
+  opacity:1!important;
+}
