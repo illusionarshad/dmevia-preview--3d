@@ -17,3 +17,13 @@
 #dmevia-site-footer .dme-site-footer-bottom span{flex:0 0 auto!important;color:#FFF9F1!important;font:500 12px/1.6 Manrope,Arial,sans-serif!important}
 @media(max-width:760px){#dmevia-site-footer.dme-site-footer{margin-top:42px!important;padding:42px 0 22px!important}#dmevia-site-footer .dme-site-footer-inner{width:calc(100% - 40px)!important;grid-template-columns:1fr 1fr!important;gap:28px 20px!important}#dmevia-site-footer .dme-site-footer-brand{grid-column:1/-1!important}#dmevia-site-footer .dme-site-footer-brand p{max-width:440px!important;font-size:13px!important}#dmevia-site-footer .dme-site-footer-column h2{font-size:14px!important}#dmevia-site-footer .dme-site-footer-column a{font-size:13px!important;line-height:1.6!important}#dmevia-site-footer .dme-site-footer-bottom{display:block!important;grid-column:1/-1!important;margin-top:4px!important}#dmevia-site-footer .dme-site-footer-bottom span{display:block!important;margin-top:12px!important}}
 @media(max-width:360px){#dmevia-site-footer .dme-site-footer-inner{width:calc(100% - 32px)!important;gap:24px 14px!important}#dmevia-site-footer .dme-site-footer-logo{font-size:24px!important}#dmevia-site-footer .dme-site-footer-logo svg{width:38px!important;height:43px!important;flex-basis:38px!important}}
+
+
+/* Footer consistency correction: remove inherited nav/card panels and match headings to the DMEvia via orange. */
+#dmevia-site-footer .dme-site-footer-column,
+#dmevia-site-footer nav.dme-site-footer-column{background:transparent!important;background-color:transparent!important;background-image:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;outline:0!important;padding:0!important;margin:0!important;min-height:0!important;width:auto!important;max-width:none!important;transform:none!important}
+#dmevia-site-footer .dme-site-footer-column h2{color:#F3B27F!important;font-weight:850!important;letter-spacing:.02em!important;text-shadow:none!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+#dmevia-site-footer .dme-site-footer-brand p{color:#E9DED4!important;opacity:1!important}
+#dmevia-site-footer .dme-site-footer-column a{color:#F2E8DF!important;opacity:1!important;background:transparent!important;border:0!important;box-shadow:none!important}
+#dmevia-site-footer .dme-site-footer-bottom p{color:#D8C9BF!important;opacity:1!important}
+#dmevia-site-footer .dme-site-footer-logo b{color:#F3B27F!important}
