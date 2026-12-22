@@ -502,6 +502,28 @@ html.dme-account-page body .account-layout .tabs .tab.active{
 }
 </style>
 
+
+<style id="dme-learning-auth-no-return-cta">
+/* This is the Learning Hub sign-in page itself; never show a redundant return-to-hub CTA. */
+html body #learningReturnVideo a.dme-account-learning-back,
+html body #learningReturnVideo a[href="learning-hub.html"],
+html body a.dme-account-learning-back{
+  display:none!important;visibility:hidden!important;
+}
+</style>
+<script>
+(function(){
+ function removeRedundantLearningReturn(){
+  document.querySelectorAll('#learningReturnVideo a, a.dme-account-learning-back').forEach(function(a){
+   if(/back to learning hub/i.test((a.textContent||'').trim()) || a.classList.contains('dme-account-learning-back')) a.remove();
+  });
+ }
+ removeRedundantLearningReturn();
+ document.addEventListener('DOMContentLoaded',removeRedundantLearningReturn,{once:true});
+ new MutationObserver(removeRedundantLearningReturn).observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>
+
 </head>
 
 <body>
