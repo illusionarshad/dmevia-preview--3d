@@ -146,6 +146,72 @@ html body.dme-supplier-portal .forgot{background:transparent!important;color:#8F
 html body.dme-supplier-portal .dme-glass-rail a[aria-current="page"]{background:linear-gradient(115deg,#B95019,#A33A27)!important;color:#FFF9F1!important}
 </style>
 
+
+<style id="dme-supplier-signin-direct-fix-v3">
+/* Direct page-level override: neutralise every legacy cyan/blue supplier-portal treatment. */
+html body.dme-supplier-portal{
+ color-scheme:light!important;
+ --navy:#39271F!important;--panel:#FFF9F1!important;--teal:#B95019!important;
+ --blue:#A33A27!important;--purple:#8F3518!important;--white:#171311!important;
+ --muted:#51443D!important;--line:rgba(75,43,27,.18)!important;
+ background:#F7F4EF!important;color:#39271F!important;
+}
+html body.dme-supplier-portal main .intro{
+ background:linear-gradient(145deg,#FFF9F1 0%,#F1E9DF 100%)!important;
+ border:1px solid rgba(75,43,27,.16)!important;color:#39271F!important;
+}
+html body.dme-supplier-portal main .intro .eyebrow{
+ background:#F7EDE3!important;border:1px solid rgba(143,53,24,.22)!important;
+ color:#8F3518!important;-webkit-text-fill-color:#8F3518!important;
+}
+html body.dme-supplier-portal main .intro h1{
+ color:#39271F!important;-webkit-text-fill-color:#39271F!important;
+}
+html body.dme-supplier-portal main .intro h1 .gradient{
+ background:none!important;background-image:none!important;background-clip:border-box!important;
+ -webkit-background-clip:border-box!important;color:#B95019!important;
+ -webkit-text-fill-color:#B95019!important;
+}
+html body.dme-supplier-portal main .intro>p,
+html body.dme-supplier-portal main .intro .feature,
+html body.dme-supplier-portal main .intro .free-note{
+ color:#51443D!important;-webkit-text-fill-color:#51443D!important;opacity:1!important;
+}
+html body.dme-supplier-portal main .intro .tick{
+ background:#F7E4D6!important;border:1px solid rgba(143,53,24,.16)!important;
+ color:#A33A27!important;-webkit-text-fill-color:#A33A27!important;
+}
+html body.dme-supplier-portal main .intro .free-note{
+ background:#F7EDE3!important;border:1px solid rgba(143,53,24,.2)!important;
+}
+html body.dme-supplier-portal .forgot{
+ display:block!important;background:transparent!important;border:0!important;
+ color:#8F3518!important;-webkit-text-fill-color:#8F3518!important;
+ text-decoration:underline!important;text-underline-offset:3px!important;
+ box-shadow:none!important;padding:0!important;
+}
+html body.dme-supplier-portal .dme-unified-links a[aria-current="page"],
+html body.dme-supplier-portal .dme-glass-rail a[aria-current="page"]{
+ color:#8F3518!important;-webkit-text-fill-color:#8F3518!important;
+ background:rgba(185,80,25,.1)!important;border-bottom-color:#B95019!important;
+}
+</style>
+<script id="dme-supplier-signin-active-nav-v3">
+(function(){
+ function fixSupplierNav(){
+  if(!/supplier-sign-in\.html$/i.test(location.pathname)) return;
+  document.querySelectorAll('.dme-unified-links a[aria-current],.dme-glass-rail a[aria-current]').forEach(function(a){a.removeAttribute('aria-current');});
+  document.querySelectorAll('.dme-unified-links a,.dme-glass-rail a').forEach(function(a){
+   var href=(a.getAttribute('href')||'').split('?')[0];
+   if(href==='supplier-sign-in.html') a.setAttribute('aria-current','page');
+  });
+ }
+ fixSupplierNav();
+ document.addEventListener('DOMContentLoaded',fixSupplierNav);
+ new MutationObserver(fixSupplierNav).observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>
+
 </head>
 <body class="dme-supplier-portal">
 <header><a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" style="width:32px;height:32px;flex-shrink:0;display:block"><defs><linearGradient id="dmeviaLogoGradient1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14d6c0"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs><path d="M32 3C18.7 3 9 13.4 9 26c0 17 23 35 23 35s23-18 23-35C55 13.4 45.3 3 32 3z" fill="url(#dmeviaLogoGradient1)"/><path d="M28 15h8v9h9v8h-9v9h-8v-9h-9v-8h9z" fill="#0a1230"/></svg><span style="color:inherit">DME<b style="color:#14d6c0;font-weight:700">via</b></span></a><a class="navlink" href="dme-suppliers.html">← Back to Supplier Directory</a></header>
