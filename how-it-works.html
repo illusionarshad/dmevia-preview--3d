@@ -40,6 +40,44 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <link rel="stylesheet" href="assets/dmevia-depth.css?v=2.9">
 <link rel="stylesheet" href="assets/dmevia-cinematic.css?v=5.7">
   <link rel="stylesheet" href="assets/dmevia-footer.css?v=1.4">
+  <style>
+  /* Final CTA — match the warm landing-page button pair and enforce readable copy. */
+  body.dme-how-it-works main .final-cta>p{
+    color:#FFF9F1!important;
+    -webkit-text-fill-color:#FFF9F1!important;
+    opacity:1!important;
+    text-shadow:0 1px 2px rgba(36,25,20,.22)!important;
+  }
+  body.dme-how-it-works main .final-cta .actions .btn{
+    min-height:52px!important;
+    padding:13px 25px!important;
+    border-radius:16px!important;
+    font-weight:750!important;
+    text-decoration:none!important;
+    transition:transform .2s ease,box-shadow .2s ease,filter .2s ease!important;
+  }
+  body.dme-how-it-works main .final-cta .actions .btn.primary{
+    background:linear-gradient(115deg,#B95019,#A33A27)!important;
+    border:1px solid rgba(143,53,24,.22)!important;
+    color:#FFF9F1!important;
+    -webkit-text-fill-color:#FFF9F1!important;
+    box-shadow:0 10px 24px rgba(143,53,24,.2)!important;
+  }
+  body.dme-how-it-works main .final-cta .actions .btn.secondary{
+    background:#FFF9F1!important;
+    border:1px solid rgba(143,53,24,.25)!important;
+    color:#8F3518!important;
+    -webkit-text-fill-color:#8F3518!important;
+    box-shadow:0 8px 20px rgba(75,43,27,.08)!important;
+  }
+  body.dme-how-it-works main .final-cta .actions .btn:hover{
+    transform:translateY(-2px)!important;
+    filter:brightness(1.03)!important;
+  }
+  @media(prefers-reduced-motion:reduce){
+    body.dme-how-it-works main .final-cta .actions .btn{transition:none!important}
+  }
+  </style>
 </head>
 <body class="dme-how-it-works">
 <header>
