@@ -77,6 +77,18 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
   @media(prefers-reduced-motion:reduce){
     body.dme-how-it-works main .final-cta .actions .btn{transition:none!important}
   }
+
+  /* Explicitly force every part of the final CTA supporting sentence to white. */
+  html body.dme-how-it-works main .final-cta p,
+  html body.dme-how-it-works main .final-cta p *,
+  html body.dme-how-it-works main .final-cta p em,
+  html body.dme-how-it-works main .final-cta p i{
+    color:#FFFFFF!important;
+    -webkit-text-fill-color:#FFFFFF!important;
+    opacity:1!important;
+    visibility:visible!important;
+    text-shadow:0 1px 3px rgba(0,0,0,.28)!important;
+  }
   </style>
 </head>
 <body class="dme-how-it-works">
