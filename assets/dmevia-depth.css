@@ -1075,3 +1075,35 @@ a,button,input,select,textarea{touch-action:manipulation}
 .dme-unified-footer .dme-unified-footer-col a{color:#F2E8DF!important;opacity:1!important;background:transparent!important;border:0!important;box-shadow:none!important}
 .dme-unified-footer .dme-unified-footer-bottom p{color:#D8C9BF!important;opacity:1!important}
 .dme-unified-footer .dme-unified-brand b{color:#F3B27F!important}
+
+
+/* DMEvia master brand lockup — match the landing-page header on every shared page. */
+.dme-unified-header{
+  height:82px!important;min-height:82px!important;padding:0 clamp(22px,5vw,76px)!important;
+  display:flex!important;align-items:center!important;
+}
+.dme-unified-nav-inner{
+  width:100%!important;max-width:none!important;height:82px!important;min-height:82px!important;
+  margin:0!important;gap:26px!important;
+}
+.dme-unified-brand{
+  display:inline-flex!important;align-items:center!important;gap:12px!important;
+  color:#151515!important;font-family:"Manrope",Arial,sans-serif!important;
+  font-size:25px!important;font-weight:800!important;letter-spacing:-1.4px!important;
+  line-height:1!important;white-space:nowrap!important;
+}
+.dme-unified-brand>span{
+  color:#151515!important;font-family:"Manrope",Arial,sans-serif!important;
+  font-size:25px!important;font-weight:800!important;letter-spacing:-1.4px!important;line-height:1!important;
+}
+.dme-unified-brand .dme-brand-via{color:#F47721!important;font-weight:800!important}
+.dme-unified-brand svg{
+  display:block!important;width:37px!important;height:42px!important;flex:0 0 37px!important;
+  filter:drop-shadow(0 0 18px rgba(0,180,216,.3))!important;
+}
+@media(max-width:800px){
+ .dme-unified-header{height:70px!important;min-height:70px!important;padding:0 22px!important}
+ .dme-unified-nav-inner{height:70px!important;min-height:70px!important;width:100%!important}
+ .dme-unified-brand,.dme-unified-brand>span{font-size:25px!important;letter-spacing:-1.4px!important}
+ .dme-unified-brand svg{width:37px!important;height:42px!important;flex-basis:37px!important}
+}
