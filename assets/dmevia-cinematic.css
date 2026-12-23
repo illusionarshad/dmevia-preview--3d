@@ -645,3 +645,243 @@ html.dme-contact-page body :is(input,select,textarea){background:#FFFDF9!importa
 .dh-logo svg{display:block!important;width:37px!important;height:42px!important;flex:0 0 37px!important}
 @media(max-width:1250px){.dh-nav{gap:14px!important}.dh-links{max-width:calc(100% - 190px);overflow-x:auto!important;scrollbar-width:thin;padding-bottom:7px;white-space:nowrap!important}.dh-links a{flex:0 0 auto!important}}
 @media(max-width:700px){.dh-links{max-width:100%!important;width:100%!important}}
+
+
+/* DMEvia visual QA pass — targeted page corrections only.
+   Keep page structure, scripts, data, forms, subscriptions and integrations unchanged. */
+
+/* RULE RADAR: remove remaining mint section treatment and teal highlight. */
+html.dme-suite-page body .section{
+  background:linear-gradient(180deg,#FFF9F1 0%,#F7F4EF 100%)!important;
+  color:#171311!important;
+}
+html.dme-suite-page body .section-heading .gradient,
+html.dme-suite-page body .section-heading span.gradient,
+html.dme-suite-page body .section-heading [style*="#14d6c0"]{
+  background:none!important;background-image:none!important;
+  color:#B95019!important;-webkit-text-fill-color:#B95019!important;
+}
+html.dme-suite-page body .step-number,
+html.dme-suite-page body .plan-label{color:#B95019!important;-webkit-text-fill-color:#B95019!important}
+html.dme-suite-page body .disclaimer{
+  background:#F1E9DF!important;border:1px solid rgba(75,43,27,.16)!important;
+  color:#51443D!important;
+}
+html.dme-suite-page body .action-banner{
+  background:linear-gradient(118deg,#5D171B 0%,#76270E 100%)!important;
+  border:1px solid rgba(143,53,24,.18)!important;
+}
+html.dme-suite-page body .action-banner :is(h2,h3,p){
+  color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+}
+html.dme-suite-page body .action-banner .gradient{
+  background:none!important;color:#F7C49D!important;-webkit-text-fill-color:#F7C49D!important;
+}
+html.dme-suite-page body .price-card.featured{
+  background:linear-gradient(150deg,#F7EDE3,#FFF9F1)!important;
+  border-color:rgba(185,80,25,.48)!important;
+}
+html.dme-suite-page body .checkout-message{
+  background:#F7EDE3!important;border-color:rgba(185,80,25,.25)!important;color:#51443D!important;
+}
+html.dme-suite-page body .checkout-message a{color:#8F3518!important}
+
+/* SUPPLIER DIRECTORY: replace mint/blue page canvas and teal partnership banner. */
+body.dme-supplier-directory{
+  background:radial-gradient(ellipse at 12% 12%,rgba(242,165,65,.10),transparent 34%),#F7F4EF!important;
+  color:#171311!important;
+}
+body.dme-supplier-directory .hero{background:transparent!important}
+body.dme-supplier-directory .hero .eyebrow{
+  color:#9D351F!important;border-color:rgba(185,80,25,.22)!important;background:#F7EDE3!important;
+}
+body.dme-supplier-directory .hero .gradient{
+  background:linear-gradient(100deg,#B95019,#76270E)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+}
+body.dme-supplier-directory .hero p{color:#51443D!important}
+body.dme-supplier-directory .categories{background:transparent!important}
+body.dme-supplier-directory .section-top :is(h2,p){color:#171311!important}
+body.dme-supplier-directory .section-top p{color:#62534A!important}
+body.dme-supplier-directory .search-heading span,
+body.dme-supplier-directory .helper{color:#75665C!important}
+body.dme-supplier-directory .field label{color:#51443D!important}
+body.dme-supplier-directory .field input,
+body.dme-supplier-directory .field select{
+  background:#FFFDF9!important;color:#171311!important;border-color:rgba(75,43,27,.22)!important;
+}
+body.dme-supplier-directory .field input:focus,
+body.dme-supplier-directory .field select:focus{border-color:#B95019!important;box-shadow:0 0 0 3px rgba(185,80,25,.12)!important}
+body.dme-supplier-directory .search-btn{
+  background:linear-gradient(115deg,#F47721,#B95019)!important;color:#FFF9F1!important;
+}
+body.dme-supplier-directory .info-strip{
+  background:#F1E9DF!important;color:#51443D!important;border:1px solid rgba(75,43,27,.14)!important;
+}
+body.dme-supplier-directory .info-strip strong{color:#76270E!important}
+body.dme-supplier-directory .equipment span{background:#F1E9DF!important;color:#51443D!important}
+body.dme-supplier-directory .result-count{background:#F7EDE3!important;color:#8F3518!important}
+body.dme-supplier-directory .join-section{
+  background:linear-gradient(118deg,#5D171B 0%,#76270E 100%)!important;
+}
+body.dme-supplier-directory .join-section :is(h2,p){color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important}
+body.dme-supplier-directory .join-btn{
+  background:linear-gradient(115deg,#F47721,#B95019)!important;color:#FFF9F1!important;
+}
+
+/* HOW IT WORKS: warm information panels and readable final CTA. */
+body.dme-how-it-works{background:#F7F4EF!important;color:#171311!important}
+body.dme-how-it-works .hero{
+  background:radial-gradient(ellipse at 80% 10%,rgba(242,165,65,.13),transparent 38%),linear-gradient(135deg,#241914,#5D2719)!important;
+}
+body.dme-how-it-works .hero :is(h1,h2,p){color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important}
+body.dme-how-it-works .hero .gradient{
+  background:linear-gradient(100deg,#F7C49D,#F47721)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+}
+body.dme-how-it-works main .step{
+  background:#FFF9F1!important;border:1px solid rgba(75,43,27,.15)!important;
+  box-shadow:0 12px 30px rgba(64,35,20,.06)!important;
+}
+body.dme-how-it-works main .step :is(h3,p){color:#39271F!important}
+body.dme-how-it-works main .step-number{background:#F7EDE3!important;color:#9D351F!important;border-color:rgba(185,80,25,.18)!important}
+body.dme-how-it-works main .panel,
+body.dme-how-it-works main .note{
+  background:#FFF9F1!important;border:1px solid rgba(75,43,27,.16)!important;
+  color:#39271F!important;box-shadow:0 12px 30px rgba(64,35,20,.05)!important;
+}
+body.dme-how-it-works main .panel :is(h2,p,li),
+body.dme-how-it-works main .note :is(strong,p){color:#51443D!important}
+body.dme-how-it-works main .note strong{color:#9D351F!important}
+body.dme-how-it-works main .final-cta{
+  margin-top:36px!important;padding:48px 24px!important;border-radius:22px!important;
+  background:linear-gradient(118deg,#5D171B,#76270E)!important;
+}
+body.dme-how-it-works main .final-cta :is(h2,p,.final-cta-copy){
+  color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+}
+body.dme-how-it-works main .final-cta .actions .btn{
+  background:linear-gradient(115deg,#F47721,#B95019)!important;
+  color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+  border-color:rgba(255,249,241,.18)!important;
+}
+
+/* LEARNING HUB: preserve the video, improve overlay and keep learning panels warm. */
+html.dme-learning-page body{background:#F7F4EF!important;color:#171311!important}
+html.dme-learning-page body .dme-video-learning{
+  background:linear-gradient(135deg,#241914,#5D2719)!important;
+  border-radius:0 0 28px 28px!important;
+}
+html.dme-learning-page body .dme-video-learning .dme-video-shade{
+  background:linear-gradient(90deg,rgba(36,25,20,.88),rgba(36,25,20,.64) 58%,rgba(36,25,20,.40))!important;
+}
+html.dme-learning-page body .dme-learning-hero-copy :is(h1,p,.dme-video-kicker){
+  color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+}
+html.dme-learning-page body .dme-learning-hero-copy .dme-video-kicker{color:#F7C49D!important;-webkit-text-fill-color:#F7C49D!important}
+html.dme-learning-page body :is(.panel,.course,.lesson,.question,.admin-review,.admin-lesson,.admin-question,.admin-source,.certificate-box){
+  background:#FFF9F1!important;color:#171311!important;border-color:rgba(75,43,27,.16)!important;
+}
+html.dme-learning-page body .notice{
+  background:#F7EDE3!important;border-color:rgba(185,80,25,.22)!important;color:#51443D!important;
+}
+html.dme-learning-page body .admin-tag,
+html.dme-learning-page body .admin-pill{background:#F7EDE3!important;color:#8F3518!important}
+html.dme-learning-page body .lesson-view pre,
+html.dme-learning-page body .lesson-view code{background:#F1E9DF!important;color:#39271F!important}
+html.dme-learning-page body .action-btn{
+  background:linear-gradient(115deg,#F47721,#B95019)!important;
+  border-color:rgba(143,53,24,.22)!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+}
+
+/* CUSTOMER ACCOUNT / LEARNING SIGN-IN: remove mint and purple split-screen cast. */
+html.dme-account-page body{
+  background:radial-gradient(ellipse at 12% 10%,rgba(242,165,65,.10),transparent 36%),#F7F4EF!important;
+  color:#171311!important;
+}
+html.dme-account-page body .account-layout{
+  background:#FFF9F1!important;border:1px solid rgba(75,43,27,.16)!important;
+  box-shadow:0 25px 65px rgba(64,35,20,.10)!important;
+}
+html.dme-account-page body .account-layout>.intro{
+  background:linear-gradient(145deg,#FFF9F1,#F1E9DF)!important;color:#171311!important;
+}
+html.dme-account-page body .account-layout>.intro :is(h1,p,.benefit){color:#39271F!important;-webkit-text-fill-color:#39271F!important}
+html.dme-account-page body .account-layout>.intro .gradient{
+  background:linear-gradient(100deg,#B95019,#76270E)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+}
+html.dme-account-page body .account-layout>.intro .badge,
+html.dme-account-page body .account-layout>.intro .check{background:#F7EDE3!important;color:#8F3518!important;border-color:rgba(185,80,25,.22)!important}
+html.dme-account-page body .account-layout>.form-panel{background:#FFFDF9!important;color:#171311!important}
+html.dme-account-page body .account-layout>.form-panel :is(h2,label,.subtitle){color:#39271F!important;-webkit-text-fill-color:#39271F!important}
+html.dme-account-page body .account-layout>.form-panel .tabs{background:#F1E9DF!important}
+html.dme-account-page body .account-layout>.form-panel .tab{color:#62534A!important}
+html.dme-account-page body .account-layout>.form-panel .tab.active{background:#F7EDE3!important;color:#8F3518!important}
+html.dme-account-page body .account-layout>.form-panel input{
+  background:#FFF9F1!important;color:#171311!important;border-color:rgba(75,43,27,.22)!important;
+}
+html.dme-account-page body .account-layout>.form-panel input:focus{border-color:#B95019!important;box-shadow:0 0 0 3px rgba(185,80,25,.12)!important}
+html.dme-account-page body .account-layout>.form-panel .primary-button{
+  background:linear-gradient(115deg,#F47721,#B95019)!important;color:#FFF9F1!important;
+}
+html.dme-account-page body .account-layout>.form-panel .form-footer,
+html.dme-account-page body .account-layout>.form-panel .form-footer a,
+html.dme-account-page body .account-layout>.form-panel .forgot{color:#8F3518!important}
+html.dme-account-page body .account-layout>.form-panel .message.success{
+  background:#EDF4EA!important;color:#35623A!important;border-color:#C9DEC7!important;
+}
+
+/* SUPPLIER SIGN-IN: warm background and accessible input/CTA contrast. */
+html.dme-supplier-auth-page body{
+  background:radial-gradient(ellipse at 12% 10%,rgba(242,165,65,.10),transparent 36%),#F7F4EF!important;
+}
+html.dme-supplier-auth-page body .intro{
+  background:linear-gradient(145deg,#FFF9F1,#F1E9DF)!important;color:#171311!important;
+}
+html.dme-supplier-auth-page body .intro :is(h1,p,.feature){color:#39271F!important;-webkit-text-fill-color:#39271F!important}
+html.dme-supplier-auth-page body .intro .gradient{
+  background:linear-gradient(100deg,#B95019,#76270E)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+}
+html.dme-supplier-auth-page body .panel{background:#FFFDF9!important;color:#171311!important}
+html.dme-supplier-auth-page body .panel :is(h2,.subtitle,label){color:#39271F!important;-webkit-text-fill-color:#39271F!important}
+html.dme-supplier-auth-page body .panel :is(input,select,textarea){
+  background:#FFF9F1!important;color:#171311!important;border-color:rgba(75,43,27,.22)!important;
+}
+html.dme-supplier-auth-page body .tabs{background:#F1E9DF!important}
+html.dme-supplier-auth-page body .tab.active{background:#F7EDE3!important;color:#8F3518!important}
+html.dme-supplier-auth-page body .panel .primary-button{
+  background:linear-gradient(115deg,#F47721,#B95019)!important;color:#FFF9F1!important;
+}
+html.dme-supplier-auth-page body .free-note{background:#F7EDE3!important;color:#51443D!important;border-color:rgba(185,80,25,.2)!important}
+
+/* CONTACT: neutralise old teal/purple ambient glow while retaining the form design. */
+html.dme-contact-page body{
+  background:radial-gradient(ellipse at 12% 10%,rgba(242,165,65,.09),transparent 34%),#F7F4EF!important;
+}
+html.dme-contact-page body .page-hero :is(h1,p){color:#171311!important;-webkit-text-fill-color:#171311!important}
+html.dme-contact-page body .page-hero .gradient{
+  background:linear-gradient(100deg,#B95019,#76270E)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+}
+html.dme-contact-page body .form-card{
+  background:#FFF9F1!important;border-color:rgba(75,43,27,.16)!important;
+  box-shadow:0 24px 55px rgba(64,35,20,.08)!important;
+}
+html.dme-contact-page body .form-card::before{background:#F2A541!important;opacity:.08!important}
+html.dme-contact-page body .form-card :is(h2,p,label){color:#39271F!important;-webkit-text-fill-color:#39271F!important}
+html.dme-contact-page body .form-card :is(input,select,textarea){
+  background:#FFFDF9!important;color:#171311!important;border-color:rgba(75,43,27,.22)!important;
+}
+html.dme-contact-page body .form-card :is(input,select,textarea)::placeholder{color:#8B7D72!important}
+html.dme-contact-page body .form-card :is(.req,.eyebrow,.note a){color:#9D351F!important}
+html.dme-contact-page body .form-card .success .tick{
+  background:linear-gradient(135deg,#F47721,#8F3518)!important;box-shadow:0 12px 32px rgba(143,53,24,.18)!important;
+}
+html.dme-contact-page body .form-card .success :is(h2,p){color:#39271F!important}
