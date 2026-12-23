@@ -70,3 +70,42 @@
  #dmevia-site-footer .dme-site-footer-column a{font-size:9px!important}
  #dmevia-site-footer .dme-site-footer-bottom p,#dmevia-site-footer .dme-site-footer-bottom span{font-size:9px!important}
 }
+
+
+/* Final authoritative footer lock: identical high-contrast landing-page footer on every page. */
+html body footer#dmevia-site-footer.dme-site-footer,
+html body #dmevia-site-footer.dme-site-footer{
+  display:block!important;position:relative!important;width:100%!important;
+  margin:64px 0 0!important;padding:58px 0 24px!important;
+  background:linear-gradient(128deg,#211713 0%,#30201b 58%,#481d20 100%)!important;
+  color:#FFF9F1!important;opacity:1!important;visibility:visible!important;
+  border:0!important;border-top:1px solid rgba(243,178,127,.38)!important;
+  text-align:left!important;
+}
+html body #dmevia-site-footer .dme-site-footer-brand p,
+html body #dmevia-site-footer .dme-site-footer-bottom p{
+  color:#E9DED4!important;-webkit-text-fill-color:#E9DED4!important;
+  opacity:1!important;visibility:visible!important;
+}
+html body #dmevia-site-footer .dme-site-footer-column h2{
+  color:#F3B27F!important;-webkit-text-fill-color:#F3B27F!important;
+  opacity:1!important;visibility:visible!important;
+}
+html body #dmevia-site-footer .dme-site-footer-column a{
+  color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+  opacity:1!important;visibility:visible!important;
+}
+html body #dmevia-site-footer .dme-site-footer-logo,
+html body #dmevia-site-footer .dme-site-footer-logo strong{
+  color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+}
+html body #dmevia-site-footer .dme-site-footer-logo b{
+  color:#F3B27F!important;-webkit-text-fill-color:#F3B27F!important;
+}
+html body #dmevia-site-footer .dme-site-footer-bottom span{
+  color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+}
+@media(max-width:760px){
+ html body #dmevia-site-footer.dme-site-footer{margin-top:42px!important;padding:42px 0 22px!important}
+ html body #dmevia-site-footer .dme-site-footer-inner{width:calc(100% - 40px)!important;grid-template-columns:1fr 1fr!important}
+}
