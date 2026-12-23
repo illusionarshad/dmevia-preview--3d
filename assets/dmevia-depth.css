@@ -1167,3 +1167,7 @@ body.dme-how-it-works main .final-cta .actions .btn.secondary:hover{
  .dme-unified-header .dme-nav-toggle{display:none!important}
  .dme-unified-header .dme-unified-links{display:flex!important;position:static!important;max-height:none!important;overflow:visible!important}
 }
+
+
+/* Single-navigation rule: suppress legacy and floating quick-navigation rails at every viewport width. */
+html body .glass-sidebar,html body .dme-glass-rail{display:none!important;visibility:hidden!important;pointer-events:none!important}
