@@ -1171,3 +1171,9 @@ body.dme-how-it-works main .final-cta .actions .btn.secondary:hover{
 
 /* Single-navigation rule: suppress legacy and floating quick-navigation rails at every viewport width. */
 html body .glass-sidebar,html body .dme-glass-rail{display:none!important;visibility:hidden!important;pointer-events:none!important}
+
+
+/* Hard-refresh stability: reserve the legacy header slot without painting legacy chrome. */
+body header:not(.hero):not(.dme-unified-header),body>nav{visibility:hidden!important;}
+body .dme-unified-header{visibility:visible!important;}
+.dme-depth:not(.dme-depth-in){opacity:1!important;filter:none!important;}

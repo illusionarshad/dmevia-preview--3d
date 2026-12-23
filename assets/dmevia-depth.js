@@ -35,7 +35,7 @@ const bar=document.createElement('div');bar.className='dme-scroll-progress';docu
 const rename=new Map([['Rule Radar','Compliance Suite'],['DME Suppliers','Supplier Directory'],['Explore Rule Radar','Explore Compliance Suite'],['Visit Rule Radar →','Explore Compliance Suite →']]);
 document.querySelectorAll('header a,nav a,.menu a,.glass-sidebar a,footer a').forEach(el=>{const t=(el.textContent||'').trim();if(rename.has(t))el.textContent=rename.get(t)});
 const topSections=[...document.querySelectorAll('main > .hero,main > section,main > article,body > .hero,body > section')].filter(el=>!el.closest('.dme-unified-header,.dme-unified-footer'));
-topSections.forEach((el,i)=>{el.classList.add('dme-depth');el.style.setProperty('--dme-side',i%2===0?'1':'-1');if(el.matches('.hero'))el.classList.add('dme-depth-hero')});
+topSections.forEach((el,i)=>{el.classList.add('dme-depth','dme-depth-in');el.style.setProperty('--dme-side',i%2===0?'1':'-1');if(el.matches('.hero'))el.classList.add('dme-depth-hero')});
 document.querySelectorAll('.card,.panel,.texas-panel,.contact-box,.trust article,.step,.form-card,.course,.lesson,.category-card,.search-panel,.results-section,.join-section,.price-card,.suite-feature').forEach(el=>el.classList.add('dme-card-3d'));
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('dme-depth-in')}),{threshold:.01,rootMargin:'12% 0px 12% 0px'});topSections.forEach(el=>observer.observe(el));
 document.querySelectorAll('.hero').forEach(el=>{if(!el.querySelector('.dme-floating-orb')){const orb=document.createElement('span');orb.className='dme-floating-orb';orb.setAttribute('aria-hidden','true');el.append(orb)}});
