@@ -17,10 +17,7 @@ if(existingHeader){existingHeader.replaceWith(chromeHeader)}else{const heroHeade
 document.querySelectorAll('body > nav, body > header nav').forEach(el=>el.remove());
 document.querySelectorAll('.glass-sidebar').forEach(el=>el.remove());
 document.querySelectorAll('.supplier-access').forEach(el=>el.remove());
-const rail=document.createElement('aside');rail.className='dme-glass-rail';rail.setAttribute('aria-label','Quick navigation');
-rail.innerHTML='<a href="dme-suppliers.html" '+(active==='home'?'aria-current="page"':'')+'><span>Home</span></a><a href="how-it-works.html" '+(active==='how'?'aria-current="page"':'')+'><span>How It Works</span></a><a href="rule-radar.html" '+(active==='suite'?'aria-current="page"':'')+'><span>Rule Radar</span></a><a href="dme-suppliers.html" '+(active==='suppliers'?'aria-current="page"':'')+'><span>DME Suppliers</span></a><a href="supplier-sign-in.html" '+(active==='supplier-login'?'aria-current="page"':'')+'><span>Supplier Sign In</span></a><a href="contact.html"><span>Contact Us</span></a>';
-document.body.append(rail);
-const current=document.querySelector('.dme-unified-links [data-key="'+active+'"]');if(current)current.setAttribute('aria-current','page');
+// The shared header is the sole navigation on desktop and mobile; no duplicate floating rail.
 const toggle=document.querySelector('.dme-nav-toggle'),links=document.querySelector('.dme-unified-links');
 toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));links.classList.toggle('is-open',open)});
 document.addEventListener('click',e=>{if(!chromeHeader.contains(e.target)){toggle.setAttribute('aria-expanded','false');links.classList.remove('is-open')}});
