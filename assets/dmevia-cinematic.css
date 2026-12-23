@@ -551,3 +551,97 @@ html body.dme-supplier-directory .results-section{
   padding-top:58px!important;
   padding-bottom:58px!important;
 }
+
+
+
+/* DMEvia cross-page brand alignment — controlled visual layer only.
+   Keep product workflows, forms, data and integrations unchanged. */
+:root{
+ --dme-ink:#171311;--dme-ink-soft:#51443D;--dme-muted:#75665C;
+ --dme-ivory:#F7F4EF;--dme-cream:#FFF9F1;--dme-sand:#F1E9DF;
+ --dme-orange:#B95019;--dme-orange-deep:#76270E;--dme-red:#A33A27;
+ --dme-burgundy:#5D171B;--dme-gold:#F2A541;--dme-coral:#E66B4B;
+}
+/* All non-city product surfaces use the same warm canvas and typography. */
+html.dme-light-theme:not(.dme-city-page) body,
+html.dme-suite-page body,html.dme-learning-page body,
+html.dme-contact-page body,html.dme-supplier-auth-page body,
+body.dme-supplier-directory,body.dme-how-it-works{
+ background-color:#F7F4EF!important;color:#171311!important;
+ font-family:"DM Sans","Plus Jakarta Sans",system-ui,sans-serif!important;
+}
+html.dme-light-theme:not(.dme-city-page) body :is(h1,h2,h3,h4),
+html.dme-suite-page body :is(h1,h2,h3,h4),
+html.dme-learning-page body :is(h1,h2,h3,h4),
+html.dme-contact-page body :is(h1,h2,h3,h4),
+html.dme-supplier-auth-page body :is(h1,h2,h3,h4),
+body.dme-supplier-directory :is(h1,h2,h3,h4),
+body.dme-how-it-works :is(h1,h2,h3,h4){
+ font-family:"Manrope",sans-serif!important;color:#171311!important;-webkit-text-fill-color:#171311!important;
+}
+html.dme-light-theme:not(.dme-city-page) body :is(p,.subtitle,.muted,.helper,.hint),
+html.dme-suite-page body :is(p,.subtitle,.muted,.helper,.hint),
+html.dme-learning-page body :is(p,.subtitle,.muted,.helper,.hint),
+html.dme-contact-page body :is(p,.subtitle,.muted,.helper,.hint),
+html.dme-supplier-auth-page body :is(p,.subtitle,.muted,.helper,.hint),
+body.dme-supplier-directory :is(p,.subtitle,.muted,.helper,.hint),
+body.dme-how-it-works :is(p,.subtitle,.muted,.helper,.hint){color:#51443D!important;-webkit-text-fill-color:#51443D!important}
+/* Replace legacy teal/blue/purple brand accents, while preserving semantic success/error states. */
+html.dme-light-theme:not(.dme-city-page) body :is(.eyebrow,.badge,.section-kicker),
+html.dme-suite-page body :is(.eyebrow,.badge,.section-kicker),
+html.dme-learning-page body :is(.eyebrow,.badge,.section-kicker),
+html.dme-contact-page body :is(.eyebrow,.badge,.section-kicker),
+html.dme-supplier-auth-page body :is(.eyebrow,.badge,.section-kicker),
+body.dme-supplier-directory :is(.eyebrow,.badge,.section-kicker),
+body.dme-how-it-works :is(.eyebrow,.badge,.section-kicker){color:#9D351F!important;-webkit-text-fill-color:#9D351F!important}
+html.dme-light-theme:not(.dme-city-page) body :is(.btn-primary,.button-primary,.primary-button,.action-btn,.join-btn,.request-btn,.request-cta),
+html.dme-suite-page body :is(.btn-primary,.button-primary,.primary-button,.action-btn),
+html.dme-learning-page body :is(.btn-primary,.button-primary,.primary-button,.action-btn),
+html.dme-contact-page body :is(.btn-primary,.button-primary,.primary-button,.action-btn),
+html.dme-supplier-auth-page body :is(.btn-primary,.button-primary,.primary-button,.action-btn),
+body.dme-supplier-directory :is(.btn-primary,.button-primary,.primary-button,.action-btn,.join-btn,.request-btn,.request-cta),
+body.dme-how-it-works :is(.btn-primary,.button-primary,.primary-button,.action-btn){
+ background:linear-gradient(115deg,#F47721,#B95019)!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;border-color:rgba(143,53,24,.22)!important;
+}
+/* Supplier Directory: replace legacy blue/teal canvas and cards without touching search behaviour. */
+body.dme-supplier-directory{background:#F7F4EF!important}
+body.dme-supplier-directory :is(.search-panel,.results-section,.supplier-card,.category,.category-card,.filter-panel,.directory-panel){
+ background:#FFF9F1!important;color:#171311!important;border-color:rgba(75,43,27,.16)!important;
+ box-shadow:0 14px 36px rgba(64,35,20,.07)!important;
+}
+body.dme-supplier-directory :is(.category,.category-card,.supplier-card) :is(h2,h3,h4,p,span,label){color:#39271F!important;-webkit-text-fill-color:#39271F!important}
+body.dme-supplier-directory :is(input,select,textarea){background:#FFFDF9!important;color:#171311!important;border:1px solid rgba(75,43,27,.24)!important}
+body.dme-supplier-directory .join-section{background:linear-gradient(118deg,#8F3518,#5D171B)!important}
+body.dme-supplier-directory .join-section :is(h2,h3,p){color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important}
+/* Supplier authentication: warm form shell; preserve Supabase form states and controls. */
+html.dme-supplier-auth-page body{background:radial-gradient(circle at 12% 8%,rgba(233,166,104,.13),transparent 30%),#F7F4EF!important;color:#171311!important}
+html.dme-supplier-auth-page body :is(.intro,.panel,.form-card,.form-panel,.status-card){background:#FFF9F1!important;color:#171311!important;border-color:rgba(75,43,27,.16)!important;box-shadow:0 14px 36px rgba(64,35,20,.07)!important}
+html.dme-supplier-auth-page body :is(input,select,textarea){background:#FFFDF9!important;color:#171311!important;border:1px solid rgba(75,43,27,.24)!important}
+html.dme-supplier-auth-page body :is(.brand,.brand b,.navlink){color:#39271F!important}
+html.dme-supplier-auth-page body .brand span{color:#B95019!important}
+/* Learning Hub: retain course/lesson structure and status colours, unify surfaces and controls. */
+html.dme-learning-page body{background:#F7F4EF!important}
+html.dme-learning-page body :is(.nav,.panel,.course,.lesson,.question,.admin-review,.admin-lesson,.admin-question,.admin-source,.certificate-box){background:#FFF9F1!important;color:#171311!important;border-color:rgba(75,43,27,.16)!important}
+html.dme-learning-page body :is(.nav-actions a,.nav-actions button,.brand,.brand b){color:#39271F!important;-webkit-text-fill-color:#39271F!important}
+html.dme-learning-page body .brand b{color:#B95019!important;-webkit-text-fill-color:#B95019!important}
+html.dme-learning-page body :is(.course:hover,.course.selected,.lesson-link:hover,.lesson-link.selected){background:#F7EDE3!important;border-color:#B95019!important}
+html.dme-learning-page body .lesson-link{background:#FFFDF9!important;color:#39271F!important;border-color:rgba(75,43,27,.18)!important}
+html.dme-learning-page body :is(button,.action-btn){background:linear-gradient(115deg,#F47721,#B95019)!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;border-color:rgba(143,53,24,.22)!important}
+html.dme-learning-page body :is(.lesson-view, .lesson-view *){color:#39271F}
+html.dme-learning-page body .lesson-view :is(h1,h2,h3){color:#171311!important}
+html.dme-learning-page body .lesson-view :is(p,li){color:#51443D!important}
+/* Rule Radar: standardise the base surfaces; retain differentiated status and alert colours. */
+html.dme-suite-page body{background:#F7F4EF!important}
+html.dme-suite-page body :is(.panel,.card,.plan-card,.pricing-card,.price-card,.feature-card,.suite-feature){background:#FFF9F1!important;color:#171311!important;border-color:rgba(75,43,27,.16)!important}
+html.dme-suite-page body :is(input,select,textarea){background:#FFFDF9!important;color:#171311!important;border-color:rgba(75,43,27,.24)!important}
+html.dme-suite-page body :is(.teal,.cyan,.purple,.blue){color:#B95019!important}
+/* How It Works and Contact: matching panels, fields and typography. */
+body.dme-how-it-works{background:#F7F4EF!important}
+body.dme-how-it-works main :is(.step,.step-card,.panel,.card){background:#FFF9F1!important;color:#171311!important;border-color:rgba(75,43,27,.16)!important}
+html.dme-contact-page body{background:#F7F4EF!important}
+html.dme-contact-page body :is(.form-card,.contact-card,.panel){background:#FFF9F1!important;color:#171311!important;border-color:rgba(75,43,27,.16)!important}
+html.dme-contact-page body :is(input,select,textarea){background:#FFFDF9!important;color:#171311!important;border-color:rgba(75,43,27,.24)!important}
+/* Homepage logo pin and responsive navigation correction. */
+.dh-logo svg{display:block!important;width:37px!important;height:42px!important;flex:0 0 37px!important}
+@media(max-width:1250px){.dh-nav{gap:14px!important}.dh-links{max-width:calc(100% - 190px);overflow-x:auto!important;scrollbar-width:thin;padding-bottom:7px;white-space:nowrap!important}.dh-links a{flex:0 0 auto!important}}
+@media(max-width:700px){.dh-links{max-width:100%!important;width:100%!important}}
