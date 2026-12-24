@@ -1,60 +1,42 @@
-/* DMEvia unified warm theme layer */
-:root{--dme-cream:#F7F4EF;--dme-paper:#FFF9F1;--dme-ink:#171311;--dme-body:#51443D;--dme-orange:#B95019;--dme-rust:#A33A27;--dme-burgundy:#5D171B;--dme-line:rgba(75,43,27,.17)}
-html,body{background:var(--dme-cream)!important;color:var(--dme-ink)!important}
-html body :is(.hero p,.hero-description,.lede,.subtitle,.muted,.helper,.hint){color:var(--dme-body)!important}
-html body :is(.eyebrow,.badge,.tag,.pill,.section-tag){border-color:rgba(163,58,39,.22)!important;color:#8F3518!important}
-html body :is(.panel,.card,.step,.step-card,.feature-card,.pricing-card,.plan-card,.price-card,.form-card,.form-panel,.course,.course-card,.lesson-card,.question,.contact-box,.trust article,.featured-card,.side-card,.search-panel,.category,.supplier-card,.admin-lesson,.admin-question,.admin-source){background:linear-gradient(145deg,#FFFDF9,#F1E9DF)!important;color:#171311!important;border:1px solid var(--dme-line)!important;box-shadow:0 14px 34px rgba(64,35,20,.08)!important}
-html body :is(.panel,.card,.step,.step-card,.feature-card,.pricing-card,.plan-card,.price-card,.form-card,.form-panel,.course,.course-card,.lesson-card,.question,.contact-box,.trust article,.featured-card,.side-card,.search-panel,.category,.supplier-card) :is(p,li,small,.muted,.description){color:#51443D!important}
-html body :is(.gradient,.gradient-text,.highlight,.accent-text){background:linear-gradient(105deg,#B95019,#A33A27 72%,#5D171B)!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
-html body :is(.button,.btn,.button-primary,.btn-primary,.primary-button,.search-btn,.nav-cta,.checkout-button){background:linear-gradient(120deg,#B95019,#8F3518)!important;border:1px solid #8F3518!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;box-shadow:0 8px 20px rgba(143,53,24,.14)!important}
-html body :is(.button-secondary,.btn-secondary,.btn-ghost,.secondary,.outline){background:#FFF9F1!important;border:1px solid rgba(123,42,24,.3)!important;color:#7B2A18!important;-webkit-text-fill-color:#7B2A18!important}
-html body :is(input,select,textarea){background:#FFFDF9!important;color:#171311!important;border-color:rgba(75,43,27,.25)!important}
-html body :is(input,select,textarea)::placeholder{color:#88776B!important}
-html body :is(input,select,textarea):focus{border-color:#B95019!important;box-shadow:0 0 0 3px rgba(185,80,25,.12)!important;outline:0}
-html body :is(label,.field label,.form-label){color:#39271F!important}
-html body :is(.status.error,.notice.error,.message.error,.field-error){background:#FCEBE6!important;color:#8F241B!important;border-color:#E8B8AE!important}
-html body :is(.status.success,.notice.success,.message.success){background:#F4EDE3!important;color:#5D171B!important;border-color:rgba(143,53,24,.24)!important}
-html body :is(.nav,.navlink,.nav-links a,.menu a){color:#39271F!important}
-html body :is(.course.selected,.lesson-link.selected,.category.active){background:#F7EDE3!important;border-color:#B95019!important}
-html body .lesson-link{background:#FFF9F1!important;color:#39271F!important;border-color:var(--dme-line)!important}
-html body .lesson-view{background:#FFFDF9!important;color:#39271F!important}
-html body .lesson-view :is(h1,h2,h3,h4){color:#171311!important}
-html body .lesson-view :is(p,li,blockquote){color:#51443D!important}
-html body .lesson-view a{color:#8F3518!important}
-html body .result-good{background:#EDF4E9!important;color:#355C38!important}
-html body .result-bad{background:#FCEBE6!important;color:#8F241B!important}
-html body.dme-how-it-works .hero{background:radial-gradient(ellipse at 50% 0,rgba(185,80,25,.11),transparent 68%)!important}
-html body.dme-how-it-works .hero .gradient{color:#A33A27!important;-webkit-text-fill-color:#A33A27!important;background:none!important}
-html body.dme-how-it-works .step-number{background:rgba(185,80,25,.1)!important;border-color:rgba(185,80,25,.24)!important;color:#8F3518!important}
-html body.dme-how-it-works .note{background:#F7EDE3!important;border-color:rgba(143,53,24,.22)!important}
-html body.dme-supplier-directory .hero{background:radial-gradient(ellipse at 50% 0,rgba(185,80,25,.12),transparent 70%)!important}
-html body.dme-supplier-directory .search-panel{background:#FFFDF9!important;color:#171311!important;border:1px solid var(--dme-line)!important}
-html body.dme-supplier-directory .field :is(input,select){background:#FFF9F1!important;color:#171311!important}
-html body.dme-supplier-directory .categories{color:#171311!important}
-html body.dme-supplier-directory .category{background:#FFFDF9!important;color:#171311!important}
-html body.dme-supplier-directory .category :is(strong,small){color:#39271F!important}
-html body.dme-supplier-directory .category .icon{background:#F7EDE3!important;color:#A33A27!important}
-html body.dme-supplier-directory .results-section{background:#F1E9DF!important;color:#171311!important}
-html body.dme-supplier-directory .supplier-card{background:#FFFDF9!important;color:#171311!important;border-color:var(--dme-line)!important}
-html body.dme-supplier-directory .supplier-card :is(p,small,.muted){color:#51443D!important}
-html body.dme-supplier-directory .search-btn{background:linear-gradient(120deg,#B95019,#8F3518)!important;color:#FFF9F1!important}
-html.dme-contact-page body .hero{background:radial-gradient(ellipse at 50% 0,rgba(185,80,25,.12),transparent 70%)!important}
-html.dme-contact-page body .contact-box{background:linear-gradient(145deg,#FFFDF9,#F1E9DF)!important;border-color:var(--dme-line)!important}
-html.dme-contact-page body .contact-box :is(h2,p){color:#39271F!important}
-html.dme-learning-page body .background,html.dme-suite-page body .background{background:radial-gradient(ellipse at 12% 8%,rgba(185,80,25,.12),transparent 38%),linear-gradient(135deg,#F7F4EF,#F1E9DF)!important}
-html.dme-learning-page body .course :is(h2,h3,strong),html.dme-learning-page body .lesson-view :is(h1,h2,h3){color:#171311!important}
-html.dme-learning-page body .course small,html.dme-learning-page body .muted{color:#75665C!important}
-html.dme-learning-page body .admin-tag,html.dme-learning-page body .admin-pill,html.dme-suite-page body .plan-label{background:#F7EDE3!important;color:#8F3518!important;border-color:rgba(143,53,24,.25)!important}
-html.dme-suite-page body :is(.category-card,.step-card,.featured-card,.side-card,.price-card){background:linear-gradient(145deg,#FFFDF9,#F1E9DF)!important;color:#171311!important;border-color:var(--dme-line)!important}
-html.dme-suite-page body :is(.category-card,.step-card,.featured-card,.side-card,.price-card) :is(h3,p,li){color:#39271F!important}
-html.dme-suite-page body :is(.category-icon,.step-number){color:#A33A27!important;background:#F7EDE3!important}
-html.dme-suite-page body .price-card.featured{border-color:#B95019!important;box-shadow:0 18px 42px rgba(185,80,25,.13)!important}
-html.dme-supplier-auth-page body .intro,html.dme-supplier-auth-page body .panel,html.dme-account-page body .intro,html.dme-account-page body .form-panel{background:linear-gradient(145deg,#FFFDF9,#F1E9DF)!important;color:#171311!important;border-color:var(--dme-line)!important}
-html.dme-supplier-auth-page body .intro :is(h1,h2,p,.feature,.free-note),html.dme-account-page body .intro :is(h1,h2,p){color:#39271F!important}
-html.dme-supplier-auth-page body .tabs .tab.active,html.dme-account-page body .tabs .tab.active{background:linear-gradient(120deg,#B95019,#8F3518)!important;color:#FFF9F1!important}
-html.dme-supplier-auth-page body .tick,html.dme-account-page body .tick{background:#F7EDE3!important;color:#8F3518!important}
-html body .wrap .grid>.card{background:linear-gradient(145deg,#FFFDF9,#F1E9DF)!important;border-color:var(--dme-line)!important}
-html body .wrap .grid>.card :is(h2,p){color:#39271F!important}
-html body .wrap .grid>.card .metric{color:#8F3518!important}
-@media(max-width:760px){html body.dme-supplier-directory .search-grid{grid-template-columns:1fr!important}html body.dme-supplier-directory .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}html body.dme-supplier-directory .supplier-grid{grid-template-columns:1fr!important}html.dme-contact-page body .products{grid-template-columns:1fr!important}}
-@media(prefers-reduced-motion:reduce){html body *{scroll-behavior:auto!important;transition:none!important}}
+/* DMEvia unified warm design layer — loaded last on every primary page. */
+:root{--dme-ivory:#F7F4EF;--dme-paper:#FFFCF7;--dme-ink:#211A17;--dme-muted:#75675E;--dme-orange:#B95019;--dme-burgundy:#5D171B;--dme-line:rgba(70,43,29,.14);--dme-shadow:0 18px 54px rgba(53,32,21,.09)}
+html.dme-light-theme{color-scheme:light;background:var(--dme-ivory)}
+html.dme-light-theme body{background-color:var(--dme-ivory)!important;color:var(--dme-ink)!important;font-family:"DM Sans",system-ui,sans-serif!important}
+html.dme-light-theme body :is(h1,h2,h3,h4){font-family:"Manrope","DM Sans",sans-serif!important;color:var(--dme-ink)}
+html.dme-light-theme body :is(p,li,label,small,.muted,.subtitle,.description,.helper,.hint){color:var(--dme-muted)}
+html.dme-light-theme body a{accent-color:var(--dme-orange)}
+html.dme-light-theme body a:not(.dme-unified-header a):not(.dme-site-footer a):not(.btn):not(.button):not(.dh-button):not(.dme-nav-cta):not(.nav-cta){color:var(--dme-orange)}
+html.dme-light-theme body :is(input,select,textarea){color:var(--dme-ink)!important;background:#FFFEFC!important;border:1px solid rgba(87,57,39,.22)!important;border-radius:12px!important}
+html.dme-light-theme body :is(input,select,textarea)::placeholder{color:#94867C!important;opacity:1}
+html.dme-light-theme body :is(input,select,textarea):focus{outline:0!important;border-color:var(--dme-orange)!important;box-shadow:0 0 0 3px rgba(185,80,25,.13)!important}
+html.dme-light-theme body :is(.btn.primary,.button-primary,.button.button-primary,.action-btn,.search-btn,.nav-cta){background:linear-gradient(120deg,#B95019,#8F3518)!important;color:#FFF9F1!important;border-color:transparent!important;box-shadow:0 9px 22px rgba(143,53,24,.16)}
+html.dme-light-theme body :is(.btn.secondary,.button-secondary){background:#FFF9F1!important;color:#7B321C!important;border:1px solid rgba(143,53,24,.25)!important}
+html.dme-light-theme body :is(.card,.panel,.step,.step-card,.category-card,.course,.lesson,.search-panel,.policy-card,.featured-card,.account-layout,.form-card,.contact-card,.benefit,.feature-card){background:var(--dme-paper)!important;color:var(--dme-ink)!important;border-color:var(--dme-line)!important;box-shadow:var(--dme-shadow)}
+html.dme-light-theme body :is(.card,.panel,.step,.step-card,.category-card,.course,.lesson,.policy-card,.featured-card) :is(h2,h3,h4,strong,b){color:var(--dme-ink)!important}
+html.dme-light-theme body :is(.card,.panel,.step,.step-card,.category-card,.course,.lesson,.policy-card,.featured-card) :is(p,li,small,label){color:var(--dme-muted)!important}
+html.dme-light-theme body :is(.eyebrow,.badge,.section-kicker,.preview-label){color:var(--dme-orange)!important}
+html.dme-light-theme body :is(.gradient,.text-gradient){background:none!important;color:var(--dme-orange)!important;-webkit-text-fill-color:var(--dme-orange)!important}
+html.dme-light-theme body :is(.pill,.status,.admin-pill){background:#F8E9DE!important;color:#79351D!important;border-color:rgba(185,80,25,.2)!important}
+html.dme-light-theme body>header:not(.hero):not(.dh-nav),html.dme-light-theme body>nav,html.dme-light-theme body>.nav{visibility:hidden!important}
+html.dme-light-theme body>.dme-unified-header{visibility:visible!important}
+html.dme-light-theme body .dme-unified-header{position:sticky!important;top:0!important;z-index:10000!important;visibility:visible!important;min-height:78px!important;background:rgba(255,252,247,.97)!important;border-bottom:1px solid rgba(75,43,27,.13)!important;box-shadow:0 8px 28px rgba(53,32,21,.055)!important;backdrop-filter:blur(18px)!important}
+html.dme-light-theme body .dme-unified-nav-inner{max-width:1240px!important;width:min(94%,1240px)!important;min-height:78px!important}
+html.dme-light-theme body .dme-unified-header :is(a,span){color:#39271F!important;-webkit-text-fill-color:#39271F!important}
+html.dme-light-theme body .dme-unified-header .dme-brand-via{color:#9D351F!important;-webkit-text-fill-color:#9D351F!important}
+html.dme-light-theme body .dme-unified-header .dme-nav-cta{background:linear-gradient(120deg,#B95019,#8F3518)!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;border-radius:999px!important}
+html.dme-light-theme body .dme-nav-toggle{border:1px solid rgba(80,48,30,.18)!important;background:#FFF9F1!important}
+html.dme-light-theme body .dme-nav-toggle i{background:#39271F!important}
+html.dme-light-theme body .dme-site-footer{margin-top:56px!important;background:linear-gradient(135deg,#211613 0%,#3B211B 55%,#5D171B 100%)!important;color:#FFF9F1!important;border-top:1px solid rgba(243,178,127,.2)!important}
+html.dme-light-theme body .dme-site-footer :is(p,span,a,strong,b){color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important}
+html.dme-light-theme body .dme-site-footer .dme-site-footer-column h2,html.dme-light-theme body .dme-site-footer .dme-site-footer-logo b{color:#F3B27F!important;-webkit-text-fill-color:#F3B27F!important}
+html.dme-light-theme body .dme-site-footer a:hover{color:#F3B27F!important;-webkit-text-fill-color:#F3B27F!important}
+html.dme-light-theme body .dme-site-footer-bottom{border-top:1px solid rgba(255,249,241,.16)!important}
+html.dme-light-theme body :is(.course.selected,.course:hover,.lesson-link.selected,.lesson-link:hover){border-color:rgba(185,80,25,.55)!important;background:#FBF0E7!important}
+html.dme-light-theme body .lesson-view :is(p,li){color:#51443D!important}
+html.dme-light-theme body .lesson-view :is(pre,code){background:#F1EAE2!important;color:#39271F!important}
+html.dme-light-theme body .lesson-view blockquote{border-left-color:var(--dme-orange)!important;color:var(--dme-muted)!important}
+html.dme-light-theme body :is(.hero,.page-hero,.intro,.join-section,.action-banner,.final-cta){background-color:#F7F4EF!important;color:var(--dme-ink)!important}
+html.dme-light-theme body :is(.hero,.page-hero,.intro,.join-section,.action-banner,.final-cta) :is(h1,h2,h3,p,li){color:var(--dme-ink)!important}
+html.dme-light-theme body :is(.hero,.page-hero,.intro,.join-section,.action-banner,.final-cta) p{color:#65564D!important}
+@media(max-width:820px){html.dme-light-theme body .dme-unified-header,html.dme-light-theme body .dme-unified-nav-inner{min-height:68px!important}html.dme-light-theme body :is(.card,.panel,.step,.step-card,.category-card,.course,.lesson,.policy-card){border-radius:17px!important}}
+@media(prefers-reduced-motion:reduce){html.dme-light-theme body *,html.dme-light-theme body *:before,html.dme-light-theme body *:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
