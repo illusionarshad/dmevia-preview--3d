@@ -1,0 +1,27 @@
+/* DMEvia one-time cinematic brand introduction — homepage only */
+.dme-intro{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;overflow:hidden;padding:24px;background:radial-gradient(ellipse at 50% 44%,#35100d 0%,#180908 50%,#090605 100%);color:#fff8ef;opacity:1;visibility:visible;transition:opacity .55s ease,visibility .55s ease}
+.dme-intro:before{content:"";position:absolute;inset:-25%;background:radial-gradient(circle at 50% 50%,rgba(232,106,44,.19),transparent 27%),radial-gradient(circle at 50% 65%,rgba(242,165,65,.12),transparent 42%);animation:dmeIntroAtmos 3.2s ease both;pointer-events:none}
+.dme-intro.is-leaving{opacity:0;visibility:hidden}
+.dme-intro-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;width:min(92vw,760px)}
+.dme-intro-mark{width:clamp(150px,22vw,230px);height:auto;overflow:visible;filter:drop-shadow(0 0 24px rgba(242,145,39,.28));animation:dmeMarkRise .8s cubic-bezier(.2,.75,.2,1) both}
+.dme-intro-pin{transform-origin:120px 120px;animation:dmePinForm .85s cubic-bezier(.18,.75,.2,1) both}
+.dme-intro-orbit{fill:none;stroke:#ffc34d;stroke-width:8;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;filter:drop-shadow(0 0 8px #ff9c28);animation:dmeOrbitDraw .9s .35s ease-out forwards}
+.dme-intro-base{fill:none;stroke:#f5a72f;stroke-width:4;stroke-dasharray:240;stroke-dashoffset:240;animation:dmeBaseDraw .55s .55s ease-out forwards}
+.dme-intro-wordmark{display:flex;align-items:baseline;gap:0;margin-top:8px;font:800 clamp(44px,8vw,76px)/1 Manrope,"DM Sans",Arial,sans-serif;letter-spacing:-.075em;color:#fff8ef;opacity:0;transform:translateY(14px);animation:dmeWordReveal .65s .75s cubic-bezier(.2,.7,.2,1) forwards}
+.dme-intro-wordmark b{color:#ef6a25;font-weight:800}
+.dme-intro-divider{width:0;height:1px;margin:22px auto 15px;background:linear-gradient(90deg,transparent,#e7a04b,transparent);animation:dmeDivider .5s 1.15s ease-out forwards}
+.dme-intro-title{margin:0;color:#fff8ef;font:650 clamp(15px,2.5vw,21px)/1.35 Manrope,"DM Sans",Arial,sans-serif;letter-spacing:.015em;opacity:0;animation:dmeTextReveal .55s 1.25s ease forwards}
+.dme-intro-subtitle{margin:10px 0 0;color:#e7c9aa;font:600 clamp(9px,1.5vw,11px)/1.5 "DM Sans",Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase;opacity:0;animation:dmeTextReveal .5s 1.42s ease forwards}
+.dme-intro-skip{position:absolute;z-index:2;right:clamp(18px,4vw,42px);top:clamp(18px,4vw,34px);padding:10px 16px;border:1px solid rgba(255,239,220,.35);border-radius:999px;background:rgba(255,255,255,.07);color:#fff8ef;font:600 12px "DM Sans",Arial,sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+.dme-intro-skip:hover{background:rgba(255,255,255,.15);border-color:rgba(255,239,220,.7)}
+html.dme-intro-seen .dme-intro{display:none}
+@keyframes dmeIntroAtmos{0%{opacity:0;transform:scale(.82)}45%{opacity:1}100%{opacity:.8;transform:scale(1.08)}}
+@keyframes dmeMarkRise{0%{opacity:0;transform:translateY(30px) scale(.82)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes dmePinForm{0%{opacity:0;transform:scale(.72) rotate(-12deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes dmeOrbitDraw{to{stroke-dashoffset:0}}
+@keyframes dmeBaseDraw{to{stroke-dashoffset:0}}
+@keyframes dmeWordReveal{to{opacity:1;transform:translateY(0)}}
+@keyframes dmeDivider{to{width:min(320px,68vw)}}
+@keyframes dmeTextReveal{to{opacity:1}}
+@media(max-width:560px){.dme-intro-mark{width:clamp(145px,43vw,190px)}.dme-intro-wordmark{margin-top:12px}.dme-intro-subtitle{letter-spacing:.12em;max-width:90vw}}
+@media(prefers-reduced-motion:reduce){.dme-intro,.dme-intro:before,.dme-intro-mark,.dme-intro-pin,.dme-intro-orbit,.dme-intro-base,.dme-intro-wordmark,.dme-intro-divider,.dme-intro-title,.dme-intro-subtitle{animation:none!important;transition:none!important}.dme-intro{display:none!important}}

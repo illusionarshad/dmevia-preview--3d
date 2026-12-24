@@ -501,8 +501,25 @@ body.dmevia-home{margin:0;background:#fff8f0!important;color:var(--home-ink)!imp
 @media(max-width:390px){.dh-copy h1{font-size:35px}.dh-product{padding:10px 4px}.dh-screen{padding:12px}.dh-product small{display:none}.dh-benefit-grid{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){.dh-device{transform:none}}
 </style>
+<script>(function(){try{var k='dmevia_intro_seen_v1';if(localStorage.getItem(k)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('dme-intro-seen');}else{localStorage.setItem(k,'1');}}catch(e){document.documentElement.classList.add('dme-intro-seen');}})();</script>
+<link rel="stylesheet" href="assets/dmevia-intro.css?v=1.0">
 </head>
 <body class="dmevia-home">
+<div class="dme-intro" role="dialog" aria-label="DMEvia brand introduction" aria-modal="true">
+<button class="dme-intro-skip" type="button" data-dme-intro-skip>Skip intro</button>
+<div class="dme-intro-inner">
+<svg class="dme-intro-mark" viewBox="0 0 240 240" role="img" aria-label="DMEvia medical location emblem">
+<defs><linearGradient id="dmeIntroPin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb33f"/><stop offset=".48" stop-color="#d94b20"/><stop offset="1" stop-color="#75191d"/></linearGradient><linearGradient id="dmeIntroOrbit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffdf76"/><stop offset=".5" stop-color="#f08b20"/><stop offset="1" stop-color="#bd3d1b"/></linearGradient></defs>
+<g class="dme-intro-pin"><path d="M120 18C73 18 42 51 42 96c0 48 78 112 78 112s78-64 78-112c0-45-31-78-78-78Z" fill="url(#dmeIntroPin)" stroke="#ffb24b" stroke-width="2"/><path d="M110 57h20v28h28v20h-28v28h-20v-28H82V85h28Z" fill="#fff8ef"/></g>
+<path class="dme-intro-orbit" d="M22 142C48 180 143 175 204 119c20-18 19-39-3-44-21-5-47 7-60 15"/>
+<ellipse class="dme-intro-base" cx="120" cy="220" rx="61" ry="10"/>
+</svg>
+<div class="dme-intro-wordmark"><span>DME</span><b>via</b></div>
+<div class="dme-intro-divider"></div>
+<p class="dme-intro-title">The DME Compliance &amp; Access Platform</p>
+<p class="dme-intro-subtitle">Find Suppliers&nbsp; · &nbsp;Stay Compliant&nbsp; · &nbsp;Recover Revenue</p>
+</div></div>
+
 <header class="dh-nav">
 <a class="dh-logo" href="index.html" aria-label="DMEvia home"><svg viewBox="0 0 48 54" aria-hidden="true"><defs><linearGradient id="dmeviaHomePin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F3B64A"/><stop offset=".52" stop-color="#D66A28"/><stop offset="1" stop-color="#9D351F"/></linearGradient></defs><path d="M24 2.5C12 2.5 3.5 11.2 3.5 23c0 13.4 20.5 28.6 20.5 28.6S44.5 36.4 44.5 23C44.5 11.2 36 2.5 24 2.5Z" fill="url(#dmeviaHomePin)" stroke="#8F321B" stroke-width="1.2"/><path d="M20.2 12.5h7.6v7.6h7.6v7.6h-7.6v7.6h-7.6v-7.6h-7.6v-7.6h7.6z" fill="#FFF8EF"/></svg><span>DME<b>via</b></span></a>
 <nav class="dh-links" aria-label="Main navigation">
@@ -527,4 +544,5 @@ body.dmevia-home{margin:0;background:#fff8f0!important;color:var(--home-ink)!imp
 </main>
 <footer id="dmevia-site-footer" class="dme-site-footer"></footer>
 <script src="assets/dmevia-footer.js?v=1.4" defer></script>
+<script src="assets/dmevia-intro.js?v=1.0" defer></script>
 </body>
