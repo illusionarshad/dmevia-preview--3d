@@ -168,13 +168,13 @@ html.dme-light-theme body .categories .category.active{
   border-color:#B95019!important;
   box-shadow:0 18px 34px rgba(143,53,24,.13)!important;
 }
-html.dme-light-theme body.dme-how-it-works main .note{
+html.dme-light-theme body main .note{
   background:#FFF9F1!important;
   border:1px solid rgba(185,80,25,.18)!important;
   color:#51443D!important;
   box-shadow:0 12px 30px rgba(64,35,20,.06)!important;
 }
-html.dme-light-theme body.dme-how-it-works main .note :is(strong,p){
+html.dme-light-theme body main .note :is(strong,p){
   color:#51443D!important;-webkit-text-fill-color:#51443D!important;
 }
-html.dme-light-theme body.dme-how-it-works main .note strong{color:#9D351F!important;-webkit-text-fill-color:#9D351F!important}
+html.dme-light-theme body main .note strong{color:#9D351F!important;-webkit-text-fill-color:#9D351F!important}
