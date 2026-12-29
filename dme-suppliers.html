@@ -210,31 +210,52 @@ async function searchSuppliers(zip,category){
   const cmsRows=groupRows.filter(row=>value(row,"practicezip9code").replace(/\D/g,"").startsWith(zip));
   const cmsMatches=cmsRows.filter(row=>categoryMatches(row,category));
   let submittedMatches=[];
+  let dmeviaListingsAvailable=true;
   try{
-   const {data:submitted,error:submittedError}=await supplierDirectoryClient.from("supplier_locations").select("id,cms_provider_id,record_source,supplier_location_name,approved_overrides").eq("listing_status","approved").filter("approved_overrides->>postal_code","like",zip+"%");
-   if(submittedError)throw submittedError;
-   const approvedLocations=submitted||[];
-   const cmsOverrides=new Map(approvedLocations.filter(x=>x.record_source==="cms"&&x.cms_provider_id!==null).map(x=>[String(x.cms_provider_id),x.approved_overrides||{}]));
+   // CMS overrides are fetched across ZIP codes so an approved address/ZIP
+   // correction can move a CMS listing into the ZIP being searched.
+   const [cmsOverrideResult,submittedResult]=await Promise.all([
+    supplierDirectoryClient.from("supplier_locations").select("id,cms_provider_id,record_source,supplier_location_name,approved_overrides").eq("listing_status","approved").eq("record_source","cms"),
+    supplierDirectoryClient.from("supplier_locations").select("id,cms_provider_id,record_source,supplier_location_name,approved_overrides").eq("listing_status","approved").eq("record_source","supplier_submitted").filter("approved_overrides->>postal_code","like",zip+"%")
+   ]);
+   if(cmsOverrideResult.error)throw cmsOverrideResult.error;
+   if(submittedResult.error)throw submittedResult.error;
+   const cmsOverrideRows=cmsOverrideResult.data||[];
+   const submittedRows=submittedResult.data||[];
+   const cmsOverrides=new Map(cmsOverrideRows.filter(x=>x.cms_provider_id!==null).map(x=>[String(x.cms_provider_id),x.approved_overrides||{}]));
    const dmeviaCmsRows=cmsRows.map(row=>{
     const providerId=value(row,"provider_id"),o=cmsOverrides.get(providerId);
     if(!o)return row;
     return {...row,businessname:o.location_name||row.businessname,practiceaddress1:o.address_line1||row.practiceaddress1,practiceaddress2:o.address_line2||row.practiceaddress2,practicecity:o.city||row.practicecity,practicestate:o.state||row.practicestate,practicezip9code:o.postal_code||row.practicezip9code,telephonenumber:o.phone||row.telephonenumber,supplieslist:Array.isArray(o.equipment_categories)?o.equipment_categories.join("|"):row.supplieslist,dmevia_reviewed_update:true};
    });
-   const submittedCmsMatches=dmeviaCmsRows.filter(row=>categoryMatches(row,category));
-   submittedMatches=approvedLocations.filter(row=>row.record_source==="supplier_submitted").map(row=>{
+   // Include CMS records whose approved override moved them into this ZIP,
+   // even when their original CMS address belongs to a different ZIP group.
+   const currentProviderIds=new Set(cmsRows.map(row=>value(row,"provider_id")).filter(Boolean));
+   const movedCmsRows=cmsOverrideRows.filter(x=>{
+    const o=x.approved_overrides||{};
+    const normalizedZip=String(o.postal_code||"").replace(/\D/g,"");
+    return x.cms_provider_id!==null&&!currentProviderIds.has(String(x.cms_provider_id))&&normalizedZip.startsWith(zip);
+   }).map(x=>{
+    const o=x.approved_overrides||{};
+    return {provider_id:String(x.cms_provider_id),businessname:o.location_name||x.supplier_location_name||"DME Supplier",practiceaddress1:o.address_line1||"",practiceaddress2:o.address_line2||"",practicecity:o.city||"",practicestate:o.state||"",practicezip9code:o.postal_code||"",telephonenumber:o.phone||"",supplieslist:Array.isArray(o.equipment_categories)?o.equipment_categories.join("|"):"",acceptsassignement:"",dmevia_reviewed_update:true};
+   });
+   cmsMatches.splice(0,cmsMatches.length,...[...dmeviaCmsRows,...movedCmsRows].filter(row=>value(row,"practicezip9code").replace(/\D/g,"").startsWith(zip)&&categoryMatches(row,category)));
+   submittedMatches=submittedRows.map(row=>{
     const o=row.approved_overrides||{};
     return {businessname:row.supplier_location_name||o.location_name,practiceaddress1:o.address_line1,practiceaddress2:o.address_line2,practicecity:o.city,practicestate:o.state,practicezip9code:o.postal_code,telephonenumber:o.phone,supplieslist:Array.isArray(o.equipment_categories)?o.equipment_categories.join("|"):"",acceptsassignement:"",dmevia_source:"supplier_submitted"};
    }).filter(row=>categoryMatches(row,category));
-   cmsMatches.splice(0,cmsMatches.length,...submittedCmsMatches);
-  }catch(submittedError){console.warn("Could not load approved DMEvia supplier-submitted listings:",submittedError)}
+  }catch(submittedError){
+   dmeviaListingsAvailable=false;
+   console.warn("Could not load approved DMEvia supplier listings; showing CMS source records only:",submittedError);
+  }
   const matches=[...cmsMatches,...submittedMatches];
   renderResults(matches);
   countElement.textContent=matches.length+" results";
   subtitleElement.textContent=(categoryNames[category]||"All equipment")+" near "+zip;
   statusElement.className="status";
-  statusElement.textContent=matches.length
+  statusElement.textContent=(matches.length
    ?`Found ${cmsMatches.length} CMS supplier record(s) and ${submittedMatches.length} approved supplier-submitted DMEvia location(s) for ZIP code ${zip}. Verify current services, stock and insurance directly with each supplier.`
-   :`No matching supplier records were found for ZIP code ${zip}. Try another ZIP code or equipment category.`;
+   :`No matching supplier records were found for ZIP code ${zip}. Try another ZIP code or equipment category.`)+(dmeviaListingsAvailable?"":" DMEvia-approved listing updates could not be loaded, so some corrected or supplier-submitted listings may be missing from these results.");
  }catch(error){
   console.error("DMEvia local supplier search error:",error);
   resultsElement.innerHTML='<div class="empty"><strong>Supplier data could not be loaded.</strong><p>Please refresh the page and try again. If the problem continues, contact DMEvia.</p></div>';
