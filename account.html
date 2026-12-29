@@ -833,6 +833,9 @@ form.addEventListener("submit", async function(event) {
         if (currentMode === "signup") {
 
             const name = fullName.value.trim();
+            // Preserve only the approved internal Learning Hub return route.
+            const requestedNext = new URLSearchParams(window.location.search).get("next");
+            const returnToLearningHub = requestedNext === "learning-hub.html";
 
             if (!name) {
                 throw new Error("Please enter your full name.");
@@ -855,7 +858,8 @@ form.addEventListener("submit", async function(event) {
 
                         emailRedirectTo:
                             window.location.origin +
-                            "/account.html?mode=login"
+                            "/account.html?mode=login" +
+                            (returnToLearningHub ? "&next=learning-hub.html" : "")
                     }
 
                 });
@@ -870,7 +874,7 @@ form.addEventListener("submit", async function(event) {
                 );
 
                 window.setTimeout(() => {
-                    window.location.assign("dashboard.html");
+                    window.location.assign(returnToLearningHub ? "learning-hub.html" : "dashboard.html");
                 }, 700);
 
             } else {
