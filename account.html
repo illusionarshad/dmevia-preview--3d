@@ -416,24 +416,7 @@ html.dme-account-page body .account-layout>.intro :is(p,.benefit){color:#51443D!
 html.dme-account-page body .account-layout>.intro .check{background:rgba(185,80,25,.12)!important;color:#8F3518!important;-webkit-text-fill-color:#8F3518!important}
 @media(max-width:760px){html.dme-account-page body .dme-account-learning-video:not([hidden]){min-height:220px!important;padding:34px 18px!important;border-radius:0 0 22px 22px!important}}
 </style>
-<script>
-(function(){
- function applyLearningReturn(){
-  const params=new URLSearchParams(location.search);
-  const next=(params.get("next")||"").toLowerCase();
-  if(next!=="learning-hub.html"&&!next.endsWith("/learning-hub.html"))return;
-  const hero=document.getElementById("learningReturnVideo");
-  if(hero){hero.hidden=false;document.body.classList.add("learning-return");const v=hero.querySelector("video");if(v){v.muted=true;v.play().catch(()=>{});}}
-  
-  const h=document.querySelector(".account-layout>.intro h1");
-  if(h){h.innerHTML='Continue your <span class="gradient">DMEvia Learning Hub</span> journey.';}
-  const p=document.querySelector(".account-layout>.intro p");
-  if(p){p.textContent="Sign in or create your DMEvia account to access structured DMEPOS education, lessons, and knowledge checks.";p.removeAttribute("style");}
-  const title=document.getElementById("formTitle");if(title)title.textContent="Welcome to the Learning Hub";
- }
- if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",applyLearningReturn,{once:true});else applyLearningReturn();
-})();
-</script>
+
 
 <style id="dme-account-final-layout">
 /* Account access should feel like the same warm DMEvia site, not a separate dark portal. */
