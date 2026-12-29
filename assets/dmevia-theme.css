@@ -105,3 +105,44 @@ body.dmevia-home .dh-copy h1 em{color:#FF8A3D!important;-webkit-text-fill-color:
  html.dme-light-theme body:not(.dmevia-home) :is(header,header.site,nav,.nav){background:#FFFAF4!important}
  html.dme-light-theme body:not(.dmevia-home) :is(.hero,.page-hero,.intro){padding-top:42px!important;padding-bottom:38px!important}
 }
+
+
+/* Video-hero correction: retain footage but remove the mint/teal cast with a warm cream veil. */
+html.dme-light-theme body:not(.dmevia-home) .dme-video-hero>.dme-video-shade{
+ background:linear-gradient(90deg,rgba(255,249,241,.88),rgba(247,244,239,.76) 58%,rgba(247,244,239,.62)),linear-gradient(0deg,rgba(247,244,239,.66),rgba(247,244,239,.12) 62%)!important;
+}
+html.dme-light-theme body:not(.dmevia-home) .dme-video-hero .dme-video-kicker{
+ color:#A64219!important;-webkit-text-fill-color:#A64219!important;
+}
+html.dme-light-theme body:not(.dmevia-home) .dme-video-hero :is(h1,h2,.dme-account-learning-title){
+ color:#211A17!important;-webkit-text-fill-color:#211A17!important;
+}
+html.dme-light-theme body:not(.dmevia-home) .dme-video-hero :is(p,.hero-description){
+ color:#51443D!important;-webkit-text-fill-color:#51443D!important;
+}
+
+/* Supplier directory conversion band was still using its original teal background. */
+html.dme-light-theme body:not(.dmevia-home) .join-section{
+ background:radial-gradient(ellipse at 80% 10%,rgba(242,165,65,.16),transparent 40%),linear-gradient(125deg,#28150F,#5D2719 62%,#762F1A)!important;
+ border:1px solid rgba(255,249,241,.14)!important;color:#FFF9F1!important;
+}
+html.dme-light-theme body:not(.dmevia-home) .join-section :is(h1,h2,h3,p,span,strong){
+ color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+}
+html.dme-light-theme body:not(.dmevia-home) .join-section .join-btn{
+ background:linear-gradient(120deg,#E86A2C,#B95019)!important;color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;
+}
+
+/* Learning Hub return-to-login banner: the video was washed out and its copy lacked contrast. */
+html.dme-light-theme.dme-account-page body section.dme-account-learning-video{
+ background:linear-gradient(125deg,#28150F,#5D2719 62%,#762F1A)!important;
+}
+html.dme-light-theme.dme-account-page body section.dme-account-learning-video .dme-video-shade{
+ background:linear-gradient(90deg,rgba(40,21,15,.90),rgba(40,21,15,.76) 58%,rgba(40,21,15,.62))!important;
+}
+html.dme-light-theme.dme-account-page body section.dme-account-learning-video .dme-learning-hero-copy :is(.dme-video-kicker,.dme-account-learning-title,p){
+ color:#FFF9F1!important;-webkit-text-fill-color:#FFF9F1!important;text-shadow:0 2px 12px rgba(0,0,0,.24)!important;
+}
+html.dme-light-theme.dme-account-page body section.dme-account-learning-video .dme-learning-hero-copy .dme-video-kicker{
+ color:#F3B27F!important;-webkit-text-fill-color:#F3B27F!important;
+}
