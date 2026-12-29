@@ -178,3 +178,16 @@ html.dme-light-theme body main .note :is(strong,p){
   color:#51443D!important;-webkit-text-fill-color:#51443D!important;
 }
 html.dme-light-theme body main .note strong{color:#9D351F!important;-webkit-text-fill-color:#9D351F!important}
+
+/* Final cascade guard: keep legacy page gradients and inline SVG marks on the approved warm palette. */
+html body :is(.gradient,.text-gradient){
+  background:none!important;
+  background-image:none!important;
+  color:#A64219!important;
+  -webkit-text-fill-color:#A64219!important;
+}
+html body :is(.brand,.logo) b,
+html body :is(.brand,.logo) .brand-via{color:#A64219!important;-webkit-text-fill-color:#A64219!important}
+html body :is(.brand,.logo) svg stop:first-child{stop-color:#F2A541!important}
+html body :is(.brand,.logo) svg stop:last-child{stop-color:#9D351F!important}
+html body :is(.brand,.logo) svg path{stroke:#8F3518!important}
