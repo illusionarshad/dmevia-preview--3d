@@ -885,3 +885,35 @@ html.dme-contact-page body .form-card .success .tick{
   background:linear-gradient(135deg,#F47721,#8F3518)!important;box-shadow:0 12px 32px rgba(143,53,24,.18)!important;
 }
 html.dme-contact-page body .form-card .success :is(h2,p){color:#39271F!important}
+
+/* Final video stacking lock: footage is a background layer, never page content. */
+.dme-video-hero{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+}
+.dme-video-hero>video.dme-hero-video{
+  position:absolute!important;
+  inset:0!important;
+  z-index:0!important;
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:none!important;
+  object-fit:cover!important;
+  pointer-events:none!important;
+}
+.dme-video-hero>.dme-video-shade{
+  position:absolute!important;
+  inset:0!important;
+  z-index:1!important;
+  pointer-events:none!important;
+}
+.dme-video-hero>*:not(.dme-hero-video):not(.dme-video-shade){
+  position:relative!important;
+  z-index:2!important;
+}
+.dme-video-hero>.dme-floating-orb{z-index:3!important;pointer-events:none!important}
+@media(prefers-reduced-motion:reduce){
+  .dme-video-hero>video.dme-hero-video{display:none!important}
+}
