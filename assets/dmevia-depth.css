@@ -1204,3 +1204,55 @@ html body .dme-unified-header .logout:hover {
   -webkit-text-fill-color:#FFFFFF!important;
   filter:brightness(1.06);
 }
+
+
+/* Account actions in the global header: one-line labels and consistent nav typography. */
+html body .dme-unified-header .dme-unified-links a[href*="account" i],
+html body .dme-unified-header .dme-unified-links a[href*="sign-in" i],
+html body .dme-unified-header .dme-unified-links a[href*="signin" i],
+html body .dme-unified-header .dme-unified-links a[href*="signout" i],
+html body .dme-unified-header .dme-unified-links a[href*="sign-out" i],
+html body .dme-unified-header .dme-unified-links a[href*="logout" i],
+html body .dme-unified-header .dme-unified-links button#signOut {
+  box-sizing:border-box!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  flex:0 0 auto!important;
+  width:auto!important;
+  min-width:max-content!important;
+  min-height:44px!important;
+  padding:10px 16px!important;
+  margin:0!important;
+  font-family:"DM Sans",Arial,sans-serif!important;
+  font-size:15px!important;
+  font-weight:700!important;
+  line-height:1.2!important;
+  letter-spacing:0!important;
+  white-space:nowrap!important;
+  word-break:normal!important;
+  overflow-wrap:normal!important;
+}
+html body .dme-unified-header .dme-unified-links button#signOut,
+html body .dme-unified-header .dme-unified-links a[href*="signout" i],
+html body .dme-unified-header .dme-unified-links a[href*="sign-out" i],
+html body .dme-unified-header .dme-unified-links a[href*="logout" i] {
+  color:#FFF9F1!important;
+  -webkit-text-fill-color:#FFF9F1!important;
+  background:linear-gradient(115deg,#B95019,#8F3518)!important;
+  border:1px solid rgba(143,53,24,.16)!important;
+  border-radius:12px!important;
+}
+@media(max-width:1200px){
+ html body .dme-unified-header .dme-unified-links a[href*="account" i],
+ html body .dme-unified-header .dme-unified-links a[href*="sign-in" i],
+ html body .dme-unified-header .dme-unified-links a[href*="signin" i],
+ html body .dme-unified-header .dme-unified-links a[href*="signout" i],
+ html body .dme-unified-header .dme-unified-links a[href*="sign-out" i],
+ html body .dme-unified-header .dme-unified-links a[href*="logout" i],
+ html body .dme-unified-header .dme-unified-links button#signOut {
+   width:100%!important;
+   min-width:0!important;
+   justify-content:flex-start!important;
+ }
+}
