@@ -1256,3 +1256,38 @@ html body .dme-unified-header .dme-unified-links a[href*="logout" i] {
    justify-content:flex-start!important;
  }
 }
+
+
+/* Final header action alignment: keep account labels on one line at desktop widths. */
+@media(min-width:1201px){
+ html body .dme-unified-header .dme-unified-nav-inner{gap:clamp(12px,1.4vw,24px)!important}
+ html body .dme-unified-header .dme-unified-links{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:clamp(12px,1.25vw,22px)!important;min-width:0!important}
+ html body .dme-unified-header .dme-unified-links>a,
+ html body .dme-unified-header .dme-unified-links>button{
+   flex:0 0 auto!important;
+   width:auto!important;
+   min-width:max-content!important;
+   max-width:none!important;
+   white-space:nowrap!important;
+   word-break:keep-all!important;
+   overflow-wrap:normal!important;
+   text-align:center!important;
+   line-height:1.2!important;
+ }
+ html body .dme-unified-header .dme-unified-links>a[href*="account" i],
+ html body .dme-unified-header .dme-unified-links>a[href*="signout" i],
+ html body .dme-unified-header .dme-unified-links>a[href*="sign-out" i],
+ html body .dme-unified-header .dme-unified-links>a[href*="logout" i]{
+   display:inline-flex!important;
+   align-items:center!important;
+   justify-content:center!important;
+   min-height:44px!important;
+   padding:10px 12px!important;
+ }
+ html body .dme-unified-header .dme-unified-links>a[href*="signout" i],
+ html body .dme-unified-header .dme-unified-links>a[href*="sign-out" i],
+ html body .dme-unified-header .dme-unified-links>a[href*="logout" i]{
+   color:#FFF9F1!important;
+   -webkit-text-fill-color:#FFF9F1!important;
+ }
+}
