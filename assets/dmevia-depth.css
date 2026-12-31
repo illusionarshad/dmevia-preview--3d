@@ -1177,3 +1177,30 @@ html body .glass-sidebar,html body .dme-glass-rail{display:none!important;visibi
 body header:not(.hero):not(.dme-unified-header),body>nav{visibility:hidden!important;}
 body .dme-unified-header{visibility:visible!important;}
 .dme-depth:not(.dme-depth-in){opacity:1!important;filter:none!important;}
+
+
+/* Auth navigation: Sign Out must remain high-contrast on the warm orange button. */
+html body .dme-unified-header a[href*="signout" i],
+html body .dme-unified-header a[href*="sign-out" i],
+html body .dme-unified-header a[href*="logout" i],
+html body .dme-unified-header button[id*="signout" i],
+html body .dme-unified-header button[id*="logout" i],
+html body .dme-unified-header .sign-out,
+html body .dme-unified-header .signout,
+html body .dme-unified-header .logout,
+html body .dme-unified-header [data-action="sign-out"] {
+  color:#FFF9F1!important;
+  -webkit-text-fill-color:#FFF9F1!important;
+  font-weight:800!important;
+  opacity:1!important;
+}
+html body .dme-unified-header a[href*="signout" i]:hover,
+html body .dme-unified-header a[href*="sign-out" i]:hover,
+html body .dme-unified-header a[href*="logout" i]:hover,
+html body .dme-unified-header .sign-out:hover,
+html body .dme-unified-header .signout:hover,
+html body .dme-unified-header .logout:hover {
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+  filter:brightness(1.06);
+}
